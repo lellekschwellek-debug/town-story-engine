@@ -367,6 +367,18 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+### Forest kit: 99 nights in the forest (2026-12-28)
+
+- **Sets:** `forest_camp` (clearing, night by default; campfire spot (0, -3), path out at -y) and `forest_edge` (day,
+  KEEP OUT sign, dark path into the pines).
+- **Looks:** `forest_night`, `forest_dark` (the fire is out), `sunrise`, and `room_night` for the bedroom.
+- **The Deer:** creature `deer[:reach|:sit][:soft|:asleep][:light]`, scale 2.3 = 17 studs. Its legs swing while it
+  walks. Swap variants with show/hide. Frame it with a `frames` box. `eyes` = two glowing eyes in the dark.
+- **Props:** `fire_pit` + `flames` / `flames_low` (each has its own light; hide them to put the fire out),
+  `smoke_puff` (embers), `night_light_moon` (hand, glows), `pine_wall` (slide two of them to shut the path), `bush`,
+  `firewood` (hand), `tent`, `rain` (loop its z from 12 to 0).
+- **Example:** `scripts/forest_99.plan.json`. **Test:** `python bounce/run.py bounce/scenes/foresttest.py ...`
+
 ## 4. Render
 
 ```

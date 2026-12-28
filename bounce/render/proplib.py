@@ -606,12 +606,116 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+# ------------------------------------------------------------------ the forest (99 nights)
+
+def _light(k, loc, color, energy, radius=0.6):
+    """A point light that belongs to the prop (moves, shows and hides with it)."""
+    L = bpy.data.lights.new(k.name + "_light", "POINT")
+    L.energy, L.color, L.shadow_soft_size = energy, S.hexcol(color)[:3], radius
+    L.use_shadow = False                               # soft shadows from close lights are grainy at low samples
+    ob = bpy.data.objects.new(k.name + "_light", L)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.parent, ob.location = k.root, loc
+
+
+def fire_pit(k):
+    """Ring of stones with crossed logs (the flames are their own prop, so the fire can shrink and go out)."""
+    for i in range(10):
+        a = 2 * math.pi * i / 10
+        k.box((0.95, 0.75, 0.6), (math.cos(a) * 1.75, math.sin(a) * 1.75, 0.28), "#8d9196" if i % 2 else "#a4a8ad",
+              rot=(0, 0, math.degrees(a) + 90), rough=0.9, bevel=0.15)
+    k.cyl(1.45, 0.12, (0, 0, 0.08), "#2b2522", rough=0.95)
+    for i in range(4):
+        k.cyl(0.26, 2.4, (0, 0, 0.5), "#6b452b", rot=(68, 0, i * 45 + 12), sides=10, rough=0.9)
+
+
+def _flames(k, s, energy):
+    for (x, y, r, h, c, e) in ((0, 0, 1.0, 2.9, "#ff6a1a", 3.0), (0.5, 0.15, 0.6, 1.9, "#ff8a1f", 3.2),
+                               (-0.5, -0.1, 0.62, 2.1, "#ff7a1a", 3.2), (0.05, 0.35, 0.62, 2.0, "#ffc02e", 4.5),
+                               (0.0, 0.5, 0.34, 1.2, "#fff0a0", 6.0)):
+        k.cyl(r * s, h * s, (x * s, y * s, 0.35 + h * s / 2), c, r2=0.0, sides=7, emit=e, bevel=0.0)
+    _light(k, (0, 0.2, 1.2 + 1.8 * s), "#ff9a45", energy, 0.9)
+
+
+def flames(k):
+    _flames(k, 1.0, 1500.0)
+
+
+def flames_low(k):
+    _flames(k, 0.42, 420.0)
+
+
+def smoke_puff(k):
+    """What is left when the fire dies: a few glowing embers."""
+    for (x, y) in ((0.4, 0.5), (-0.5, 0.6), (0.1, 0.9), (-0.9, 0.1), (0.9, 0.0)):
+        k.box((0.3, 0.2, 0.12), (x, y, 0.62), "#ff5a1a", emit=2.5, bevel=0.02)
+
+
+def night_light_moon(k):
+    """A chunky moon night light with a real warm glow (hold it up, or stand it on the floor)."""
+    k.cyl(0.42, 0.22, (0, 0, 0.11), "#f8fafc", sides=20)
+    k.sphere(0.62, (0, 0, 0.8), "#ffe27a", scale=(1, 0.6, 1), emit=3.6)
+    for (x, z, r) in ((0.22, 1.0, 0.13), (-0.2, 0.72, 0.17), (0.12, 0.5, 0.1)):
+        k.sphere(r, (x, 0.32, z), "#ffc94d", scale=(1, 0.4, 1), emit=2.2)
+    _light(k, (0, 0.9, 0.9), "#ffd887", 620.0, 0.5)
+
+
+def pine_wall(k):
+    """Three huge pines shoulder to shoulder: slides across the path when the forest closes."""
+    for (x, y, s) in ((-3.2, 0.6, 2.7), (0.4, -0.6, 3.1), (3.6, 0.5, 2.6)):
+        k.cyl(0.45 * s, 2.2 * s, (x, y, 1.1 * s), "#6b452b", sides=8, rough=0.9)
+        for i, (r, z0, h) in enumerate(((2.0, 1.4, 4.2), (1.65, 3.7, 3.8), (1.2, 5.8, 3.6))):
+            k.cyl(r * s, h * s, (x, y, (z0 + h / 2) * s), "#2f6b48" if s > 3 else "#3b7d4c", r2=0.0, sides=8, rough=0.85,
+                  bevel=0.0)
+
+
+def bush(k):
+    for (x, y, r, z) in ((0, 0, 1.5, 1.1), (1.4, 0.1, 1.15, 0.9), (-1.4, 0.1, 1.2, 0.9), (0.7, 0.6, 1.0, 0.7),
+                         (-0.7, 0.6, 1.0, 0.7)):
+        k.sphere(r, (x, y, z), "#3f8f45", scale=(1, 0.75, 0.95), rough=0.9)
+    for (x, z) in ((-1.2, 1.4), (0.2, 1.7), (1.3, 1.2), (0.6, 0.8), (-0.4, 0.9)):
+        k.sphere(0.16, (x, 1.25, z), "#e23b3b", rough=0.4)
+
+
+def firewood(k):
+    """An armful of logs."""
+    for (x, z) in ((-0.36, 0.3), (0.36, 0.3), (0, 0.88)):
+        k.cyl(0.33, 2.6, (x, 0, z), "#6b452b", rot=(0, 90, 0), sides=12, rough=0.9)
+        for sx in (-1, 1):
+            k.cyl(0.25, 0.06, (x + sx * 1.31, 0, z), "#d9b382", rot=(0, 90, 0), sides=12, rough=0.8)
+
+
+def tent(k):
+    """A simple A-frame tent, open at the front (+y)."""
+    for sx in (-1, 1):
+        k.box((0.14, 6.0, 5.2), (sx * 1.55, 0, 2.1), "#ff8c42" if sx > 0 else "#f6772b", rot=(0, -sx * 37, 0), rough=0.8,
+              bevel=0.02)
+    k.box((5.4, 5.6, 0.12), (0, 0, 0.06), "#ffd166", rough=0.9, bevel=0.0)
+    k.cyl(0.1, 6.6, (0, 0, 4.2), "#7a5230", rot=(90, 0, 0), sides=8)
+    for y in (-2.9, 2.9):
+        k.cyl(0.09, 4.4, (0, y, 2.2), "#7a5230", sides=8)
+
+
+def rain(k):
+    """Falling streaks, 26 x 22 studs and 36 high, repeating every 12 studs: move z from 12 to 0 in a loop."""
+    r = random.Random(5)
+    bm = bmesh.new()
+    for _ in range(170):
+        x, y, z = r.uniform(-13, 13), r.uniform(-14, 3.5), r.uniform(0, 12)
+        for j in range(-1, 3):
+            m = bmesh.ops.create_cube(bm, size=1.0)["verts"]
+            bmesh.ops.scale(bm, vec=(0.04, 0.04, 1.3), verts=m)
+            bmesh.ops.translate(bm, vec=(x, y, z + 12 * j), verts=m)
+    k._ob(bm, "#b9d4f5", (0, 0, 0), (0, 0, 0), 0.4, 0.55, 0.0, False).visible_shadow = False
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon fire_pit flames flames_low smoke_puff night_light_moon pine_wall "
+    "bush firewood tent rain").split()}
 
 
 def build(name, parent=None):

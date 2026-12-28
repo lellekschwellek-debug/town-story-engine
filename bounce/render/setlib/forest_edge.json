@@ -1,0 +1,10 @@
+{
+  "use": "the edge of the forest by day: lawn, KEEP OUT sign, a wall of pines with a dark path going in",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-18, -9, 18, 8],
+  "regions": [],
+  "lanes": [[-60, 9.5, 60, 9.5]],
+  "spots": []
+}

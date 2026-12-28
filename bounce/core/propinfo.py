@@ -71,6 +71,17 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # the forest (99 nights); fx = see-through effect, never blocks the camera
+    "fire_pit":     dict(size=(4.4, 4.4, 1.0)),
+    "flames":       dict(size=(2.0, 2.0, 3.2)),
+    "flames_low":   dict(size=(1.0, 1.0, 1.6)),
+    "smoke_puff":   dict(size=(1.8, 1.8, 0.6), fx=True),
+    "night_light_moon": dict(size=(1.25, 0.8, 1.45), hand=True, grip=(0.0, 0.1, -1.6)),
+    "pine_wall":    dict(size=(16.0, 8.0, 28.0)),
+    "bush":         dict(size=(5.0, 2.4, 2.5)),
+    "firewood":     dict(size=(2.7, 0.8, 1.3), hand=True),
+    "tent":         dict(size=(6.4, 6.4, 4.6)),
+    "rain":         dict(size=(26.0, 22.0, 36.0), fx=True),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

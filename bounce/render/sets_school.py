@@ -397,6 +397,7 @@ def cafeteria(rng, lk):
 
 
 def bedroom(rng, lk):
+    lamp, dark = lk.get("lights", 1.0), bool(lk.get("night"))      # look "room_night": lamp off, dark window
     X, Y, H = 12.0, 10.0, 10.0
     planks = _noise_mat("planks", "#c98f58", "#b77c48", scale=6.0, rough=0.5, bump=0.1, detail=2)
     plane("room_floor", -X - 20, -Y - 20, X + 20, Y + 20, 0.0, planks)
@@ -424,7 +425,7 @@ def bedroom(rng, lk):
         fr.box((0.0, -Y + 0.25, 4.6), (4.2, 0.3, 7.8), wood)
         out += fr.build()
         wb = Batch("window")
-        wb.box((7.0, -Y + 0.3, 5.6), (5.0, 0.1, 4.4), emit_mat("bedroom_sky", "#bfe6ff", 1.8))
+        wb.box((7.0, -Y + 0.3, 5.6), (5.0, 0.1, 4.4), emit_mat("bedroom_sky", "#24386e" if dark else "#bfe6ff", 1.0 if dark else 1.8))
         wb.box((7.0, -Y + 0.35, 5.6), (5.4, 0.2, 0.25), trim)
         wb.box((7.0, -Y + 0.35, 5.6), (0.25, 0.2, 4.8), trim)
         wb.box((4.1, -Y + 0.5, 5.4), (1.0, 0.4, 6.0), mat("curtain", "#ff5d73", 0.8))
@@ -452,12 +453,12 @@ def bedroom(rng, lk):
         for dy in (-0.3, 5.3):
             db.box((X - 1.8, dy, 1.45), (3.0, 0.3, 2.9), wood)
         db.box((X - 1.6, 1.0, 3.9), (1.2, 1.6, 1.4), mat("monitor", "#202631", 0.4))
-        db.box((X - 2.0, 1.0, 3.9), (0.05, 1.4, 1.1), emit_mat("screen", "#5ec8ff", 1.2))
+        db.box((X - 2.0, 1.0, 3.9), (0.05, 1.4, 1.1), emit_mat("screen", "#5ec8ff", 0.0 if dark else 1.2))
         db.box((X - 1.8, 4.3, 3.5), (0.6, 0.6, 0.7), mat("lamp", "#ffcf4d", 0.5))
         for k in range(3):
             db.box((X - 0.1, -1.0 + k * 3.0, 7.0), (0.08, 2.2, 2.8), rng.choice(pcols))
         out += db.build()
-        point((X - 1.8, 4.3, 4.6), "#ffcf8a", 120.0, 0.4)
+        point((X - 1.8, 4.3, 4.6), "#ffcf8a", 120.0 * lamp, 0.4)
         return out
 
     wall("room_back", (0, -Y - 0.25), (2 * X, 0.5), (0, -Y, 0), (0, 1, 0), back)
@@ -488,10 +489,10 @@ def bedroom(rng, lk):
     tb.build()
     C = Batch("room_ceiling")
     C.box((0, 0, H + 0.2), (2 * X + 40, 2 * Y + 40, 0.4), mat("ceiling", "#fbfbfb", 0.8))
-    C.cone((0.0, 0.0, H - 0.25), 1.6, 1.4, 0.25, emit_mat("ceil_lamp", "#fff7e8", 2.5), sides=20)
+    C.cone((0.0, 0.0, H - 0.25), 1.6, 1.4, 0.25, emit_mat("ceil_lamp", "#fff7e8", 0.2 if dark else 2.5), sides=20)
     cutaway(C.build(shadows=False), (0, 0, H), (0, 0, -1))
-    area_light((0.0, 0.0, H - 0.4), (5.0, 5.0), 900.0, "#fff1e0", shadow=True, square=True)
-    area_light((7.0, -Y + 1.0, 5.6), (5.0, 4.4), 500.0, "#d9efff", shadow=False, rot=(math.radians(90), 0, 0))
+    area_light((0.0, 0.0, H - 0.4), (5.0, 5.0), 900.0 * lamp, "#fff1e0", shadow=True, square=True)
+    area_light((7.0, -Y + 1.0, 5.6), (5.0, 4.4), 500.0 * (0.5 if dark else 1.0), "#7f9cff" if dark else "#d9efff", shadow=False, rot=(math.radians(90), 0, 0))
 
 
 # ------------------------------------------------------------------ park

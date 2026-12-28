@@ -1,0 +1,10 @@
+{
+  "use": "deep in the forest: a clearing with a campfire, trees all around, a path out at the back; night by default",
+  "look": "forest_night",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-14, -10, 14, 9],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

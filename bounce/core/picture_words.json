@@ -995,6 +995,82 @@
     "verb:run",
     "prop:finish_ribbon"
    ]
+  },
+  {
+   "words": [
+    "forest",
+    "woods"
+   ],
+   "need": [
+    "set:forest_camp",
+    "set:forest_edge"
+   ]
+  },
+  {
+   "words": [
+    "trees",
+    "tree"
+   ],
+   "need": [
+    "set:forest_camp",
+    "set:forest_edge",
+    "set:park",
+    "prop:trees"
+   ]
+  },
+  {
+   "words": [
+    "campfire",
+    "fire"
+   ],
+   "need": [
+    "prop:campfire",
+    "prop:fire"
+   ]
+  },
+  {
+   "words": [
+    "deer"
+   ],
+   "need": [
+    "creature:deer"
+   ]
+  },
+  {
+   "words": [
+    "bush"
+   ],
+   "need": [
+    "prop:bush"
+   ]
+  },
+  {
+   "words": [
+    "wood"
+   ],
+   "need": [
+    "held:firewood",
+    "prop:wood"
+   ]
+  },
+  {
+   "words": [
+    "rain",
+    "raining"
+   ],
+   "need": [
+    "prop:rain"
+   ]
+  },
+  {
+   "words": [
+    "tent",
+    "tents"
+   ],
+   "need": [
+    "prop:tent",
+    "prop:tents"
+   ]
   }
  ]
 }
