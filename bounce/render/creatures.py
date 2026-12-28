@@ -9,6 +9,7 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
   deer        the forest's Deer on two legs ("deer[:reach|:sit][:soft|:asleep][:light]"); scale 2.3 = 17 studs tall
   eyes        two glowing eyes in the dark (float them with "z")
+  pup cat unicorn dragon snail   pets with moving legs and wagging tails: see render/pets.py
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
@@ -16,9 +17,10 @@ Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "styl
 """
 import math
 
+import pets
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "deer", "eyes")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "deer", "eyes") + pets.STYLES
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -266,7 +268,9 @@ def eyes(k):
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
-    if style == "beetle":
+    if style in pets.STYLES:                         # pup, cat, unicorn, dragon, snail (render/pets.py)
+        pets.build(k, style, arg)
+    elif style == "beetle":
         beetle(k, cap=arg or None)
     elif style == "ladybug":
         ladybug(k, sash=(arg == "sash"))

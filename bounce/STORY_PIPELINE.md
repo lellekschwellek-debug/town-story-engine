@@ -379,6 +379,17 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
   `firewood` (hand), `tent`, `rain` (loop its z from 12 to 0).
 - **Example:** `scripts/forest_99.plan.json`. **Test:** `python bounce/run.py bounce/scenes/foresttest.py ...`
 
+### Pet kit: "Potato" (2026-12-28)
+
+- **Set:** `pet_plaza` (sunny square, PET NURSERY with a giant egg on the roof, TRADE stalls). Looks: `storm` (thunderstorm
+  by day) and `room_storm` (bedroom at night, faces readable).
+- **Pets** (`render/pets.py`, through `turkeys`): `pup[:sad|:lie][:glow]`, `cat[:#colour]`, `unicorn[:#mane]`,
+  `dragon[:#colour]`, `snail`. Legs move when they walk, tails wag. Swap variants with show/hide; grow with `scale_keys`.
+- **Props:** `egg`, `egg_cracked`, `egg_shells`, `potato`, `rock`, `pancakes`, `pet_fence`, `show_stage`, and the flashes
+  `lightning` (outside, bolt) / `flash` (indoors): show them for 0.1 s. Name them `bolt` / `flash1` for the check.
+- **Sounds:** `thunder`, `bark`. **Lying on the floor:** `lie` with z 0.6, in a beat of its own (not after a run).
+- **Example:** `scripts/potato_pet.plan.json`. **Test:** `python bounce/run.py bounce/scenes/pettest.py ...`
+
 ## 4. Render
 
 ```

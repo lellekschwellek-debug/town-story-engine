@@ -108,6 +108,13 @@ LOOKS["sunrise"] = dict(LOOKS["day"],                                   # mornin
     clouds=[(0.5, "#ffe6d2"), (0.75, "#ffffff")])
 LOOKS["room_night"] = dict(LOOKS["room"], exposure=0.45, sat=1.1,        # the bedroom with the lamp off
     ambient=dict(color="#6478d8", strength=0.42), lights=0.10, night=True)
+LOOKS["room_storm"] = dict(LOOKS["room_night"], exposure=1.05, lights=0.16)       # bedroom at night, faces readable without a lamp
+LOOKS["storm"] = dict(LOOKS["day"], exposure=0.1, sat=1.0,                # a thunderstorm at noon: slate-blue sky, cold light
+    haze=dict(color="#5b6a86", start=40.0, scale=90.0, max=0.8),
+    sun=dict(energy=1.1, elev=50.0, az=-30.0, color="#c3d2ff", angle=8.0),
+    ambient=dict(color="#7f8fc0", strength=0.62),
+    sky=[(0.0, "#6c7a96"), (0.2, "#4d5a78"), (0.6, "#333e5a"), (1.0, "#20283e")],
+    clouds=[(0.4, "#5a6785"), (0.75, "#8a96b2")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
@@ -1309,9 +1316,16 @@ def prop(p, fps=24):
                 x_, y_, _z = _mover_pos([(k[0], k[1], k[2], 0.0) for k in ks], i / fps)
                 step = math.hypot(x_ - last[0], y_ - last[1]) if last else 0.0
                 last, dist = (x_, y_), dist + step
-                sw = math.sin(dist * math.pi / 4.0) * min(1.0, step * fps / 3.0) * 30
                 for o in legs:
+                    sw = math.sin(dist * math.pi / o.get("stride", 4.0)) * min(1.0, step * fps / 3.0) * 30
                     o.rotation_euler = (math.radians(sw * o.get("side", 1)), 0, 0)
+                    o.keyframe_insert("rotation_euler", frame=i + 1)
+        tails = [o for o in _all_children(r) if o.name.startswith("pettail") and o.get("wag")]
+        if tails and p.get("path"):           # pets: happy tails wag from side to side
+            for i in range(int(p["path"][-1][0] * fps) + 2):
+                for o in tails:
+                    o.rotation_euler[2] = math.radians(o["wag"] * math.sin(i / fps * 2 * math.pi * 2.6))
+                    o.rotation_euler[1] = o.rotation_euler[2]
                     o.keyframe_insert("rotation_euler", frame=i + 1)
         wings = [o for o in _all_children(r) if o.name.startswith("bugwing")]
         if wings and p.get("path"):           # buzzing wings: flap on every frame of the path

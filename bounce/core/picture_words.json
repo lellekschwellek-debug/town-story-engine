@@ -900,7 +900,8 @@
     "puppy"
    ],
    "need": [
-    "creature:dog"
+    "creature:dog",
+    "creature:pup"
    ]
   },
   {
@@ -1070,6 +1071,102 @@
    "need": [
     "prop:tent",
     "prop:tents"
+   ]
+  },
+  {
+   "words": [
+    "cat",
+    "cats"
+   ],
+   "need": [
+    "creature:cat"
+   ]
+  },
+  {
+   "words": [
+    "unicorn",
+    "unicorns"
+   ],
+   "need": [
+    "creature:unicorn"
+   ]
+  },
+  {
+   "words": [
+    "dragon",
+    "dragons"
+   ],
+   "need": [
+    "creature:dragon"
+   ]
+  },
+  {
+   "words": [
+    "snail"
+   ],
+   "need": [
+    "creature:snail"
+   ]
+  },
+  {
+   "words": [
+    "pet",
+    "pets"
+   ],
+   "need": [
+    "creature:pup",
+    "creature:cat",
+    "creature:unicorn",
+    "creature:dragon",
+    "creature:snail",
+    "creature:dog"
+   ]
+  },
+  {
+   "words": [
+    "egg",
+    "eggs"
+   ],
+   "need": [
+    "prop:egg"
+   ]
+  },
+  {
+   "words": [
+    "rock"
+   ],
+   "need": [
+    "prop:rock",
+    "held:rock"
+   ]
+  },
+  {
+   "words": [
+    "pancakes"
+   ],
+   "need": [
+    "prop:pancakes",
+    "held:pancakes"
+   ]
+  },
+  {
+   "words": [
+    "thunder",
+    "thunderstorm",
+    "storm"
+   ],
+   "need": [
+    "prop:bolt",
+    "prop:flash1"
+   ]
+  },
+  {
+   "words": [
+    "stage",
+    "show"
+   ],
+   "need": [
+    "prop:stage"
    ]
   }
  ]

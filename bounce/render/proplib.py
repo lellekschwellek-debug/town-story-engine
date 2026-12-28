@@ -709,13 +709,99 @@ def rain(k):
     k._ob(bm, "#b9d4f5", (0, 0, 0), (0, 0, 0), 0.4, 0.55, 0.0, False).visible_shadow = False
 
 
+# ------------------------------------------------------------------ pets ("Potato", 2026-12-28)
+
+def egg(k, crack=False):
+    """A big spotted pet egg on a little straw ring."""
+    k.torus(0.72, 0.2, (0, 0, 0.18), "#d9a94e", rough=0.9)
+    k.sphere(1.0, (0, 0, 1.3), "#fff4e0", scale=(0.88, 0.88, 1.2), rough=0.35)
+    for (a, z, r, c) in ((80, 1.2, 0.26, "#60a5fa"), (45, 1.85, 0.2, "#f472b6"), (120, 1.9, 0.22, "#facc15"), (30, 0.9, 0.2, "#4ade80"),
+                         (150, 1.1, 0.2, "#f472b6"), (100, 0.6, 0.18, "#facc15"), (200, 1.5, 0.25, "#60a5fa"), (340, 1.5, 0.25, "#facc15")):
+        R = 0.86 * math.sqrt(max(0.05, 1 - ((z - 1.3) / 1.2) ** 2))
+        k.sphere(r, (math.cos(math.radians(a)) * R, math.sin(math.radians(a)) * R, z), c, scale=(1, 1, 1), rough=0.4)
+    if crack:
+        for (x, z, r) in ((-0.5, 1.55, 40), (-0.25, 1.5, -40), (0.0, 1.55, 40), (0.25, 1.5, -40), (0.5, 1.55, 40)):
+            k.box((0.4, 0.1, 0.1), (x, 0.93 - abs(x) * 0.42, z), "#3b2a1a", rot=(0, r, 0), bevel=0.0)
+
+
+def egg_cracked(k):
+    egg(k, True)
+
+
+def egg_shells(k):
+    """The two broken halves after hatching."""
+    for sx, rz in ((-1, 60), (1, -60)):
+        for i in range(6):
+            a = math.radians(i * 60)
+            k.box((0.55, 0.1, 0.62 + 0.18 * (i % 2)), (sx * 1.35 + math.cos(a) * 0.42, math.sin(a) * 0.42, 0.34), "#fff4e0" if i % 3 else "#60a5fa",
+                  rot=(0, 0, math.degrees(a) + 90), bevel=0.03)
+
+
+def potato(k):
+    """An actual potato."""
+    k.sphere(1.0, (0, 0, 0.8), "#cc955c", scale=(1.25, 0.9, 0.82), rough=0.85)
+    k.sphere(0.72, (0.55, 0.05, 1.0), "#cc955c", rough=0.85)
+    for (x, y, z) in ((0.3, 0.86, 0.9), (-0.55, 0.78, 0.7), (-0.2, 0.7, 1.25), (0.9, 0.65, 0.75)):
+        k.sphere(0.11, (x, y, z), "#7a4f2a", scale=(1.3, 0.6, 0.8), rough=0.9)
+
+
+def rock(k):
+    """Just a rock."""
+    k.box((1.6, 1.3, 1.1), (0, 0, 0.55), "#8d9196", rot=(4, -6, 18), rough=0.95, bevel=0.3)
+    k.box((0.9, 0.9, 0.7), (0.4, 0.2, 1.0), "#a4a8ad", rot=(12, 10, 40), rough=0.95, bevel=0.22)
+
+
+def pancakes(k):
+    """A plate with a stack of pancakes, butter and syrup."""
+    k.cyl(1.0, 0.1, (0, 0, 0.05), "#f8fafc", rough=0.3)
+    for i in range(4):
+        k.cyl(0.78, 0.17, (0.04 * (-1) ** i, 0.03 * (-1) ** (i // 2), 0.2 + i * 0.18), "#e0a052" if i % 2 else "#cf8a3c", rough=0.7, bevel=0.06)
+    k.cyl(0.55, 0.05, (0, 0, 0.86), "#8a4a12", rough=0.15)
+    for a in (20, 140, 250):
+        k.box((0.16, 0.1, 0.55), (math.cos(math.radians(a)) * 0.78, math.sin(math.radians(a)) * 0.78, 0.6), "#8a4a12", rot=(0, 0, a + 90), rough=0.15)
+    k.box((0.3, 0.3, 0.16), (0, 0, 0.95), "#ffe98a", rot=(0, 0, 20), rough=0.4)
+
+
+def pet_fence(k):
+    """A low picket fence, 12 wide."""
+    for i in range(13):
+        k.box((0.55, 0.16, 1.7), (-6 + i, 0, 0.85), "#ffffff", rough=0.6, bevel=0.05)
+    for z in (0.5, 1.3):
+        k.box((12.6, 0.14, 0.24), (0, -0.14, z), "#f1f5f9", rough=0.6)
+
+
+def show_stage(k):
+    """Pet show backdrop: red curtains, a gold arch with bulbs and a red carpet that runs to the front."""
+    for i in range(16):
+        k.cyl(0.65, 9.0, (-9 + i * 1.2, 0, 4.5), "#c81e3a" if i % 2 else "#a81531", sides=12, rough=0.8)
+    k.box((21.0, 0.9, 2.2), (0, 0.5, 9.4), "#facc15", rough=0.4, bevel=0.2)
+    for sx in (-1, 1):
+        k.box((1.2, 1.2, 10.4), (sx * 10.2, 0.4, 5.2), "#facc15", rough=0.4, bevel=0.15)
+    for i in range(17):
+        k.sphere(0.24, (-9.6 + i * 1.2, 1.05, 8.55), "#fff3b0", emit=3.0)
+    k.box((15.0, 17.0, 0.08), (0, 9.0, 0.1), "#c81e3a", rough=0.9, bevel=0.0)
+
+
+def lightning(k):
+    """A bolt with a blinding cold light: show it for a tenth of a second."""
+    pts = [(0, 26), (-1.6, 20), (0.6, 18.5), (-1.2, 12), (0.8, 10.8), (-0.4, 5)]
+    for (x0, z0), (x1, z1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, z1 - z0)
+        k.box((0.45, 0.2, L + 0.3), ((x0 + x1) / 2, 0, (z0 + z1) / 2), "#eaf2ff", rot=(0, math.degrees(math.atan2(x1 - x0, z1 - z0)), 0), emit=14.0, bevel=0.0)
+
+
+def flash(k):
+    """Only the light of a lightning flash (indoors)."""
+    _light(k, (0, 0, 0), "#cfe0ff", 5200.0, 2.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon fire_pit flames flames_low smoke_puff night_light_moon pine_wall "
-    "bush firewood tent rain").split()}
+    "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash").split()}
 
 
 def build(name, parent=None):

@@ -375,7 +375,11 @@ def _make_hole(aname):
 
 def _sunk_frames(aname):
     """Frame indexes where the actor is really in the ground. A short shallow dip (run step, landing) is not."""
-    depth = [-fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] for fr in frames]
+    depth = []
+    for fr in frames:
+        st = fr["actors"].get(aname, {})
+        lying = abs((st.get("joints") or {}).get("Torso", (0, 0, 0))[0]) > 1.0        # on the back: the root is low, the body is not
+        depth.append(0.0 if lying else -st.get("loc", (0, 0, 0))[2])
     out, run = set(), []
     for k, d in enumerate(depth + [0.0]):
         if d > 0.08:

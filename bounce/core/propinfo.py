@@ -82,6 +82,17 @@ PROPS = {
     "firewood":     dict(size=(2.7, 0.8, 1.3), hand=True),
     "tent":         dict(size=(6.4, 6.4, 4.6)),
     "rain":         dict(size=(26.0, 22.0, 36.0), fx=True),
+    # pets ("Potato")
+    "egg":          dict(size=(1.9, 1.9, 2.5)),
+    "egg_cracked":  dict(size=(1.9, 1.9, 2.5)),
+    "egg_shells":   dict(size=(3.6, 1.0, 0.8)),
+    "potato":       dict(size=(2.6, 1.8, 1.7)),
+    "rock":         dict(size=(1.7, 1.5, 1.4), hand=True),
+    "pancakes":     dict(size=(2.0, 2.0, 1.05), hand=True),
+    "pet_fence":    dict(size=(12.6, 0.3, 1.7)),
+    "show_stage":   dict(size=(21.6, 1.6, 10.4), fx=True),
+    "lightning":    dict(size=(2.4, 0.3, 26.0), fx=True),
+    "flash":        dict(size=(0.1, 0.1, 0.1), fx=True),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
