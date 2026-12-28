@@ -132,6 +132,13 @@
     },
     {
      "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "teacher",
      "do": "face",
      "at": "w4",
      "face": "grin"
