@@ -3,7 +3,7 @@ length: 152 s | words: 367
 rule: everyone has a counter of lies on the wrist; at zero you vanish before sunrise
 twist: his own counter appears at 01, and his mom has black veins where her numbers used to be
 cast: narrator = jax, mom, dad, Maya = nora, Mr. Henderson = principal, Noah = kai, teacher, doctor
-voice: Microsoft en-US-BrianNeural, rate -21%, pitch +40Hz, 0.9 s pause after each sentence
+voice: kokoro am_puck, 0.84-1.0 speed per sentence to fit the pictures (first version: en-US-BrianNeural)
 script by the channel owner, word for word
 
 ## Script
