@@ -795,13 +795,57 @@ def flash(k):
     _light(k, (0, 0, 0), "#cfe0ff", 5200.0, 2.0)
 
 
+# ------------------------------------------------------------------ horror kit (one too many)
+
+def _family_photo(k, extra):
+    """Big framed family picture for a wall (faces +y): mom, dad, two kids, and maybe one too many."""
+    k.box((5.0, 0.3, 3.7), (0, 0, 1.85), "#6b3f1d", bevel=0.08)
+    k.box((4.4, 0.12, 3.1), (0, 0.14, 1.85), "#8fa6b5", bevel=0.0)
+    ppl = [(1.7, 1.5, "#f59e0b", "#5b3a22"), (0.87, 1.65, "#2563eb", "#2b1b12"), (0.04, 1.0, "#f472b6", "#1f1410"), (-0.78, 1.1, "#dc2626", "#7f1d1d")]
+    if extra:
+        ppl.append((-1.62, 1.3, "#eab308", "#111111"))
+    for i, (x, h, shirt, hair) in enumerate(ppl):
+        k.box((0.76, 0.06, h), (x, 0.22, 0.32 + h / 2), shirt, bevel=0.0)
+        z = 0.32 + h + 0.3
+        k.box((0.6, 0.08, 0.6), (x, 0.24, z), "#e8b98f" if i != 4 else "#8a5a3a", bevel=0.03)
+        k.box((0.68, 0.1, 0.2), (x, 0.24, z + 0.34), hair, bevel=0.02)
+        for dx in (-0.1, 0.1):
+            k.box((0.07, 0.03, 0.09), (x + dx, 0.3, z + 0.05), "#111111" if i != 4 else "#ffffff", bevel=0.0, emit=0.0 if i != 4 else 1.5)
+        k.box((0.2 if i != 4 else 0.38, 0.03, 0.05 if i != 4 else 0.1), (x, 0.3, z - 0.1), "#111111" if i != 4 else "#ffffff", bevel=0.0)
+
+
+def family_photo(k):
+    _family_photo(k, False)
+
+
+def family_photo_extra(k):
+    _family_photo(k, True)
+
+
+def wall_clock(k):
+    """Round wall clock at midnight (faces +y)."""
+    k.cyl(1.7, 0.3, (0, 0, 1.7), "#4a2c17", rot=(90, 0, 0), sides=32)
+    k.cyl(1.45, 0.1, (0, 0.15, 1.7), "#f7f1e1", rot=(90, 0, 0), sides=32)
+    for i in range(12):
+        a = math.radians(i * 30)
+        k.box((0.1, 0.05, 0.3), (math.sin(a) * 1.2, 0.22, 1.7 + math.cos(a) * 1.2), "#1f2937", rot=(0, i * 30, 0), bevel=0.0)
+    k.box((0.16, 0.06, 0.8), (0.05, 0.25, 2.05), "#111111", rot=(0, 3, 0), bevel=0.0)
+    k.box((0.1, 0.06, 1.15), (-0.03, 0.28, 2.2), "#b91c1c", rot=(0, -2, 0), bevel=0.0)
+    k.cyl(0.13, 0.12, (0, 0.28, 1.7), "#111111", rot=(90, 0, 0), sides=16)
+
+
+def cold_light(k):
+    """Invisible pale light (put it in front of a face in a dark scene)."""
+    _light(k, (0, 0, 0), "#bcd0ff", 190.0, 1.2)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon fire_pit flames flames_low smoke_puff night_light_moon pine_wall "
-    "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash").split()}
+    "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash family_photo family_photo_extra wall_clock cold_light").split()}
 
 
 def build(name, parent=None):

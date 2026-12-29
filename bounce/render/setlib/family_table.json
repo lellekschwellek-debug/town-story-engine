@@ -1,0 +1,14 @@
+{
+ "use": "plain family dining room, family dinner table, home at night, counting the family",
+ "look": "room",
+ "surface": "wood",
+ "ambience": null,
+ "stage": [
+  -10,
+  -2,
+  10,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

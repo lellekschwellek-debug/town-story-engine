@@ -573,6 +573,9 @@ for i, fr in enumerate(frames):
         r.rotation_euler = (0, 0, st["yaw"])
         r.keyframe_insert("location", frame=f)
         r.keyframe_insert("rotation_euler", frame=f)
+        if "scale" in st:
+            r.scale = (st["scale"],) * 3
+            r.keyframe_insert("scale", frame=f)
         r.hide_render = not st.get("vis", True)
         r.keyframe_insert("hide_render", frame=f)
         for part, e in st["joints"].items():

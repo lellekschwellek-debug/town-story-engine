@@ -16,7 +16,7 @@ def build(rng, lk):
     plane("dr_floor", X0 - 30, Y0 - 30, X1 + 30, Y1 + 30, 0.0, planks)
     wall, wain = mat("dr_wall", "#f3d9a4", 0.8), mat("dr_wain", "#8c3b2a", 0.6)
     trim = mat("trim", "#fff8ec", 0.5)
-    sky = emit_mat("dr_window", "#ffd9a0", 1.6)
+    sky = emit_mat("dr_window", "#2a3f86", 0.5) if lk.get("night") else emit_mat("dr_window", "#ffd9a0", 1.6)
     leaves = [mat("leaf%d" % i, c, 0.7) for i, c in enumerate(("#e2711d", "#c0392b", "#f4b400", "#a0522d"))]
 
     def wall_group(name, center, size, p, n, extra=None):

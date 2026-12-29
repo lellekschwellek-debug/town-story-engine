@@ -390,6 +390,19 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Sounds:** `thunder`, `bark`. **Lying on the floor:** `lie` with z 0.6, in a beat of its own (not after a run).
 - **Example:** `scripts/potato_pet.plan.json`. **Test:** `python bounce/run.py bounce/scenes/pettest.py ...`
 
+### Horror kit: "One Too MANY" (2026-12-29)
+
+- **Sets:** `family_table` (plain dining room, seats chair1-5, nothing tall on the table) and `grandma_room` (old living
+  room; hang a `door_leaf` in the door hole at [-1.85, -8.75, 0], scale 1.06, swing it with a path to yaw -98).
+- **Looks:** `horror_room` (scary night indoors), `red_room` (every light red), `horror_night` (foggy street).
+- **Faces:** `creepy` (much too big smile), `creepy_red` (red eyes).
+- **Verb `grow`:** `{"do": "grow", "to": 2.15, "dur": 0.9}` scales the whole body (2.15 = head at the 11 stud ceiling).
+- **`"seated": true` on `sit`:** already sits there when the beat starts, arms at the sides.
+- **Props:** `family_photo`, `family_photo_extra` (one too many), `wall_clock` (midnight), `cold_light` (invisible pale
+  light for faces in the dark; keep z under 5 indoors or the ceiling burns out).
+- **Sounds:** `stinger`, `heartbeat`, `dread`, `wood_knock`. Night sets: area lights without shadows (else grainy faces).
+- **Example:** `scripts/one_too_many.plan.json`.
+
 ## 4. Render
 
 ```

@@ -624,7 +624,13 @@ def build_beat(plan, i):
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
             st_["box"] = False
+            arms = SI.P["sit_arms_raise"]
+            if d.get("seated"):                      # "seated": true = already sits there when the beat starts, arms in
+                SI.P["sit_arms_raise"], t = 7, -2.0
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
+            SI.P["sit_arms_raise"] = arms
+            if d.get("seated"):
+                done = t = 0.0
             if on.startswith("swing"):
                 done = U.hold_ropes(a, done)
             SI.sit_idle(a, done, at(d["until"]) if "until" in d else dur)
@@ -745,6 +751,8 @@ def build_beat(plan, i):
         elif verb == "fly":                          # {"h": 5 (studs), "dur"}: hover with a buzz bob
             fly_to(a, t, d.get("h", 5.0), d.get("dur", 0.6))
             S.effect(t, "sfx", name="whoosh", gain=0.5)
+        elif verb == "grow":                         # {"to": 2.0 (times normal size), "dur"}: the whole body
+            a.scale_keys = getattr(a, "scale_keys", [(0.0, 1.0, 0.0)]) + [(t, float(d.get("to", 2.0)), d.get("dur", 0.4))]
         elif verb == "land":
             fly_to(a, t, 0.0, d.get("dur", 0.45))
         elif verb == "hide":

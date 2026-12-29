@@ -1,0 +1,4567 @@
+{
+ "cast": {
+  "red": "red",
+  "kai": "kai",
+  "mom": "mom",
+  "dad": "dad",
+  "mia": "mia",
+  "ivy": "ivy",
+  "mayor": "mayor",
+  "ben": "ben",
+  "lily": "lily",
+  "dex": "dex",
+  "zoe": "zoe",
+  "jax": "jax",
+  "tess": "tess",
+  "theo": "theo",
+  "nora": "nora",
+  "milo": "milo",
+  "remy": "remy",
+  "grandma": "grandma",
+  "red2": "red"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town,",
+   "set": "driveway",
+   "place": {
+    "red": [
+     1.6,
+     -6,
+     0
+    ],
+    "kai": [
+     -6.5,
+     -13,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.6,
+      5
+     ],
+     "stop": false
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "at": 0,
+     "to": 2.4,
+     "dur": 0.01
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3.6,
+      4
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:chase"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true,
+     "kick": 0.1
+    }
+   ],
+   "frames": [
+    {
+     "name": "chase",
+     "pos": [
+      -1.6,
+      -5,
+      0
+     ],
+     "size": [
+      6,
+      2,
+      10
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      8,
+      6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -5,
+      0,
+      9
+     ]
+    }
+   ],
+   "look": "horror_night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "stinger",
+     0,
+     0.7
+    ],
+    [
+     "whoosh",
+     0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "you must count your family every single night.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "red": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 18
+    },
+    {
+     "at": "w3",
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -14
+    },
+    {
+     "at": "w5",
+     "on": [
+      "prop:fam4"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "fam4",
+     "pos": [
+      2,
+      -9.4,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    },
+    {
+     "name": "fam5",
+     "pos": [
+      2,
+      -9.4,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      8,
+      -9,
+      6.5
+     ],
+     "show": "w1",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "2",
+     "pos": [
+      4,
+      -9,
+      6.5
+     ],
+     "show": "w2",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "3",
+     "pos": [
+      0,
+      -9,
+      6.5
+     ],
+     "show": "w3",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "4",
+     "pos": [
+      -4,
+      -9,
+      6.5
+     ],
+     "show": "w4",
+     "size": 0.62,
+     "color": "#facc15"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      2,
+      0,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "If there is one too many, someone real is gone by morning.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "red": [
+     -8,
+     -10,
+     0
+    ],
+    "kai": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.06,
+     "face": "creepy"
+    },
+    {
+     "who": "kai",
+     "do": "show",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "vanish",
+     "at": "w9"
+    },
+    {
+     "who": "dad",
+     "do": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "red",
+      "prop:seat"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w5"
+    },
+    {
+     "at": "w6",
+     "on": [
+      "dad",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "kick": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "fam4",
+     "pos": [
+      2,
+      -9.4,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    },
+    {
+     "name": "fam5",
+     "pos": [
+      2,
+      -9.4,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    },
+    {
+     "name": "seat",
+     "pos": [
+      -4,
+      -9.4,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "pos": [
+      -4,
+      -9,
+      6.5
+     ],
+     "show": "w5",
+     "size": 0.62,
+     "color": "#ef4444"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      0,
+      4.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "stinger",
+     "w5",
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w9",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Ivy counted one too many.",
+   "set": "bedroom",
+   "place": {
+    "ivy": [
+     1.6,
+     0.5,
+     6
+    ],
+    "kai": [
+     -2.6,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ivy",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      3,
+      5
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "ivy",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "kai",
+     "do": "show",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "ivy",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w3"
+    }
+   ],
+   "look": "room_storm",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -2.6,
+      1,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In the morning, Ivy was gone.",
+   "set": "bedroom",
+   "place": {
+    "ivy": [
+     1.6,
+     0.5,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "vanish",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w5"
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {}
+  },
+  {
+   "text": "The mayor counted eleven people at his table. The mayor lives alone.",
+   "set": "family_table",
+   "place": {
+    "mayor": [
+     0,
+     -10,
+     0
+    ],
+    "ben": [
+     8,
+     -10,
+     0
+    ],
+    "lily": [
+     4,
+     -10,
+     0
+    ],
+    "dex": [
+     -4,
+     -10,
+     0
+    ],
+    "zoe": [
+     -8,
+     -10,
+     0
+    ],
+    "jax": [
+     6,
+     -12.1,
+     0
+    ],
+    "tess": [
+     2,
+     -12.1,
+     0
+    ],
+    "theo": [
+     -2,
+     -12.1,
+     0
+    ],
+    "nora": [
+     -6,
+     -12.1,
+     0
+    ],
+    "milo": [
+     11.6,
+     -8,
+     -25
+    ],
+    "remy": [
+     -11.6,
+     -8,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w11",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "lily",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "dex",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "zoe",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": [
+      "mayor",
+      "dex",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": [
+      "mayor",
+      "prop:creep"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "creep",
+     "pos": [
+      0,
+      -10,
+      0
+     ],
+     "size": [
+      6.4,
+      2,
+      5
+     ]
+    }
+   ],
+   "flying": {
+    "jax": 1.7,
+    "tess": 1.7,
+    "theo": 1.7,
+    "nora": 1.7
+   },
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "11",
+     "pos": [
+      0,
+      -9,
+      8.6
+     ],
+     "show": "w3",
+     "size": 0.62,
+     "color": "#facc15",
+     "hide": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      0,
+      4.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "stinger",
+     "w10",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "In my house, counting is easy. Mom, Dad, Mia, and me. Four.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "red": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": "w7",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w10",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w8",
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -8
+    },
+    {
+     "at": "w11",
+     "on": "prop:fam4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "fam4",
+     "pos": [
+      2,
+      -9.4,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    },
+    {
+     "name": "fam5",
+     "pos": [
+      2,
+      -9.4,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      8,
+      -9,
+      6.5
+     ],
+     "show": "w6",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "2",
+     "pos": [
+      4,
+      -9,
+      6.5
+     ],
+     "show": "w7",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "3",
+     "pos": [
+      0,
+      -9,
+      6.5
+     ],
+     "show": "w8",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "4",
+     "pos": [
+      -4,
+      -9,
+      6.5
+     ],
+     "show": "w10",
+     "size": 0.62,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "text": "But last night, I counted again. Mom. Dad. Mia. Me. And Kai. Five.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "kai": [
+     -4,
+     -10,
+     0
+    ],
+    "red": [
+     -9.4,
+     -1.2,
+     28
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.06,
+     "face": "blank"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w12",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w9",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w11"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      8,
+      -9,
+      6.5
+     ],
+     "show": "w6",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "2",
+     "pos": [
+      4,
+      -9,
+      6.5
+     ],
+     "show": "w7",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "3",
+     "pos": [
+      0,
+      -9,
+      6.5
+     ],
+     "show": "w8",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "5",
+     "pos": [
+      -4,
+      -9,
+      6.5
+     ],
+     "show": "w11",
+     "size": 0.62,
+     "color": "#ef4444"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      4,
+      -1,
+      4.6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -8,
+      4,
+      4.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     "w8",
+     0.7
+    ],
+    [
+     "heartbeat",
+     "w9",
+     0.8
+    ],
+    [
+     "stinger",
+     "w11",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "I don't have a brother. But Kai was sitting in my chair. And he was smiling at me.",
+   "set": "family_table",
+   "place": {
+    "red": [
+     -9.4,
+     -1.2,
+     28
+    ],
+    "kai": [
+     -4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w15",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -16
+    },
+    {
+     "at": "w12",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w15"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -4,
+      -1,
+      4.6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -8,
+      4,
+      4.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "dread",
+     "w5",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Mom, who is that, I said. Mom laughed. That's Kai, she said. He has always lived here.",
+   "set": "family_table",
+   "place": {
+    "red": [
+     -8.6,
+     -1.0,
+     30
+    ],
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "kai": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "face": "creepy",
+     "seated": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.05,
+     "face": "creepy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -4,
+      2
+     ],
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w8",
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w14"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w12",
+     "on": [
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "punch": "w14"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      4,
+      -1,
+      4.6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -7,
+      3,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And there he was, in our family photo.",
+   "set": "family_table",
+   "place": {
+    "red": [
+     -3.6,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "prop:photo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w7"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "family_photo_extra",
+     "name": "photo",
+     "pos": [
+      -5.5,
+      -12.6,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -5.5,
+      -9,
+      7.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "stinger",
+     "w7",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "The clock said midnight. I had until morning.",
+   "set": "family_table",
+   "place": {
+    "red": [
+     5.5,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_face",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w3"
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wall_clock",
+     "name": "clock",
+     "pos": [
+      5.5,
+      -12.6,
+      5.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      5.5,
+      -9,
+      7.5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      5.5,
+      4,
+      6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     0,
+     1
+    ],
+    [
+     "tick",
+     0.5,
+     1
+    ],
+    [
+     "tick",
+     1.0,
+     1
+    ],
+    [
+     "heartbeat",
+     "w6",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "So I ran through the dark to Grandma's house.",
+   "set": "driveway",
+   "place": {
+    "red": [
+     7,
+     -8,
+     30
+    ],
+    "kai": [
+     -8.5,
+     -13,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.2,
+      7
+     ],
+     "stop": false
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "look": "horror_night",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -3,
+      -4,
+      6
+     ]
+    }
+   ],
+   "not_shown": {
+    "grandma's": "on the way"
+   },
+   "sfx": [
+    [
+     "heartbeat",
+     0,
+     0.8
+    ],
+    [
+     "heartbeat",
+     1.2,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Grandma locked the door. And she told me a secret second rule.",
+   "set": "grandma_room",
+   "place": {
+    "grandma": [
+     3.2,
+     -6.4,
+     50
+    ],
+    "red": [
+     -3.6,
+     -1.4,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "look",
+     "at": 0,
+     "turn": 40
+    },
+    {
+     "who": "grandma",
+     "do": "turn",
+     "at": "w4-0.2",
+     "yaw": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hips",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "grandma",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.85,
+      -8.75,
+      0
+     ],
+     "scale": 1.06
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "door_close",
+     "w1",
+     0.9
+    ],
+    [
+     "metal",
+     "w3",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "The extra one looks like us. It talks like us. But when it counts, it always forgets itself.",
+   "set": "grandma_room",
+   "place": {
+    "grandma": [
+     5.4,
+     -1.6,
+     -14
+    ],
+    "red": [
+     1.5,
+     0,
+     0
+    ],
+    "red2": [
+     -3.1,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "red2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red2",
+     "do": "show",
+     "at": "w3"
+    },
+    {
+     "who": "red2",
+     "do": "wave",
+     "at": "w7",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w3",
+     "turn": -35
+    },
+    {
+     "who": "red2",
+     "do": "point",
+     "at": "w13",
+     "xy": [
+      1.5,
+      3
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "red2",
+     "do": "face",
+     "at": "w16",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "red2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w3"
+    },
+    {
+     "at": "w10",
+     "on": "red2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w15",
+     "on": "red2",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w16"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.85,
+      -8.75,
+      0
+     ],
+     "scale": 1.06
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w3",
+     0.6
+    ],
+    [
+     "dread",
+     "w11",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Then somebody knocked. Three times.",
+   "set": "grandma_room",
+   "place": {
+    "grandma": [
+     4.6,
+     -2.4,
+     20
+    ],
+    "red": [
+     -6.6,
+     -1.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w2"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "grandma",
+      "prop:door",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      0,
+      -8.7,
+      0
+     ],
+     "size": [
+      6,
+      2,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.85,
+      -8.75,
+      0
+     ],
+     "scale": 1.06
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w2",
+     1.3
+    ],
+    [
+     "wood_knock",
+     "w3",
+     1.3
+    ],
+    [
+     "wood_knock",
+     "w4",
+     1.4
+    ]
+   ]
+  },
+  {
+   "text": "Leo, come home, said Mom's voice. Grandma turned white.",
+   "set": "grandma_room",
+   "place": {
+    "grandma": [
+     3.4,
+     -1.6,
+     8
+    ],
+    "red": [
+     -3.0,
+     -4.6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_face",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w6",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.85,
+      -8.75,
+      0
+     ],
+     "scale": 1.06
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      3.4,
+      3,
+      5
+     ],
+     "show": "w7"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "mom's": "only her voice, behind the door"
+   },
+   "sfx": [
+    [
+     "heartbeat",
+     "w6",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Don't open it, she said. Your mom never knocks.",
+   "set": "grandma_room",
+   "place": {
+    "grandma": [
+     3.2,
+     -1.6,
+     -20
+    ],
+    "red": [
+     -2.6,
+     -2.2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      -3
+     ],
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.85,
+      -8.75,
+      0
+     ],
+     "scale": 1.06
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     "w5",
+     0.9
+    ],
+    [
+     "heartbeat",
+     "w8",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "But the door opened anyway. It was Kai. And his smile was much too big.",
+   "set": "grandma_room",
+   "place": {
+    "kai": [
+     0,
+     -10.6,
+     0
+    ],
+    "grandma": [
+     6.2,
+     -2.4,
+     30
+    ],
+    "red": [
+     -5.6,
+     -2.2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "at": "w5",
+     "to": [
+      0,
+      -6.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w9",
+     "face": "creepy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "kai",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w14"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.85,
+      -8.75,
+      0
+     ],
+     "scale": 1.06,
+     "path": [
+      [
+       0,
+       -1.85,
+       -8.75,
+       0
+      ],
+      [
+       "w2",
+       -1.85,
+       -8.75,
+       0
+      ],
+      [
+       "w3+0.5",
+       -1.85,
+       -8.75,
+       -98
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      -4,
+      6
+     ],
+     "show": "w3"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "door_open",
+     "w2",
+     1.0
+    ],
+    [
+     "dread",
+     "w3",
+     0.8
+    ],
+    [
+     "stinger",
+     "w9",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "In the morning, there will be four again, he said. And you won't be one of them.",
+   "set": "grandma_room",
+   "place": {
+    "kai": [
+     0,
+     -4.6,
+     -10
+    ],
+    "red": [
+     -6.4,
+     -1.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w11",
+     "xy": [
+      -3.2,
+      2
+     ],
+     "face": "creepy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w11"
+    },
+    {
+     "at": "w14",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.85,
+      -8.75,
+      0
+     ],
+     "scale": 1.06,
+     "path": [
+      [
+       0,
+       -1.85,
+       -8.75,
+       -98
+      ],
+      [
+       1,
+       -1.85,
+       -8.75,
+       -98
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      0,
+      6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "4",
+     "pos": [
+      0,
+      -4.6,
+      7.2
+     ],
+     "show": "w6",
+     "size": 0.62,
+     "color": "#ef4444",
+     "hide": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     "w11",
+     1.0
+    ],
+    [
+     "heartbeat",
+     "w14",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "I ran home.",
+   "set": "driveway",
+   "place": {
+    "red": [
+     3,
+     -12,
+     0
+    ],
+    "kai": [
+     -1,
+     -22,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3,
+      8
+     ],
+     "stop": false
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1,
+      -12
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "look": "horror_night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      1,
+      0,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I turned on every light. I woke up everybody. Count, I said. Right now.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "red": [
+     -3.4,
+     -1.4,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "sleep",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "sleep"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "sleep",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "sleep"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "sleep",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "sleep"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w9",
+     "xy": [
+      3,
+      3
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w12",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w4"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "mom",
+      "dad",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "kick": "w6"
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w13"
+    }
+   ],
+   "props": [
+    {
+     "prop": "flash",
+     "name": "flash1",
+     "pos": [
+      0,
+      2,
+      8
+     ],
+     "show": "w4",
+     "hide": "w4+0.15"
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "light": "the room is bright"
+   },
+   "sfx": [
+    [
+     "ui_toggle",
+     "w4",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Mom counted five. Dad counted five. Mia counted five.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "worried",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "nod",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    },
+    {
+     "at": "w3",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w5"
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w8"
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "pos": [
+      8,
+      -9,
+      6.5
+     ],
+     "show": "w2",
+     "size": 0.62,
+     "color": "#ef4444"
+    },
+    {
+     "text": "5",
+     "pos": [
+      4,
+      -9,
+      6.5
+     ],
+     "show": "w5",
+     "size": 0.62,
+     "color": "#ef4444"
+    },
+    {
+     "text": "5",
+     "pos": [
+      0,
+      -9,
+      6.5
+     ],
+     "show": "w8",
+     "size": 0.62,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     "w1",
+     0.8
+    ],
+    [
+     "heartbeat",
+     "w4",
+     0.9
+    ],
+    [
+     "heartbeat",
+     "w7",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Then Kai stepped out of the dark. Mom, Dad, Mia, Leo, he said. Four.",
+   "set": "family_table",
+   "place": {
+    "kai": [
+     -9.5,
+     -1.6,
+     -40
+    ],
+    "red": [
+     4.6,
+     -0.6,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -3.2,
+      0.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 0
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      4,
+      4
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w9",
+     "xy": [
+      0,
+      5
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w11",
+     "face": "creepy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w13"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": [
+      "kai",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w13"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -3,
+      5,
+      6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "4",
+     "pos": [
+      -3.2,
+      0.4,
+      6.9
+     ],
+     "show": "w13",
+     "size": 0.62,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "The whole room went quiet. You forgot somebody, I said. You forgot yourself.",
+   "set": "family_table",
+   "place": {
+    "kai": [
+     -3.2,
+     0,
+     14
+    ],
+    "red": [
+     3.4,
+     0,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -3,
+      2
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11",
+     "face": "furious"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w12",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w12"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      4.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "stinger",
+     "w12",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Kai stopped smiling.",
+   "set": "family_table",
+   "place": {
+    "kai": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w1",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      4.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Every light turned red. He grew and grew, until his head hit the ceiling.",
+   "set": "family_table",
+   "place": {
+    "kai": [
+     -2.4,
+     -0.6,
+     0
+    ],
+    "red": [
+     4.4,
+     1.4,
+     14
+    ],
+    "mia": [
+     8.0,
+     -0.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "creepy_red"
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "at": "w5",
+     "to": 1.35,
+     "dur": 0.3
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "at": "w7",
+     "to": 1.75,
+     "dur": 0.3
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "at": "w8",
+     "to": 2.15,
+     "dur": 0.9
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hips",
+     "face": "creepy_red",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_head",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w3"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "prop:big1",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": [
+      "prop:big2",
+      "red"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w13"
+    }
+   ],
+   "frames": [
+    {
+     "name": "big1",
+     "pos": [
+      -2.4,
+      -0.6,
+      0
+     ],
+     "size": [
+      5,
+      2,
+      8
+     ]
+    },
+    {
+     "name": "big2",
+     "pos": [
+      -2.4,
+      -0.6,
+      2
+     ],
+     "size": [
+      6,
+      2,
+      9
+     ]
+    }
+   ],
+   "look": "red_room",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w2",
+     0.8
+    ],
+    [
+     "dread",
+     "w5",
+     1.0
+    ],
+    [
+     "thud",
+     "w11",
+     1.2
+    ],
+    [
+     "stinger",
+     "w8",
+     1.0
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "And then, he was gone. Even from the photo.",
+   "set": "family_table",
+   "place": {
+    "kai": [
+     -1.6,
+     -0.6,
+     0
+    ],
+    "red": [
+     4.6,
+     1.0,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "grow",
+     "at": 0,
+     "to": 2.15,
+     "dur": 0.01
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "creepy_red"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:big2",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w4"
+    },
+    {
+     "at": "w5",
+     "on": "prop:photo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "big2",
+     "pos": [
+      -1.6,
+      -0.6,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      11
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "family_photo_extra",
+     "name": "photo",
+     "pos": [
+      -5.5,
+      -12.6,
+      5.0
+     ],
+     "hide": "w6"
+    },
+    {
+     "prop": "family_photo",
+     "name": "photo 2",
+     "pos": [
+      -5.5,
+      -12.6,
+      5.0
+     ],
+     "show": "w6"
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -5.5,
+      -9,
+      7.5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      0,
+      6,
+      7
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     1.0
+    ],
+    [
+     "ui_pop",
+     "w6",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "The sun came up. We were safe.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     6.9,
+     -1.6,
+     8
+    ],
+    "dad": [
+     -6.9,
+     -1.6,
+     -8
+    ],
+    "mia": [
+     2.4,
+     0.4,
+     4
+    ],
+    "red": [
+     -2.4,
+     0.4,
+     -4
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "mia",
+      "red",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "punch": "w6"
+    }
+   ],
+   "look": "sunrise",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bird",
+     0,
+     0.6
+    ],
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Mom hugged me, and Dad made pancakes.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     1.6,
+     0,
+     0
+    ],
+    "red": [
+     -1.4,
+     0,
+     0
+    ],
+    "dad": [
+     -6.0,
+     -0.8,
+     -6
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": "w1",
+     "to": "red",
+     "until": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "pancakes"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w6"
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pancakes",
+     "name": "pancakes 2",
+     "pos": [
+      0,
+      -6,
+      3.1
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That night, I counted one last time. Mom. Dad. Mia. Three. Perfect.",
+   "set": "family_table",
+   "place": {
+    "mom": [
+     8,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "red": [
+     -8.4,
+     -1.0,
+     26
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w7",
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": "w8",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w9",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w11"
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      4,
+      -1,
+      4.6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -8,
+      4,
+      4.6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "pos": [
+      8,
+      -9,
+      6.5
+     ],
+     "show": "w7",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "2",
+     "pos": [
+      4,
+      -9,
+      6.5
+     ],
+     "show": "w8",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "3",
+     "pos": [
+      0,
+      -9,
+      6.5
+     ],
+     "show": "w9",
+     "size": 0.62,
+     "color": "#facc15"
+    },
+    {
+     "text": "3",
+     "pos": [
+      -8.4,
+      -1.4,
+      6.8
+     ],
+     "show": "w10",
+     "size": 0.62,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "text": "So I turned off the light. Wait. Three?",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     1.6,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      1.6,
+      5,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lamp glow",
+     "pos": [
+      3,
+      4,
+      5
+     ],
+     "hide": "w3"
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -1,
+      4,
+      6
+     ],
+     "hide": "w3"
+    }
+   ],
+   "look": "room_night",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "light": "the lamp goes off"
+   },
+   "sfx": [
+    [
+     "ui_toggle",
+     "w3",
+     1.0
+    ],
+    [
+     "heartbeat",
+     "w6",
+     1.0
+    ],
+    [
+     "stinger",
+     "w7",
+     1.2
+    ]
+   ]
+  }
+ ]
+}

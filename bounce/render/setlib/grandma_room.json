@@ -1,0 +1,15 @@
+{
+ "use": "grandma's house, old living room, front door, knock at the door, someone at the door, fireplace",
+ "look": "horror_room",
+ "surface": "wood",
+ "ambience": null,
+ "stage": [
+  -10,
+  -7,
+  10,
+  8
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}
