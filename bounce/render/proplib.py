@@ -973,6 +973,90 @@ def street_lamp_off(k):
     _street_lamp(k, False)
 
 
+# ---- the counter kit ("The Lie COUNTER", 2026-12-29)
+_SEG = {"0": "abcdef", "1": "bc", "2": "abged", "3": "abgcd", "4": "fgbc", "5": "afgcd", "6": "afgedc", "7": "abc",
+        "8": "abcdefg", "9": "abcdfg"}
+
+
+def counter(k, arg=""):
+    """Worn on the left wrist: "counter@07#e8b48f#2563eb" = red number (or "blank", "v1" / "v2" = black veins, thin and
+    swollen), skin colour, optional colour of a pulled-up sleeve. Reads the right way round when the arm is lifted sideways."""
+    a = (arg or "blank").split("#")
+    what, skin, cuff = a[0], "#" + (a[1] if len(a) > 1 else "f2c6a0"), a[2] if len(a) > 2 else None
+    k.box((1.05, 1.05, 1.06), (0, 0, 0.55), skin, rough=0.6, bevel=0.03)
+    if cuff:
+        for z in (1.12, 1.3):
+            k.box((1.2, 1.2, 0.2), (0, 0, z), "#" + cuff, rough=0.85, bevel=0.07)
+
+    def put(face, r, u, w, h, color, d=0.03, emit=0.0, rot=0.0):
+        """A flat box on the front or outer side of the arm; r / u = right / up as read."""
+        if face == "front":
+            ob = k.box((h, d, w), (-u, 0.53, 0.55 - r), color, rot=(0, rot, 0), emit=emit, bevel=0)
+        else:
+            ob = k.box((d, h, w), (-0.53, u, 0.55 + r), color, rot=(rot, 0, 0), emit=emit, bevel=0)
+        ob.visible_shadow = False
+        return ob
+    for face in ("front", "outer"):
+        if what.isdigit():
+            put(face, 0, 0, 0.98, 0.8, "#1c0507")
+            for i, ch in enumerate(what[-2:].rjust(2, "0")):
+                c, W, H, t = (-0.24, 0.24)[i], 0.32, 0.58, 0.09
+                for g in _SEG[ch]:
+                    r, u, w, h = {"a": (0, H / 2, W, t), "g": (0, 0, W, t), "d": (0, -H / 2, W, t),
+                                  "b": (W / 2, H / 4, t, H / 2), "c": (W / 2, -H / 4, t, H / 2),
+                                  "f": (-W / 2, H / 4, t, H / 2), "e": (-W / 2, -H / 4, t, H / 2)}[g]
+                    put(face, c + r, u, w, h, "#ff1a24", d=0.07, emit=3.2)
+        elif what[0] == "v":
+            f = 1.0 if what == "v1" else 1.75
+            for (r0, u0, r1, u1, w) in ((-.52, .05, -.22, -.08, .075), (-.22, -.08, .08, .1, .07), (.08, .1, .5, 0, .055),
+                                        (-.22, -.08, .02, -.34, .05), (.02, -.34, .34, -.4, .035), (.08, .1, .3, .36, .05),
+                                        (-.4, 0, -.2, .3, .045), (-.2, .3, .02, .42, .03), (.3, .05, .48, -.2, .035)):
+                L = math.hypot(r1 - r0, u1 - u0) + 0.04
+                an = math.degrees(math.atan2(u1 - u0, r1 - r0))
+                put(face, (r0 + r1) / 2, (u0 + u1) / 2, L, w * f, "#07060a", d=0.03 * f, rot=-an if face == "front" else an)
+
+
+def sleeve_glow(k):
+    """Something red lights up under the left sleeve."""
+    k.box((1.09, 1.09, 0.1), (0, 0, 0.3), "#ff1a24", emit=3.5, bevel=0)
+    _light(k, (-0.2, 1.0, 0.2), "#ff2a30", 14.0, 0.3)
+
+
+def milk_glass(k):
+    k.cyl(0.36, 1.15, (0, 0, 0.58), "#8fa6b4", r2=0.42, sides=20, rough=0.1)
+    k.cyl(0.385, 0.9, (0, 0, 0.5), "#cfc8ba", r2=0.425, sides=20, rough=0.4)
+    k.cyl(0.4, 0.05, (0, 0, 1.0), "#d8d2c6", sides=20, rough=0.4)
+
+
+def veggies(k):
+    """A plate full of broccoli, carrots and peas."""
+    k.cyl(1.25, 0.14, (0, 0, 0.07), "#ffffff", r2=1.4, sides=28, rough=0.25)
+    for (x, y, r) in ((-0.55, 0.25, 0.36), (0.1, -0.4, 0.42), (-0.35, -0.55, 0.3)):
+        k.cyl(0.15, 0.45, (x, y, 0.35), "#9ccc65", sides=10)
+        for (dx, dy, dz) in ((0, 0, 0.62), (-0.24, 0.05, 0.52), (0.22, 0.1, 0.52), (0.02, 0.22, 0.5), (0, -0.2, 0.5)):
+            k.sphere(r * 0.72, (x + dx, y + dy, 0.2 + dz), "#2e8b3d", rough=0.95)
+    for (x, y, a) in ((0.65, 0.45, 30), (0.75, 0.05, -20), (0.35, 0.65, 70)):
+        k.cyl(0.16, 0.8, (x, y, 0.3), "#ff8a1f", rot=(90, 0, a), r2=0.07, sides=12)
+    for i in range(9):
+        k.sphere(0.1, (0.55 + 0.16 * (i % 3), -0.65 + 0.16 * (i // 3), 0.2), "#7ed957")
+
+
+def siren_pole(k, on=False):
+    """The town siren: a tall pole with two loudspeaker horns and a red beacon."""
+    k.cyl(0.4, 0.5, (0, 0, 0.25), "#374151", sides=12)
+    k.cyl(0.17, 7.2, (0, 0, 3.8), "#6b7280", sides=12, bevel=0)
+    for d in (-1, 1):
+        k.cyl(0.2, 1.3, (d * 0.75, 0.45, 7.0), "#e5e7eb", rot=(-90, 0, -d * 28), r2=0.75, sides=20)
+    k.box((1.1, 0.7, 0.5), (0, 0, 7.0), "#374151")
+    k.cyl(0.42, 0.7, (0, 0, 7.85), "#ff1a1a" if on else "#7f1d1d", r2=0.34, sides=18, emit=5.0 if on else 0.0)
+    if on:
+        _light(k, (0, 1.6, 7.6), "#ff2020", 900.0, 0.8)
+
+
+def siren_pole_on(k):
+    siren_pole(k, True)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -981,12 +1065,13 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon fire_pit flames flames_low smoke_puff night_light_moon pine_wall "
     "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash family_photo family_photo_extra wall_clock cold_light "
     "ground_shadow ground_shadow_leo wall_shadow wall_shadow_eyes flashlight flashlight_off backpack_light backpack_light_off backpack lead_shoe lead_shoes "
-    "street_lamp street_lamp_off doorway").split()}
+    "street_lamp street_lamp_off doorway counter sleeve_glow milk_glass veggies siren_pole siren_pole_on").split()}
 
 
 def build(name, parent=None):
+    name, _, arg = name.partition("@")
     k = Kit("prop_" + name)
-    BUILDERS[name](k)
+    BUILDERS[name](k, arg) if arg and name == "counter" else BUILDERS[name](k)
     if parent is not None:
         k.root.parent = parent
     return k.root

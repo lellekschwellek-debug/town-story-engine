@@ -536,7 +536,7 @@ def build_beat(plan, i):
         elif verb == "hop":
             J.hop(a, t, scene=S)
         elif verb == "pose":
-            A.pose(a, t, d["pose"], face=d.get("face"))
+            A.pose(a, t, d["pose"], dur=d.get("dur"), face=d.get("face"))
             reactions.append((t, a))
         elif verb == "look":
             A.look(a, t, turn=d.get("turn", 0.0), nod=d.get("nod", 0.0))

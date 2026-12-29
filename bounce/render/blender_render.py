@@ -184,10 +184,10 @@ for aname, items in (data.get("held") or {}).items():
             for part, off in _worn(kind):
                 par = rigs[aname]["root"] if part == "root" else rigs[aname]["parts"][part]
                 import proplib
-                rt = proplib.build(kind.split("@")[0], parent=par)
+                rt = proplib.build(kind, parent=par)
                 z = off[2] if off[2] is not None else min(c[2] for c in par.bound_box) - 0.06
                 yaw = 0.0
-                if part == "root":           # "ground_shadow@120" = the shadow points that way (0 = in front of him)
+                if part == "root":            # "ground_shadow@120" = the shadow points that way (0 = in front of him)
                     yaw = float(kind.split("@")[1]) if "@" in kind else 0.0
                 rt.location, rt.rotation_euler = (off[0], off[1], z), (0, 0, math.radians(yaw))
                 HELD.setdefault(aname, []).append(([rt] + list(rt.children_recursive), t0, t1))

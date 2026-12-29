@@ -418,6 +418,18 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Props:** `flashlight[_off]` (hand), `wall_shadow[_eyes]`, `ground_shadow` (floor), `lead_shoes`, `street_lamp[_off]`.
 - **Example:** `scripts/own_shadow.plan.json`.
 
+### Counter kit: "The Lie COUNTER" (2026-12-29)
+
+- **Worn item `counter`** (verb `wear`): `counter@07#ffd3b0#2f74e0` = red number, skin colour, optional colour of the pulled-up
+  sleeve. Instead of a number: `blank`, or `v1` / `v2` (black veins, thin / swollen; swap them every 0.36 s to pulse). It sits on
+  the left wrist and reads the right way round with `{"do": "pose", "pose": {"larm.raise": 84}, "keep": true}`. Count down with
+  several `wear` actions, each `until` the next one starts. Close-up: a `frames` box 2.4 studs beside the person, 3.4 high.
+- **`sleeve_glow`** (wear): red light under the sleeve; switch it on and off so it blinks.
+- **Props:** `milk_glass` (hand), `veggies`, `siren_pole[_on]`. **Sounds:** `siren`, `beep`, `creak`.
+- **Look `room_open`:** dark bedroom without the painted door; stand a `doorway` at [-6, 9.7] (yaw 180) and a `door_leaf` there.
+- **`pose` takes `"dur"`** (slow head tilt: 0.5).
+- **Example:** `scripts/lie_counter.plan.json`; scene list with times: `scripts/lie_counter.md`.
+
 ## 4. Render
 
 ```

@@ -620,7 +620,8 @@
    "need": [
     "verb:walk",
     "verb:run",
-    "verb:sneak"
+    "verb:sneak",
+    "verb:carry"
    ]
   },
   {
@@ -1230,6 +1231,67 @@
    "need": [
     "set:driveway",
     "set:night_street"
+   ]
+  },
+  {
+   "words": [
+    "counter",
+    "wrist"
+   ],
+   "need": [
+    "held:counter"
+   ]
+  },
+  {
+   "words": [
+    "sleeve",
+    "sleeves",
+    "cuff"
+   ],
+   "need": [
+    "held:counter",
+    "held:sleeve_glow"
+   ]
+  },
+  {
+   "words": [
+    "milk"
+   ],
+   "need": [
+    "held:milk_glass"
+   ]
+  },
+  {
+   "words": [
+    "vegetables"
+   ],
+   "need": [
+    "prop:veggies"
+   ]
+  },
+  {
+   "words": [
+    "siren",
+    "sirens"
+   ],
+   "need": [
+    "prop:siren"
+   ]
+  },
+  {
+   "words": [
+    "veins"
+   ],
+   "need": [
+    "held:counter"
+   ]
+  },
+  {
+   "words": [
+    "teacher"
+   ],
+   "need": [
+    "set:school_hall"
    ]
   }
  ]

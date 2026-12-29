@@ -1,0 +1,4951 @@
+{
+ "cast": {
+  "ben": "ben",
+  "mia": "mia",
+  "theo": "theo",
+  "nora": "nora",
+  "zoe": "zoe",
+  "kai": "kai",
+  "dad": "dad",
+  "milo": "milo",
+  "tess": "tess",
+  "kid": "nora",
+  "maya": "nora",
+  "jax": "jax",
+  "mr": "principal",
+  "teacher": "teacher",
+  "doctor": "doctor",
+  "mom": "mom"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, everyone is born with a digital counter on their wrist\u2014",
+   "set": "night_street",
+   "place": {
+    "ben": [
+     0.6,
+     -9,
+     0
+    ],
+    "mia": [
+     -3.6,
+     -7.5,
+     0
+    ],
+    "theo": [
+     4.6,
+     -7.8,
+     0
+    ],
+    "nora": [
+     9.4,
+     -9,
+     0
+    ],
+    "zoe": [
+     -10.2,
+     -11,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0.6,
+      1.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "ben",
+     "do": "vanish",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@02#f0a878",
+     "until": 0.3
+    },
+    {
+     "who": "ben",
+     "do": "wear",
+     "at": 0.3,
+     "item": "counter@01#f0a878",
+     "until": 0.6
+    },
+    {
+     "who": "ben",
+     "do": "wear",
+     "at": 0.6,
+     "item": "counter@00#f0a878"
+    },
+    {
+     "who": "mia",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@10#a86f4a"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@07#8a5a3c#37b24d"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@04#f3c9a0#b794e6"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@09#ffd9c0#f58fb0"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hook",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "theo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "hook",
+     "pos": [
+      0.4,
+      -1.5,
+      0
+     ],
+     "size": [
+      6,
+      1,
+      7
+     ]
+    },
+    {
+     "name": "wrist",
+     "pos": [
+      -6.0,
+      -7.0,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "siren_pole_on",
+     "name": "siren",
+     "pos": [
+      -4.8,
+      -2,
+      0
+     ],
+     "hide": "w5"
+    },
+    {
+     "prop": "siren_pole",
+     "name": "siren off",
+     "pos": [
+      -4.8,
+      -2,
+      0
+     ],
+     "show": "w5",
+     "hide": "w5+0.05"
+    },
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    }
+   ],
+   "look": "shadow_night",
+   "sfx": [
+    [
+     "siren",
+     0,
+     0.8
+    ],
+    [
+     "ui_drop",
+     0.3,
+     1
+    ],
+    [
+     "ui_drop",
+     0.6,
+     1
+    ],
+    [
+     "whoosh",
+     "w3",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "and it tracks how many lies you are allowed to tell.",
+   "set": "family_table",
+   "place": {
+    "kai": [
+     -2.6,
+     1.2,
+     0
+    ],
+    "dad": [
+     3.6,
+     0.4,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@07#8a5a3c#c9971c",
+     "until": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "wear",
+     "at": "w5",
+     "item": "counter@06#8a5a3c#c9971c",
+     "until": "w8"
+    },
+    {
+     "who": "kai",
+     "do": "wear",
+     "at": "w8",
+     "item": "counter@05#8a5a3c#c9971c"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w5",
+     "turn": -25
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "dad",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      2.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -5.0,
+      1.7,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp_broken",
+     "pos": [
+      0.6,
+      3.0,
+      0
+     ]
+    }
+   ],
+   "look": "room",
+   "sfx": [
+    [
+     "ui_drop",
+     "w5",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w8",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Most people start with ten.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     4.9,
+     0,
+     0
+    ],
+    "milo": [
+     0,
+     0.6,
+     0
+    ],
+    "zoe": [
+     -4.9,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@10#a86f4a"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@10#7a4b32"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@10#ffd9c0#f58fb0"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "milo",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Every time you lie, the red numbers drop by one.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     1.4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@08#ffd9c0#f58fb0",
+     "until": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "wear",
+     "at": "w3",
+     "item": "counter@07#ffd9c0#f58fb0",
+     "until": "w6"
+    },
+    {
+     "who": "zoe",
+     "do": "wear",
+     "at": "w6",
+     "item": "counter@06#ffd9c0#f58fb0",
+     "until": "w9"
+    },
+    {
+     "who": "zoe",
+     "do": "wear",
+     "at": "w9",
+     "item": "counter@05#ffd9c0#f58fb0"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -1.0,
+      0.5,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w3",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w6",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w9",
+     0.9
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "As long as you still have numbers left, you live a completely normal life.",
+   "set": "park",
+   "place": {
+    "ben": [
+     25,
+     -1.6,
+     90
+    ],
+    "mia": [
+     -1,
+     2.8,
+     0
+    ],
+    "theo": [
+     -6.4,
+     3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@08#f0a878"
+    },
+    {
+     "who": "mia",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@06#a86f4a"
+    },
+    {
+     "who": "theo",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@03#8a5a3c#37b24d"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "ride",
+     "at": "w7",
+     "to": [
+      15,
+      -1.6
+     ],
+     "until": "w13+1"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w9",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "hop",
+     "at": "w12",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -48,
+     "follow": true
+    },
+    {
+     "at": "w12",
+     "on": [
+      "mia",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      25,
+      -1.6,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "But if your counter ever hits zero, the town sirens go off, and you vanish before sunrise.",
+   "set": "night_street",
+   "place": {
+    "tess": [
+     1.0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@01#ffd9c0#4b5540",
+     "until": "w6"
+    },
+    {
+     "who": "tess",
+     "do": "wear",
+     "at": "w6",
+     "item": "counter@00#ffd9c0#4b5540"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w10",
+     "pose": "hands_on_head",
+     "face": "scream"
+    },
+    {
+     "who": "tess",
+     "do": "vanish",
+     "at": "w14"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "prop:sir",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w14"
+    },
+    {
+     "at": "w16",
+     "on": "prop:hole",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -1.4,
+      -0.5,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    },
+    {
+     "name": "sir",
+     "pos": [
+      -4.6,
+      -4,
+      3.4
+     ],
+     "size": [
+      5,
+      1,
+      6
+     ]
+    },
+    {
+     "name": "hole",
+     "pos": [
+      -1.5,
+      -3,
+      0
+     ],
+     "size": [
+      9,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "siren_pole",
+     "name": "siren off",
+     "pos": [
+      -4.6,
+      -4,
+      0
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "siren_pole_on",
+     "name": "siren",
+     "pos": [
+      -4.6,
+      -4,
+      0
+     ],
+     "show": "w9"
+    },
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    }
+   ],
+   "look": "shadow_night",
+   "sfx": [
+    [
+     "ui_drop",
+     "w6",
+     1
+    ],
+    [
+     "stinger",
+     "w6",
+     0.6
+    ],
+    [
+     "siren",
+     "w9",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w14",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone here learns to live with it.",
+   "set": "night_street",
+   "place": {
+    "dad": [
+     4.4,
+     -5,
+     0
+    ],
+    "milo": [
+     0,
+     -7,
+     0
+    ],
+    "theo": [
+     -4.4,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@05#ffd3b0#b9bcc0"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@02#7a4b32"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@07#8a5a3c#37b24d"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      4.4,
+      1
+     ],
+     "stop": false
+    },
+    {
+     "who": "milo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      -1
+     ],
+     "stop": false
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -4.4,
+      1
+     ],
+     "stop": false
+    },
+    {
+     "who": "milo",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "milo",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "look": "shadow_day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My older sister Maya wasted six of hers as a kid just trying to get out of eating vegetables,",
+   "set": "family_table",
+   "place": {
+    "kid": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "seated": true,
+     "face": "furious"
+    },
+    {
+     "who": "kid",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "kid",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@10#f3c9a0#b794e6",
+     "until": "w4"
+    },
+    {
+     "who": "kid",
+     "do": "wear",
+     "at": "w4",
+     "item": "counter@09#f3c9a0#b794e6",
+     "until": "w5"
+    },
+    {
+     "who": "kid",
+     "do": "wear",
+     "at": "w5",
+     "item": "counter@08#f3c9a0#b794e6",
+     "until": "w7"
+    },
+    {
+     "who": "kid",
+     "do": "wear",
+     "at": "w7",
+     "item": "counter@07#f3c9a0#b794e6",
+     "until": "w10"
+    },
+    {
+     "who": "kid",
+     "do": "wear",
+     "at": "w10",
+     "item": "counter@06#f3c9a0#b794e6",
+     "until": "w12"
+    },
+    {
+     "who": "kid",
+     "do": "wear",
+     "at": "w12",
+     "item": "counter@05#f3c9a0#b794e6",
+     "until": "w15"
+    },
+    {
+     "who": "kid",
+     "do": "wear",
+     "at": "w15",
+     "item": "counter@04#f3c9a0#b794e6"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "look",
+     "at": "w11",
+     "turn": 30
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": "w11",
+     "face": "furious"
+    },
+    {
+     "who": "kid",
+     "do": "look",
+     "at": "w14",
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:kidbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "kid",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w17",
+     "on": "prop:veggies",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "kick": "w18"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -1.75,
+      -9.6,
+      2.6
+     ],
+     "size": [
+      2.6,
+      1,
+      2.4
+     ]
+    },
+    {
+     "name": "kidbox",
+     "pos": [
+      0.3,
+      -8.5,
+      2
+     ],
+     "size": [
+      5,
+      1,
+      4.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "veggies",
+     "name": "veggies",
+     "pos": [
+      1.5,
+      -6.2,
+      2.8
+     ]
+    }
+   ],
+   "look": "room",
+   "not_shown": {
+    "eating": "she refuses to eat them"
+   },
+   "sfx": [
+    [
+     "ui_drop",
+     "w4",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w5",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w7",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w10",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w12",
+     0.9
+    ],
+    [
+     "ui_drop",
+     "w15",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "so now she is brutally honest about everything.",
+   "set": "driveway",
+   "place": {
+    "maya": [
+     2.8,
+     0,
+     -30
+    ],
+    "jax": [
+     -2.8,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@04#f3c9a0#b794e6"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "maya",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -2,
+      1.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "maya",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    }
+   ],
+   "look": "day",
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Our neighbor Mr. Henderson still has nine left because he barely speaks to anyone.",
+   "set": "driveway",
+   "place": {
+    "mr": [
+     -1.6,
+     0,
+     0
+    ],
+    "ben": [
+     4.0,
+     0.8,
+     24
+    ],
+    "nora": [
+     8.2,
+     0.4,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mr",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@09#8a5a3c#17181c"
+    },
+    {
+     "who": "mr",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mr",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w8+0.2",
+     "face": "joy"
+    },
+    {
+     "who": "mr",
+     "do": "pose",
+     "at": "w8",
+     "pose": "arms_crossed",
+     "face": "sus"
+    },
+    {
+     "who": "mr",
+     "do": "turn",
+     "at": "w11",
+     "yaw": 35
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w13",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mr",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w6"
+    },
+    {
+     "at": "w8",
+     "on": [
+      "mr",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": [
+      "mr",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -16,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -4.0,
+      0.5,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And my best friend Noah accidentally burned his last one yesterday",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     3.0,
+     0.4,
+     -10
+    ],
+    "kai": [
+     -2.0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@01#8a5a3c#c9971c"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w8",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -4.4,
+      0.9,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "when he told our teacher his dog ate his homework\u2014",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     2.2,
+     0.6,
+     -24
+    ],
+    "teacher": [
+     -3.4,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@01#8a5a3c#c9971c",
+     "until": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "wear",
+     "at": "w7",
+     "item": "counter@00#8a5a3c#c9971c"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:dogbox",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "kai",
+      "prop:wrist"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      1.0,
+      0.9,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    },
+    {
+     "name": "dogbox",
+     "pos": [
+      10.5,
+      0.6,
+      0
+     ],
+     "size": [
+      4,
+      1,
+      3
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pup1",
+     "style": "pup",
+     "scale": 1.0,
+     "at": [
+      11.2,
+      -0.2,
+      30
+     ],
+     "pecks": [
+      "w5",
+      "w6",
+      "w7"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework",
+     "name": "homework",
+     "pos": [
+      10.2,
+      1.8,
+      0.1
+     ]
+    }
+   ],
+   "not_shown": {
+    "ate": "the dog pecks at the homework"
+   },
+   "sfx": [
+    [
+     "bark",
+     "w6",
+     0.7
+    ],
+    [
+     "ui_drop",
+     "w7",
+     1
+    ],
+    [
+     "stinger",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "by this morning, his house was completely empty.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     6.9,
+     3.4,
+     130
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 10
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:house",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7"
+    }
+   ],
+   "frames": [
+    {
+     "name": "house",
+     "pos": [
+      -1.2,
+      -3,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pup1",
+     "style": "pup:sad",
+     "scale": 1.0,
+     "at": [
+      -2.6,
+      0.6,
+      -10
+     ]
+    }
+   ],
+   "look": "sunrise",
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.6
+    ],
+    [
+     "heartbeat",
+     "w7",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "As for me? My wrist has always been completely blank.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     1.4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w3",
+     "item": "counter@blank#ffd3b0#2f74e0"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w3",
+     "turn": 30
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w9",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w9"
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -1.0,
+      0.9,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "No red numbers, no ticking clock, nothing.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     6.2,
+     -1,
+     0
+    ],
+    "theo": [
+     -4.4,
+     -1,
+     0
+    ],
+    "jax": [
+     1.2,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@08#a86f4a"
+    },
+    {
+     "who": "theo",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@05#8a5a3c#37b24d"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@blank#ffd3b0#2f74e0"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w0",
+     "turn": -30
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": "w0",
+     "turn": 30
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w6",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "jax",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -1.2,
+      1.3,
+      2.3000000000000003
+     ],
+     "size": [
+      2.9,
+      1,
+      2.3
+     ]
+    }
+   ],
+   "not_shown": {
+    "clock": "the line says there is none"
+   },
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "The doctors couldn't explain it,",
+   "set": "doctor_office",
+   "place": {
+    "jax": [
+     2.4,
+     0.4,
+     -10
+    ],
+    "doctor": [
+     -3.2,
+     0.2,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@blank#ffd3b0#2f74e0"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "doctor",
+     "do": "look",
+     "at": 0,
+     "turn": 10,
+     "nod": 10
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "and my parents told me to keep it covered with long sleeves so nobody would get jealous.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     4.6,
+     -5.6,
+     -20
+    ],
+    "jax": [
+     0.4,
+     -4.8,
+     0
+    ],
+    "dad": [
+     -4.2,
+     -5.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@blank#ffd3b0#2f74e0",
+     "until": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "larm.raise": 0
+     },
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0.4,
+      -4.2
+     ]
+    },
+    {
+     "who": "dad",
+     "do": "nod",
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w6",
+     "turn": -20
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w13",
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w13",
+     "turn": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "room",
+   "sfx": [
+    [
+     "cloth",
+     "w8",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "For eighteen years, I thought I was completely immune to the rules.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     4.8,
+     -3.0,
+     -20
+    ],
+    "theo": [
+     -4.8,
+     -3.0,
+     20
+    ],
+    "jax": [
+     0,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@02#a86f4a"
+    },
+    {
+     "who": "theo",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@01#8a5a3c#37b24d"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      3.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w8",
+     "pose": "arms_crossed",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "jax",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w8"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I could lie whenever I wanted without a single consequence.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     2.4,
+     0.6,
+     -20
+    ],
+    "teacher": [
+     -3.0,
+     0.2,
+     26
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "face": "grin"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w8",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Until tonight.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:house",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "frames": [
+    {
+     "name": "house",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "size": [
+      12,
+      1,
+      9
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      0,
+      5,
+      5
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "sfx": [
+    [
+     "stinger",
+     0,
+     0.8
+    ],
+    [
+     "dread",
+     "w1",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I was sitting on my bed, scrolling on my phone, when I heard a faint, electronic beep coming from under my sleeve.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0.12,
+     "item": "phone",
+     "until": "w21+2"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.twist": 18,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.05
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0.25,
+     "nod": 14,
+     "turn": -8
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w12",
+     "turn": 25,
+     "nod": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w12",
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w16",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w17",
+     "turn": 28,
+     "nod": 24
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w16",
+     "item": "sleeve_glow",
+     "until": "w16+0.25"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w16+0.5",
+     "item": "sleeve_glow",
+     "until": "w16+0.75"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w18",
+     "item": "sleeve_glow",
+     "until": "w18+0.25"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w18+0.5",
+     "item": "sleeve_glow",
+     "until": "w18+0.75"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w21",
+     "item": "sleeve_glow",
+     "until": "w21+2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 35
+    },
+    {
+     "at": "w6",
+     "on": [
+      "jax",
+      "prop:lap"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -20
+    },
+    {
+     "at": "w10",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w15",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -40
+    },
+    {
+     "at": "w18",
+     "on": "prop:cuffbox",
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "world_az": true,
+     "punch": "w21"
+    }
+   ],
+   "frames": [
+    {
+     "name": "lap",
+     "pos": [
+      -4.4,
+      -3,
+      3
+     ],
+     "size": [
+      2.4,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "cuffbox",
+     "pos": [
+      -5.6,
+      -1.5,
+      2.3
+     ],
+     "size": [
+      2.2,
+      1,
+      2.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      1.5,
+      -1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -3,
+      5,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "beep",
+     "w16",
+     0.8
+    ],
+    [
+     "beep",
+     "w18",
+     0.8
+    ],
+    [
+     "beep",
+     "w21",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I frowned and pulled my cuff back.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "sleeve_glow",
+     "until": "w3+0.3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w3",
+     "turn": 30,
+     "nod": 12
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w3+0.3",
+     "item": "counter@01#ffd3b0#2f74e0"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "jax",
+      "prop:wrist"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -5.4,
+      -0.6,
+      4.0
+     ],
+     "size": [
+      2.6,
+      1,
+      2.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      1.5,
+      -1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -3,
+      5,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "cloth",
+     "w3",
+     1.2
+    ],
+    [
+     "beep",
+     "w5",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "For the first time in my life, glowing red numbers were burned into my skin. It didn't say ten. It said 01.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@01#ffd3b0#2f74e0"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0,
+     "turn": 30,
+     "nod": 10
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w15",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:wrist"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "world_az": true,
+     "kick": "w7"
+    },
+    {
+     "at": "w12",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w18",
+     "on": [
+      "jax",
+      "prop:wrist"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w19",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "world_az": true,
+     "kick": "w21"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -5.4,
+      -0.6,
+      4.0
+     ],
+     "size": [
+      2.6,
+      1,
+      2.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      1.5,
+      -1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -3,
+      5,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "dread",
+     "w7",
+     0.8
+    ],
+    [
+     "heartbeat",
+     "w18",
+     0.9
+    ],
+    [
+     "beep",
+     "w21",
+     0.8
+    ],
+    [
+     "stinger",
+     "w21",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My heart stopped.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@01#ffd3b0#2f74e0"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 60
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      1.5,
+      -1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -3,
+      5,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "heartbeat",
+     0,
+     1.2
+    ],
+    [
+     "heartbeat",
+     "w2",
+     1.2
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Before I could even process it, my bedroom door creaked open, and my mom walked in with a glass of warm milk.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ],
+    "mom": [
+     -6,
+     8.9,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "sleeve_glow"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w8",
+     "turn": 60
+    },
+    {
+     "who": "mom",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": "w10",
+     "item": "milk_glass"
+    },
+    {
+     "who": "mom",
+     "do": "carry",
+     "at": "w11",
+     "to": [
+      -2.4,
+      3.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w20",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": "w18-0.1",
+     "item": "milk_glass"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 212,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 215,
+     "world_az": true
+    },
+    {
+     "at": "w18",
+     "on": [
+      "mom",
+      "prop:milkbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 215,
+     "world_az": true,
+     "punch": "w21"
+    }
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      -6,
+      8,
+      0
+     ],
+     "size": [
+      5.4,
+      1,
+      7
+     ]
+    },
+    {
+     "name": "milkbox",
+     "pos": [
+      -3.8,
+      1.8,
+      2.6
+     ],
+     "size": [
+      1.6,
+      1,
+      1.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door frame",
+     "pos": [
+      -6,
+      9.7,
+      0
+     ],
+     "yaw": 180,
+     "scale": 1.1
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -7.97,
+      7.7,
+      0
+     ],
+     "scale": 1.1,
+     "path": [
+      [
+       0,
+       -7.97,
+       7.7,
+       0
+      ],
+      [
+       "w9",
+       -7.97,
+       7.7,
+       0
+      ],
+      [
+       "w10+0.5",
+       -7.97,
+       7.7,
+       -95
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      -5,
+      1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      1,
+      -2,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "creak",
+     "w9",
+     1.2
+    ],
+    [
+     "dread",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She smiled softly and asked, \"Are you feeling okay, sweetheart? You look pale.\"",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ],
+    "mom": [
+     3.4,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "sleeve_glow"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0,
+     "turn": -8,
+     "nod": -8
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "milk_glass",
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 52,
+      "rarm.raise": 6
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w10",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -18
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 42
+    },
+    {
+     "at": "w9",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w10",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 42
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      -2.6,
+      1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      1.5,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I opened my mouth to say \"I'm fine,\" when my eyes dropped to her wrist.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ],
+    "mom": [
+     3.4,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "sleeve_glow"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "milk_glass",
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 52,
+      "rarm.raise": 6
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@blank#ffd3b0#2b7d78"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w10",
+     "turn": -14,
+     "nod": 18
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w11",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 42
+    },
+    {
+     "at": "w6",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 42
+    },
+    {
+     "at": "w13",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "world_az": true,
+     "punch": "w14"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      2.06,
+      -1.83,
+      1.7
+     ],
+     "size": [
+      1.9,
+      1,
+      1.9
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      -2.6,
+      1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      1.5,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "heartbeat",
+     "w11",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Her sleeve had slipped down just an inch.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ],
+    "mom": [
+     3.4,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "milk_glass",
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 52,
+      "rarm.raise": 6
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@blank#ffd3b0#2b7d78"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 42
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      2.06,
+      -1.83,
+      1.7
+     ],
+     "size": [
+      1.9,
+      1,
+      1.9
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      -2.6,
+      1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      1.5,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "cloth",
+     "w3",
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Her counter wasn't glowing red either. It was blank.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ],
+    "mom": [
+     3.4,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "milk_glass",
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 52,
+      "rarm.raise": 6
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "counter@blank#ffd3b0#2b7d78"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "larm.raise": 50
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w3",
+     "on": "prop:lift",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:lift",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "world_az": true,
+     "kick": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "lift",
+     "pos": [
+      1.6,
+      -2.6,
+      1.9
+     ],
+     "size": [
+      2.2,
+      1,
+      2.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      -2.6,
+      1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      1.5,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "not_shown": {
+    "red": "the line says there is none"
+   },
+   "sfx": [
+    [
+     "heartbeat",
+     "w8",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And right beneath her skin, faint, black veins were pulsing where the numbers used to be.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ],
+    "mom": [
+     3.4,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": 0,
+     "item": "sleeve_glow"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "milk_glass",
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 52,
+      "rarm.raise": 6
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0.0,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 0.36
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0.36,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 0.72
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0.72,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 1.08
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 1.08,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 1.44
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 1.44,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 1.8
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 1.8,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 2.16
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 2.16,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 2.52
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 2.52,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 2.88
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 2.88,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 3.24
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 3.24,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 3.6
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 3.6,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 3.96
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 3.96,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 4.32
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 4.32,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 4.68
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 4.68,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 5.04
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 5.04,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 5.4
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 5.4,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 5.76
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 5.76,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 6.12
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 6.12,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 6.48
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 6.48,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 6.84
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 6.84,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 7.2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:wrist",
+     "size": "medium",
+     "height": "high",
+     "az": 35,
+     "world_az": true,
+     "punch": "w7"
+    },
+    {
+     "at": "w10",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 42
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      2.06,
+      -1.83,
+      1.7
+     ],
+     "size": [
+      1.9,
+      1,
+      1.9
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      -2.6,
+      1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      1.5,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.9
+    ],
+    [
+     "heartbeat",
+     0.7,
+     1
+    ],
+    [
+     "heartbeat",
+     "w6",
+     1.1
+    ],
+    [
+     "heartbeat",
+     "w9",
+     1.2
+    ],
+    [
+     "heartbeat",
+     "w12",
+     1.2
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She tilted her head, her smile stretching just a little too wide, and whispered, \"Go ahead. Tell me the truth.\"",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3,
+     -90
+    ],
+    "mom": [
+     3.4,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blank"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "milk_glass",
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 52,
+      "rarm.raise": 6
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "head.tilt": 26
+     },
+     "keep": true,
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w6",
+     "face": "creepy"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0.0,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 0.36
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0.36,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 0.72
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0.72,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 1.08
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 1.08,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 1.44
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 1.44,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 1.8
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 1.8,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 2.16
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 2.16,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 2.52
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 2.52,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 2.88
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 2.88,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 3.24
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 3.24,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 3.6
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 3.6,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 3.96
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 3.96,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 4.32
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 4.32,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 4.68
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 4.68,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 5.04
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 5.04,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 5.4
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 5.4,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 5.76
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 5.76,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 6.12
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 6.12,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 6.48
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 6.48,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 6.84
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 6.84,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 7.2
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 7.2,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 7.56
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 7.56,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 7.92
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 7.92,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 8.28
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 8.28,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 8.64
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 8.64,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 9.0
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 9.0,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 9.36
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 9.36,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 9.72
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 9.72,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 10.08
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 10.08,
+     "item": "counter@v2#ffd3b0#2b7d78",
+     "until": 10.44
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 10.44,
+     "item": "counter@v1#ffd3b0#2b7d78",
+     "until": 10.8
+    },
+    {
+     "who": "jax",
+     "do": "wear",
+     "at": "w13",
+     "item": "counter@01#ffd3b0#2f74e0"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w13",
+     "pose": {
+      "larm.raise": 84
+     },
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "grow",
+     "at": "w14",
+     "to": 1.12,
+     "dur": 2.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w4",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -18,
+     "kick": "w6"
+    },
+    {
+     "at": "w12",
+     "on": "prop:mw",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "world_az": true
+    },
+    {
+     "at": "w14",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 35
+    },
+    {
+     "at": "w16",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -18,
+     "kick": "w19"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wrist",
+     "pos": [
+      -5.4,
+      -0.6,
+      4.0
+     ],
+     "size": [
+      2.6,
+      1,
+      2.2
+     ]
+    },
+    {
+     "name": "mw",
+     "pos": [
+      2.06,
+      -1.83,
+      1.7
+     ],
+     "size": [
+      1.9,
+      1,
+      1.9
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "cold",
+     "pos": [
+      -2.6,
+      1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      1.5,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_open",
+   "sfx": [
+    [
+     "dread",
+     0,
+     1
+    ],
+    [
+     "stinger",
+     "w6",
+     0.9
+    ],
+    [
+     "heartbeat",
+     "w14",
+     1.1
+    ],
+    [
+     "heartbeat",
+     "w15",
+     1.1
+    ],
+    [
+     "heartbeat",
+     "w16",
+     1.2
+    ],
+    [
+     "stinger",
+     "w19",
+     1.2
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

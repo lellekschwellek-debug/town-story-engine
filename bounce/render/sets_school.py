@@ -464,9 +464,10 @@ def bedroom(rng, lk):
     wall("room_back", (0, -Y - 0.25), (2 * X, 0.5), (0, -Y, 0), (0, 1, 0), back)
     def front():                                 # y = +Y: bedroom door, posters, hamper (seen in the mirror POV)
         fb = Batch("room_front_dressing")
-        fb.box((-6.0, Y - 0.15, 4.0), (4.6, 0.3, 8.2), trim)
-        fb.box((-6.0, Y - 0.3, 3.9), (3.8, 0.2, 7.8), mat("room_door", "#f2f2ee", 0.5))
-        fb.box((-4.7, Y - 0.45, 3.8), (0.25, 0.2, 0.25), mat("knob", "#d4a017", 0.3))
+        if not lk.get("open_door"):
+            fb.box((-6.0, Y - 0.15, 4.0), (4.6, 0.3, 8.2), trim)
+            fb.box((-6.0, Y - 0.3, 3.9), (3.8, 0.2, 7.8), mat("room_door", "#f2f2ee", 0.5))
+            fb.box((-4.7, Y - 0.45, 3.8), (0.25, 0.2, 0.25), mat("knob", "#d4a017", 0.3))
         posters(fb, rng, -2.0, 10.5, Y - 0.1, 4.2, 8.8, -1, pcols, every=(3.2, 4.0))
         fb.box((8.0, Y - 1.5, 1.2), (2.2, 2.2, 2.4), mat("hamper", "#7bdff2", 0.7))
         return fb.build()

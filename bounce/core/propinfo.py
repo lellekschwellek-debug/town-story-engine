@@ -69,6 +69,13 @@ PROPS = {
     "lead_shoe":    dict(size=(1.3, 1.9, 1.1), worn=[("Left Leg", (0, 0, None)), ("Right Leg", (0, 0, None))]),
     "lead_shoes":   dict(size=(3.0, 1.9, 1.2)),
     "power_off":    dict(size=(0.1, 0.1, 0.1), fx=True),              # night_street: all windows go dark at "show"
+    # the counter kit
+    "counter":      dict(size=(1.1, 1.1, 1.4), worn=[("Left Arm", (0, 0, None))]),
+    "sleeve_glow":  dict(size=(1.1, 1.1, 0.4), worn=[("Left Arm", (0, 0, None))]),
+    "milk_glass":   dict(size=(0.8, 0.8, 1.15), hand=True),
+    "veggies":      dict(size=(2.8, 2.8, 1.1)),
+    "siren_pole":   dict(size=(2.6, 2.0, 8.2), fx=True),
+    "siren_pole_on": dict(size=(2.6, 2.0, 8.2), fx=True),
     "doorway":      dict(size=(5.0, 1.9, 6.7), fx=True),
     "street_lamp":  dict(size=(1.5, 1.5, 10.8), fx=True),
     "street_lamp_off": dict(size=(1.5, 1.5, 10.8), fx=True),
