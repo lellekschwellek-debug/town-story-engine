@@ -1,0 +1,10 @@
+{
+  "use": "a small-town street with houses, fences and street lamps, at night or dusk; walking home, running home, a blackout",
+  "look": "shadow_night",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-10, -40, 10, 8],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

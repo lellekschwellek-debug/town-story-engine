@@ -1,0 +1,9 @@
+{
+  "use": "small dark family kitchen with one table, a fridge and a bare wall for a big shadow; home at night",
+  "look": "horror_room",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [-10, -2, 10, 7],
+  "lanes": [],
+  "spots": []
+}

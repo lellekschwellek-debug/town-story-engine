@@ -403,6 +403,21 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Sounds:** `stinger`, `heartbeat`, `dread`, `wood_knock`. Night sets: area lights without shadows (else grainy faces).
 - **Example:** `scripts/one_too_many.plan.json`.
 
+### Shadow kit: "Own Shadow" (2026-12-29)
+
+- **Sets:** `night_street` (road toward the camera, houses, fences; lamps are props) and `night_kitchen` (table + `chair` seat,
+  bare back wall for a shadow; stand a `doorway` + `door_leaf` against the wall for a front door).
+- **Looks:** `shadow_night`, `shadow_dusk`, `shadow_day` (no real cast shadows, so the story's shadow props are the only ones)
+  and `shadow_blackout` (all windows dark). Prop `power_off` with `show` turns the windows off mid-beat.
+- **Verb `wear`:** `{"do": "wear", "item": "ground_shadow@150"}` puts on a worn prop: `ground_shadow[_leo]` (@ = direction,
+  0 = in front of him), `backpack`, `backpack_light[_off]`, `lead_shoe`. Also a hand item without the arm pose.
+- **Verb `sneak`:** slow-motion walking.
+- **Shadow people:** cast `shade_red`, `shade_ben`, `shade_fogg`, `shade_mia`, `shade_jax`, `shade_nora`, `shade_theo`, `shade_milo`,
+  `shade_zoe`: black, glowing white eyes; never give them a `face`. Rise from the floor: `grow` 0.02 -> 1 while a
+  `ground_shadow` prop hides.
+- **Props:** `flashlight[_off]` (hand), `wall_shadow[_eyes]`, `ground_shadow` (floor), `lead_shoes`, `street_lamp[_off]`.
+- **Example:** `scripts/own_shadow.plan.json`.
+
 ## 4. Render
 
 ```

@@ -115,6 +115,14 @@ LOOKS["red_room"] = dict(LOOKS["room_night"], exposure=0.75, sat=1.2, contrast=0
     ambient=dict(color="#ff4030", strength=0.36), lights=0.1, bloom=0.6)
 LOOKS["horror_night"] = dict(LOOKS["forest_night"], exposure=0.35,                          # foggy street at midnight
     haze=dict(color="#142238", start=16.0, scale=34.0, max=0.9))
+LOOKS["shadow_night"] = dict(LOOKS["horror_night"], exposure=0.75,         # night street; no real cast shadows, so the
+    haze=dict(color="#1a2a48", start=26.0, scale=60.0, max=0.85))         # story's own shadow props are the only ones
+LOOKS["shadow_night"]["sun"] = dict(LOOKS["horror_night"]["sun"], shadow=False)
+LOOKS["shadow_blackout"] = dict(LOOKS["shadow_night"], exposure=0.95, blackout=True)
+LOOKS["shadow_day"] = dict(LOOKS["day"])
+LOOKS["shadow_day"]["sun"] = dict(LOOKS["day"]["sun"], shadow=False)
+LOOKS["shadow_dusk"] = dict(LOOKS["dusk"])
+LOOKS["shadow_dusk"]["sun"] = dict(LOOKS["dusk"]["sun"], shadow=False)
 LOOKS["storm"] = dict(LOOKS["day"], exposure=0.1, sat=1.0,                # a thunderstorm at noon: slate-blue sky, cold light
     haze=dict(color="#5b6a86", start=40.0, scale=90.0, max=0.8),
     sun=dict(energy=1.1, elev=50.0, az=-30.0, color="#c3d2ff", angle=8.0),

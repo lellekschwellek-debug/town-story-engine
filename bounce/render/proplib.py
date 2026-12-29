@@ -839,13 +839,149 @@ def cold_light(k):
     _light(k, (0, 0, 0), "#bcd0ff", 190.0, 1.2)
 
 
+# ---- the shadow kit ("Own Shadow", 2026-12-29)
+def _dark(ob, color="#04060c"):
+    if color not in _MATS:
+        _MATS[color] = S.emit_mat("prop_shadow_black", color, 1.0)
+    ob.data.materials[0] = _MATS[color]
+    ob.visible_shadow = False
+    return ob
+
+
+def _silhouette(k, flat, stretch=1.0, ears=False, arms=14):
+    """Flat black R6 outline. flat: lies on the floor, feet at the origin, head toward +y; else upright, facing +y."""
+    parts = [((0.92, 2.0), (-0.5, 1.0), 0), ((0.92, 2.0), (0.5, 1.0), 0), ((2.0, 2.1), (0, 3.0), 0),
+             ((0.9, 2.0), (-1.62, 2.95), -arms), ((0.9, 2.0), (1.62, 2.95), arms), ((1.5, 1.3), (0, 4.6), 0)]
+    if ears:
+        parts += [((0.42, 0.42), (-0.52, 5.32), 45), ((0.42, 0.42), (0.52, 5.32), 45), ((1.7, 0.35), (0, 4.95), 0)]
+    for i, ((w, h), (x, z), r) in enumerate(parts):
+        if flat:
+            _dark(k.box((w, h * stretch, 0.02), (x, z * stretch, 0.09 + i * 0.002), "#000000", rot=(0, 0, r), bevel=0))
+        else:
+            _dark(k.box((w, 0.03, h), (x, i * 0.003, z), "#000000", rot=(0, r, 0), bevel=0))
+
+
+def ground_shadow(k):
+    _silhouette(k, True, 1.35)
+
+
+def ground_shadow_leo(k):
+    _silhouette(k, True, 1.35, ears=True)
+
+
+def wall_shadow(k):
+    """One big upright shadow for a wall (faces +y)."""
+    _silhouette(k, False, ears=True, arms=10)
+
+
+def wall_shadow_eyes(k):
+    wall_shadow(k)
+    for x in (-0.3, 0.3):
+        ob = k.box((0.3, 0.03, 0.2), (x, 0.06, 4.65), "#ffffff", bevel=0)
+        ob.data.materials[0] = S.emit_mat("shadow_eye", "#ffffff", 3.0)
+
+
+def _flashlight(k, on):
+    k.cyl(0.2, 1.0, (0, 0, 0.3), "#facc15", rot=(-90, 0, 0), sides=16)
+    k.cyl(0.24, 0.45, (0, 0.65, 0.3), "#1f2937", rot=(-90, 0, 0), r2=0.38, sides=16)
+    k.cyl(0.32, 0.06, (0, 0.9, 0.3), "#fff7d6" if on else "#59606b", rot=(-90, 0, 0), sides=16, emit=2.2 if on else 0.0)
+    if on:
+        c = k.cyl(0.32, 3.6, (0, 2.7, 0.3), "#fff2b8", rot=(-90, 0, 0), r2=1.0, sides=24, bevel=0)
+        c.data.materials[0] = S.emit_mat("flash_beam", "#fff2b8", 1.0, 0.07)
+        c.visible_shadow = False
+        _light(k, (0, 3.6, 0.9), "#ffe9b0", 170.0, 0.6)
+
+
+def flashlight(k):
+    _flashlight(k, True)
+
+
+def flashlight_off(k):
+    _flashlight(k, False)
+
+
+def _backpack(k, lamp):
+    """Worn on the torso: blue backpack, straps on the chest, a small flashlight clipped on the shoulder."""
+    k.box((1.7, 0.8, 1.9), (0, -0.95, 0.0), "#2563eb", rough=0.8, bevel=0.2)
+    k.box((1.2, 0.3, 0.8), (0, -1.45, -0.35), "#1d4ed8", rough=0.8, bevel=0.1)
+    for x in (-0.68, 0.68):
+        k.box((0.28, 0.08, 1.9), (x, 0.55, 0.05), "#1e40af", rough=0.8, bevel=0.03)
+        k.box((0.28, 1.2, 0.08), (x, 0.0, 1.03), "#1e40af", rough=0.8, bevel=0.03)
+    if lamp is None:
+        return
+    k.cyl(0.17, 0.85, (0.85, 0.35, 1.25), "#facc15", rot=(-90, 0, 0), sides=14)
+    k.cyl(0.18, 0.3, (0.85, 0.85, 1.25), "#1f2937", rot=(-90, 0, 0), r2=0.3, sides=14)
+    k.cyl(0.24, 0.05, (0.85, 1.02, 1.25), "#ffe9a8" if lamp else "#59606b", rot=(-90, 0, 0), sides=14, emit=1.1 if lamp else 0.0)
+    if lamp:
+        _light(k, (0.85, 2.6, 1.0), "#ffe9b0", 25.0, 0.4)
+
+
+def backpack_light(k):
+    _backpack(k, True)
+
+
+def backpack_light_off(k):
+    _backpack(k, False)
+
+
+def backpack(k):
+    _backpack(k, None)
+
+
+def lead_shoe(k):
+    k.box((1.25, 1.75, 0.7), (0, 0.2, 0.35), "#7d8791", rough=0.35, bevel=0.12)
+    k.box((1.35, 1.9, 0.22), (0, 0.2, 0.11), "#59616b", rough=0.4, bevel=0.05)
+    k.box((1.12, 1.0, 0.5), (0, -0.1, 0.85), "#7d8791", rough=0.35, bevel=0.1)
+    for y in (0.25, 0.55):
+        k.box((0.9, 0.12, 0.08), (0, y, 0.75), "#e5e7eb", bevel=0.02)
+
+
+def lead_shoes(k):
+    """An empty pair standing on the ground, 'Pb' plates on the toes."""
+    for x in (-0.85, 0.85):
+        k.box((1.25, 1.75, 0.7), (x, 0.2, 0.35), "#7d8791", rough=0.35, bevel=0.12)
+        k.box((1.35, 1.9, 0.22), (x, 0.2, 0.11), "#59616b", rough=0.4, bevel=0.05)
+        for (dx, dy, w, d) in ((0, 0.35, 1.12, 0.2), (0, -0.55, 1.12, 0.2), (-0.46, -0.1, 0.2, 1.0), (0.46, -0.1, 0.2, 1.0)):
+            k.box((w, d, 0.55), (x + dx, dy, 0.9), "#7d8791", rough=0.35, bevel=0.05)
+        k.box((0.72, 0.62, 0.05), (x, -0.1, 0.72), "#0b0d12", bevel=0)
+        k.box((0.9, 0.12, 0.08), (x, 0.65, 0.75), "#e5e7eb", bevel=0.02)
+
+
+def _street_lamp(k, on):
+    k.cyl(0.45, 0.5, (0, 0, 0.25), "#1f2937", sides=12)
+    k.cyl(0.16, 9.0, (0, 0, 4.7), "#273142", sides=10, bevel=0)
+    k.box((1.3, 1.3, 0.25), (0, 0, 9.2), "#1f2937")
+    k.box((0.95, 0.95, 1.2), (0, 0, 9.9), "#ffd27a" if on else "#2b3340", emit=5.0 if on else 0.0)
+    k.box((1.5, 1.5, 0.3), (0, 0, 10.6), "#1f2937")
+    if on:
+        _light(k, (0, 0, 7.6), "#ffc56b", 900.0, 0.8)
+
+
+def doorway(k):
+    """A front door niche standing against a wall (faces +y): frame and black night. Hang a "door_leaf" at [-1.85, 1.75, 0]."""
+    k.box((4.0, 0.1, 6.2), (0, 0.1, 3.1), "#0a1226", rough=1.0, bevel=0)
+    for x in (-2.25, 2.25):
+        k.box((0.5, 1.9, 6.4), (x, 0.95, 3.2), "#d8d3c4", bevel=0.04)
+    k.box((5.0, 1.9, 0.5), (0, 0.95, 6.45), "#d8d3c4", bevel=0.04)
+
+
+def street_lamp(k):
+    _street_lamp(k, True)
+
+
+def street_lamp_off(k):
+    _street_lamp(k, False)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon fire_pit flames flames_low smoke_puff night_light_moon pine_wall "
-    "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash family_photo family_photo_extra wall_clock cold_light").split()}
+    "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash family_photo family_photo_extra wall_clock cold_light "
+    "ground_shadow ground_shadow_leo wall_shadow wall_shadow_eyes flashlight flashlight_off backpack_light backpack_light_off backpack lead_shoe lead_shoes "
+    "street_lamp street_lamp_off doorway").split()}
 
 
 def build(name, parent=None):

@@ -325,7 +325,8 @@
     "set:dining_room",
     "set:cafeteria",
     "prop:table",
-    "set:family_table"
+    "set:family_table",
+    "set:night_kitchen"
    ]
   },
   {
@@ -344,7 +345,8 @@
    "need": [
     "set:dining_room",
     "set:kitchen",
-    "set:family_table"
+    "set:family_table",
+    "set:night_kitchen"
    ]
   },
   {
@@ -418,7 +420,8 @@
    ],
    "need": [
     "set:school_front",
-    "set:driveway"
+    "set:driveway",
+    "set:night_street"
    ]
   },
   {
@@ -432,7 +435,9 @@
     "set:bedroom",
     "set:dining_room",
     "set:grandma_room",
-    "set:family_table"
+    "set:family_table",
+    "set:night_street",
+    "set:night_kitchen"
    ]
   },
   {
@@ -614,7 +619,8 @@
    ],
    "need": [
     "verb:walk",
-    "verb:run"
+    "verb:run",
+    "verb:sneak"
    ]
   },
   {
@@ -945,7 +951,8 @@
     "set:maze_deadend",
     "set:maze_exit",
     "set:maze_aerial",
-    "prop:maze_slab"
+    "prop:maze_slab",
+    "prop:wall_shadow"
    ]
   },
   {
@@ -1174,6 +1181,55 @@
    ],
    "need": [
     "prop:clock"
+   ]
+  },
+  {
+   "words": [
+    "shadow",
+    "shadows"
+   ],
+   "need": [
+    "held:ground_shadow",
+    "held:ground_shadow_leo",
+    "prop:shadow",
+    "prop:wall_shadow"
+   ]
+  },
+  {
+   "words": [
+    "flashlight"
+   ],
+   "need": [
+    "held:flashlight",
+    "held:flashlight_off",
+    "held:backpack_light"
+   ]
+  },
+  {
+   "words": [
+    "backpack"
+   ],
+   "need": [
+    "held:backpack_light"
+   ]
+  },
+  {
+   "words": [
+    "shoes"
+   ],
+   "need": [
+    "held:lead_shoe",
+    "prop:shoes"
+   ]
+  },
+  {
+   "words": [
+    "garden",
+    "gardens"
+   ],
+   "need": [
+    "set:driveway",
+    "set:night_street"
    ]
   }
  ]

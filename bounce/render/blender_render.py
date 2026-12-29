@@ -110,6 +110,11 @@ cam.rotation_mode = "QUATERNION"
 # ------------------------------------------------------------------ set
 SET = bsets.build(SET_NAME, scene, LOOK)
 for p in data.get("props", []):
+    if p.get("prop") == "power_off" or p.get("kind") == "power_off":
+        sys.path.insert(0, os.path.join(HERE, "setlib"))
+        import night_street
+        night_street.window_power(int(round(next(t for t, v in p["vis"] if v) * data["fps"])) + 1)
+        continue
     bsets.prop(p, data["fps"])
 bsets.finish(LOOK)
 
@@ -164,11 +169,29 @@ def _hand_item(kind, arm):
             bx("camera_flash", (0.3, 0.1, 0.18), (-0.55, 0.78, -0.8), "#f8fafc", 0.6)]
 
 
+def _worn(kind):
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), "core"))
+    import propinfo
+    return propinfo.PROPS.get(kind.split("@")[0], {}).get("worn")
+
+
 for aname, items in (data.get("held") or {}).items():
     arm = rigs[aname]["parts"].get("Right Arm")
     if arm is None:
         continue
     for kind, t0, t1 in items:
+        if _worn(kind):                      # shadow at the feet, backpack, shoes: parented to a body part
+            for part, off in _worn(kind):
+                par = rigs[aname]["root"] if part == "root" else rigs[aname]["parts"][part]
+                import proplib
+                rt = proplib.build(kind.split("@")[0], parent=par)
+                z = off[2] if off[2] is not None else min(c[2] for c in par.bound_box) - 0.06
+                yaw = 0.0
+                if part == "root":           # "ground_shadow@120" = the shadow points that way (0 = in front of him)
+                    yaw = float(kind.split("@")[1]) if "@" in kind else 0.0
+                rt.location, rt.rotation_euler = (off[0], off[1], z), (0, 0, math.radians(yaw))
+                HELD.setdefault(aname, []).append(([rt] + list(rt.children_recursive), t0, t1))
+            continue
         HELD.setdefault(aname, []).append((_hand_item(kind, arm), t0, t1))
 
 for aname, rig in rigs.items():
