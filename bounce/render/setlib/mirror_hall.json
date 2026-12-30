@@ -1,0 +1,15 @@
+{
+ "use": "hallway of a house, upstairs hall, corridor at home, big mirror in the hallway",
+ "look": "horror_room",
+ "surface": "wood",
+ "ambience": null,
+ "stage": [
+  -12,
+  -9,
+  12,
+  9
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}

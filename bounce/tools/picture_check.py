@@ -107,7 +107,7 @@ def check_beat(b):
         else:
             missing.append((hit, " or ".join(e["need"])))
     for d in b.get("do", []):
-        if d.get("do") == "hold" and d.get("item", "phone") not in RENDERABLE_HELD:
+        if d.get("do") == "hold" and d.get("item", "phone").split("@")[0] not in RENDERABLE_HELD:
             warn.append("held item %r is not built in the renderer yet (only %s)" % (d.get("item"), sorted(RENDERABLE_HELD)))
     for p in b.get("props", []):
         if p.get("name") and not (p.get("prop") or p.get("kind") == "model" or p.get("model")):

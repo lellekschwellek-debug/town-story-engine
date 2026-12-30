@@ -112,6 +112,7 @@ LOOKS["room_storm"] = dict(LOOKS["room_night"], exposure=1.05, lights=0.16)     
 LOOKS["room_open"] = dict(LOOKS["room_storm"], open_door=True, exposure=0.72, contrast=0.14, lights=0.1)             # room_storm without the painted door: stand a doorway there
 LOOKS["horror_room"] = dict(LOOKS["room_night"], exposure=0.8, sat=1.05, contrast=0.12,     # scary night indoors, faces readable
     ambient=dict(color="#5d74c8", strength=0.36), lights=0.16, bloom=0.6)
+LOOKS["lights_out"] = dict(LOOKS["horror_room"], exposure=-0.9, lights=0.02)       # the lamps just went out (faces barely readable)
 LOOKS["red_room"] = dict(LOOKS["room_night"], exposure=0.75, sat=1.2, contrast=0.1,         # every light turned red
     ambient=dict(color="#ff4030", strength=0.36), lights=0.1, bloom=0.6)
 LOOKS["horror_night"] = dict(LOOKS["forest_night"], exposure=0.35,                          # foggy street at midnight

@@ -1,0 +1,6379 @@
+{
+ "cast": {
+  "ben": "ben",
+  "benr": "ben",
+  "mia": "mia",
+  "theo": "theo",
+  "milo": "milo",
+  "theor": "theo",
+  "teacher": "teacher",
+  "teacherr": "teacher",
+  "zoe": "zoe",
+  "dad": "dad",
+  "mom": "mom",
+  "kai": "kai",
+  "dadr": "dad",
+  "kair": "kai",
+  "leo": "red",
+  "miar": "mia",
+  "leor": "red"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, if your reflection blinks first, it takes your place.",
+   "set": "mirror_hall",
+   "place": {
+    "ben": [
+     5.8,
+     -0.6,
+     86
+    ],
+    "benr": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2.9,
+      -1.1
+     ],
+     "stop": true
+    },
+    {
+     "who": "ben",
+     "do": "turn",
+     "at": "w4-0.1",
+     "yaw": 86
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": "w4",
+     "turn": -32
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "blank"
+    },
+    {
+     "who": "benr",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "benr",
+     "do": "face",
+     "at": "w6",
+     "face": "blink"
+    },
+    {
+     "who": "benr",
+     "do": "face",
+     "at": "w7",
+     "face": "creepy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "vanish",
+     "at": "w9"
+    },
+    {
+     "who": "benr",
+     "do": "run",
+     "at": "w9+0.15",
+     "to": [
+      0.6,
+      1.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "benr",
+     "do": "turn",
+     "at": "w10",
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view2",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w6"
+    },
+    {
+     "at": "w8",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "kick": "w9"
+    },
+    {
+     "at": "w11+0.1",
+     "on": "benr",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      -3.2,
+      -3.6,
+      2.6
+     ],
+     "size": [
+      3.4,
+      1,
+      3.6
+     ]
+    },
+    {
+     "name": "front",
+     "pos": [
+      2.6,
+      0,
+      0
+     ],
+     "size": [
+      3,
+      1,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.7
+    ],
+    [
+     "stinger",
+     "w6",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w9",
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody knows why.",
+   "set": "night_street",
+   "place": {
+    "mia": [
+     3.6,
+     0,
+     -10
+    ],
+    "theo": [
+     -3.6,
+     0,
+     10
+    ],
+    "milo": [
+     0,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w1",
+     "turn": 30
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "milo",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "look": "shadow_day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But every mirror here is watching you.",
+   "set": "mirror_hall",
+   "place": {
+    "theo": [
+     8.6,
+     1.8,
+     90
+    ],
+    "theor": [
+     -3.3,
+     -4.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -9,
+      1.8
+     ],
+     "stop": false
+    },
+    {
+     "who": "theor",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "theor",
+     "do": "look",
+     "at": 0,
+     "turn": -30
+    },
+    {
+     "who": "theor",
+     "do": "look",
+     "at": "w3",
+     "turn": 30
+    },
+    {
+     "who": "theor",
+     "do": "face",
+     "at": "w5",
+     "face": "creepy"
+    },
+    {
+     "who": "theor",
+     "do": "look",
+     "at": "w5",
+     "turn": 28
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:glass",
+      "prop:front"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      -3.2,
+      -3.6,
+      2.5
+     ],
+     "size": [
+      3.6,
+      1,
+      3.8
+     ]
+    },
+    {
+     "name": "front",
+     "pos": [
+      2.6,
+      0,
+      0
+     ],
+     "size": [
+      3,
+      1,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "dread",
+     "w5",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My teacher stared into the school mirror for too long.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     3.4,
+     0.6,
+     84
+    ],
+    "teacherr": [
+     -2.9,
+     -2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": 0,
+     "turn": -32
+    },
+    {
+     "who": "teacherr",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "teacherr",
+     "do": "face",
+     "at": "w8",
+     "face": "evil"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w9",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "prop:glass"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "glass",
+     "pos": [
+      -2.6,
+      -0.8,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      -2.9,
+      -0.8,
+      2.6
+     ],
+     "size": [
+      3.4,
+      1,
+      3.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big@2.6",
+     "name": "mirror",
+     "pos": [
+      -2.4,
+      -0.8,
+      0
+     ],
+     "yaw": -30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next day, he wrote on the board with the wrong hand.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     3.6,
+     1.4,
+     20
+    ],
+    "milo": [
+     9.6,
+     2.6,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "larm.raise": 96
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w4",
+     "turn": 50
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w10",
+     "turn": 0
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "prop:bd"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "teacher",
+      "prop:bd"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "bd",
+     "pos": [
+      -2.4,
+      0.4,
+      0
+     ],
+     "size": [
+      7.6,
+      1,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "board@",
+     "name": "board",
+     "pos": [
+      -2.6,
+      0.2,
+      0
+     ],
+     "hide": "w4"
+    },
+    {
+     "prop": "board@!GOOD",
+     "name": "board w",
+     "pos": [
+      -2.6,
+      0.2,
+      0
+     ],
+     "show": "w4",
+     "hide": "w7"
+    },
+    {
+     "prop": "board@!GOOD|MORNING",
+     "name": "board w2",
+     "pos": [
+      -2.6,
+      0.2,
+      0
+     ],
+     "show": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Every single word was backwards.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     3.6,
+     1.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 96
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bd",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "bd",
+     "pos": [
+      -2.6,
+      0.2,
+      2.8
+     ],
+     "size": [
+      7,
+      1,
+      4.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "board@!GOOD|MORNING",
+     "name": "board",
+     "pos": [
+      -2.6,
+      0.2,
+      0
+     ]
+    }
+   ],
+   "not_shown": {},
+   "sfx": [
+    [
+     "stinger",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody said anything.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     4.4,
+     0,
+     -12
+    ],
+    "milo": [
+     0,
+     0.4,
+     0
+    ],
+    "zoe": [
+     -4.4,
+     0,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w2",
+     "turn": 35
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w2",
+     "turn": -35
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "milo",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "We just stopped asking him questions.",
+   "set": "school_hall",
+   "place": {
+    "milo": [
+     2.6,
+     0.8,
+     -16
+    ],
+    "teacher": [
+     -3.0,
+     0.2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 168
+     },
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": 0,
+     "turn": -30
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w3",
+     "face": "creepy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 0
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So everyone here follows three rules.",
+   "set": "night_street",
+   "place": {
+    "dad": [
+     4.2,
+     0,
+     -8
+    ],
+    "mom": [
+     0,
+     0.4,
+     0
+    ],
+    "kai": [
+     -4.2,
+     0,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 165
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "mom",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "look": "shadow_dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Cover your mirrors before dark.",
+   "set": "mirror_hall",
+   "place": {
+    "dad": [
+     2.7,
+     -0.4,
+     40
+    ],
+    "dadr": [
+     -3.2,
+     -4.6,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dadr",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "dadr",
+     "do": "hide",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "face": "furious"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view2",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "kick": "w1"
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35,
+     "hide": "w1"
+    },
+    {
+     "prop": "mirror_covered",
+     "name": "covered mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35,
+     "show": "w1"
+    }
+   ],
+   "look": "room",
+   "not_shown": {
+    "dark": "the line says before dark"
+   },
+   "sfx": [
+    [
+     "cloth",
+     "w1",
+     1.4
+    ],
+    [
+     "whoosh",
+     "w1",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Never look for longer than ten seconds.",
+   "set": "mirror_hall",
+   "place": {
+    "kai": [
+     2.9,
+     -1.1,
+     86
+    ],
+    "kair": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": 0,
+     "turn": -32
+    },
+    {
+     "who": "kair",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "face": "blink"
+    },
+    {
+     "who": "kair",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "kick": "w6"
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    }
+   ],
+   "look": "room",
+   "sfx": [
+    [
+     "ui_toggle",
+     "w1",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w2",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w3",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w4",
+     0.8
+    ],
+    [
+     "ding",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And if someone you love starts doing everything backwards, run.",
+   "set": "night_street",
+   "place": {
+    "mom": [
+     1.8,
+     -3,
+     180
+    ],
+    "kai": [
+     -2.6,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "backwards",
+     "at": "w5",
+     "dist": 5.5,
+     "dur": 2.4
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": "w8-0.1",
+     "yaw": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w5",
+     "turn": 10
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": "w9-0.15",
+     "to": [
+      -3.5,
+      14
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "prop:way",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w8"
+    },
+    {
+     "at": "w9",
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "way",
+     "pos": [
+      1.4,
+      -1,
+      0
+     ],
+     "size": [
+      6.5,
+      1,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    }
+   ],
+   "look": "shadow_night",
+   "sfx": [
+    [
+     "dread",
+     "w5",
+     0.9
+    ],
+    [
+     "stinger",
+     "w8",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Leo. My little sister Mia was never scared of mirrors.",
+   "set": "mirror_hall",
+   "place": {
+    "leo": [
+     2.4,
+     1.6,
+     -6
+    ],
+    "mia": [
+     -2.2,
+     1.6,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -2.2,
+      1.8
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hips",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_covered",
+     "name": "mirror",
+     "pos": [
+      4.6,
+      -6,
+      0
+     ],
+     "yaw": 14
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She waved at her reflection every night, and every night, it waved back.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.7,
+     -1.1,
+     86
+    ],
+    "miar": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "turn": -32
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "miar",
+     "do": "wave",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "miar",
+     "do": "wave",
+     "at": "w11",
+     "face": "happy"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": "w12",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w12"
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      -3.2,
+      -3.6,
+      1.4
+     ],
+     "size": [
+      4.2,
+      1,
+      4.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Until last night.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     -12,
+     8,
+     0
+    ]
+   },
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:glass",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "frames": [
+    {
+     "name": "glass",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      9,
+      1,
+      9
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_covered",
+     "name": "mirror",
+     "pos": [
+      0,
+      -5,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "stinger",
+     0,
+     0.8
+    ],
+    [
+     "dread",
+     "w1",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I woke up at midnight and heard her laughing in the hallway.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -5.9,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.03,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w6",
+     "turn": 35
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 35
+    },
+    {
+     "at": "w4",
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "wall_clock",
+     "name": "clock",
+     "pos": [
+      -3.0,
+      -9.0,
+      6.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      1.5,
+      -1,
+      4.4
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -3,
+      5,
+      4.4
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "wood_knock",
+     "w6",
+     0.5
+    ]
+   ],
+   "not_shown": {
+    "laughing": "he only hears it",
+    "hallway": "he hears it from his bed"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The blanket from our big mirror was lying on the floor.",
+   "set": "mirror_hall",
+   "place": {
+    "miar": [
+     -3.3,
+     -4.6,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:heap",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "prop:glass",
+      "prop:heap"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "heap",
+     "pos": [
+      0.4,
+      -0.4,
+      0
+     ],
+     "size": [
+      7,
+      1,
+      4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "blanket_floor",
+     "name": "blanket",
+     "pos": [
+      0.4,
+      -0.4,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia was standing right in front of the glass, completely still.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.6,
+     -1.1,
+     86
+    ],
+    "miar": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "turn": -32
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view2",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "blanket_floor",
+     "name": "blanket",
+     "pos": [
+      4.8,
+      1.8,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Leo, look,\" she whispered. \"I'm winning.\"",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.6,
+     -1.1,
+     86
+    ],
+    "miar": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "turn": -40
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 50,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She was having a staring contest with herself.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.6,
+     -1.1,
+     86
+    ],
+    "miar": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "turn": -40
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "xclose",
+     "height": "chest",
+     "az": 40,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      -3.2,
+      -3.6,
+      2.3
+     ],
+     "size": [
+      2.8,
+      1,
+      3
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     "w4",
+     1
+    ],
+    [
+     "heartbeat",
+     "w5",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran as fast as I could. But I was too late.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.6,
+     -1.1,
+     86
+    ],
+    "miar": [
+     -3.2,
+     -4.5,
+     -24
+    ],
+    "leo": [
+     9,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "turn": -32
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      7.0,
+      1.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia's eyes were wide open. And in the mirror, her reflection blinked.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.6,
+     -1.1,
+     86
+    ],
+    "miar": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "turn": -40
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": "w11",
+     "face": "blink"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": "w11+0.5",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "xclose",
+     "height": "chest",
+     "az": 40,
+     "world_az": true,
+     "punch": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      -3.2,
+      -3.6,
+      2.3
+     ],
+     "size": [
+      2.8,
+      1,
+      3
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     0,
+     1
+    ],
+    [
+     "heartbeat",
+     "w4",
+     1
+    ],
+    [
+     "stinger",
+     "w11",
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The lights went out.",
+   "set": "mirror_hall",
+   "place": {
+    "leo": [
+     1.4,
+     1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w2",
+     "turn": 30
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      1,
+      6,
+      5
+     ]
+    }
+   ],
+   "look": "lights_out",
+   "sfx": [
+    [
+     "ui_drop",
+     0,
+     1
+    ],
+    [
+     "dread",
+     0.1,
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "When they came back on, Mia was smiling at me.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0
+    ],
+    "leo": [
+     5.4,
+     2.2,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "creepy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "ui_toggle",
+     0,
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Let's go to bed,\" she said. But she held out the wrong hand.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     -1.8,
+     0.6,
+     -16
+    ],
+    "leo": [
+     3.2,
+     1.0,
+     16
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "larm.swing": 86
+     },
+     "face": "creepy",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w11"
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_covered",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "not_shown": {
+    "bed": "she only talks about it"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My stomach dropped. I gave her a pencil and told her to write her name.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     -2.2,
+     0.6,
+     24
+    ],
+    "leo": [
+     2.6,
+     1.0,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": 30
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w4",
+     "item": "pencil",
+     "until": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w9",
+     "item": "pencil"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w12",
+     "xy": [
+      -2.2,
+      0.6
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_covered",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "not_shown": {
+    "gave": "the pencil moves from his hand to hers"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She wrote it slowly, still smiling. A. I. M.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "pencil",
+     "until": "w4",
+     "arm": "down"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0,
+     "nod": 16
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w4",
+     "nod": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "creepy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4+0.05",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -4
+     },
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w4",
+     "item": "paper",
+     "until": "w6",
+     "arm": "down"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w6",
+     "item": "paper@A",
+     "until": "w7",
+     "arm": "down"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w7",
+     "item": "paper@A_I",
+     "until": "w8",
+     "arm": "down"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w8",
+     "item": "paper@A_I_M",
+     "arm": "down"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mia",
+      "prop:sheet"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "prop:sheet",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "sheet",
+     "pos": [
+      1.3,
+      2.8,
+      2.2
+     ],
+     "size": [
+      3,
+      1,
+      2.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_covered",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "wood_knock",
+     "w6",
+     0.8
+    ],
+    [
+     "wood_knock",
+     "w7",
+     0.8
+    ],
+    [
+     "stinger",
+     "w8",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I saw it. Behind her, inside the mirror, my real sister was pounding on the glass, and I couldn't hear a sound.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.8,
+     0.3,
+     -10
+    ],
+    "miar": [
+     -2.9,
+     -4.0,
+     -30
+    ],
+    "leo": [
+     -8.6,
+     1.8,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "creepy"
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": 10
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w17",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w19",
+     "pose": "hands_on_head",
+     "face": "terror"
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 0.7,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 1.0,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 1.3,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 1.6,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 1.9,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 2.2,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 2.5,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 2.8,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 3.1,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 3.4,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 3.7,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 4.0,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 4.3,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 4.6,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 4.9,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 5.2,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 5.5,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 5.8,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 6.1,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 6.4,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 6.7,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 7.0,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 7.3,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 7.6,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 7.9,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": 8.2,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    },
+    {
+     "at": "w4",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "prop:body",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w13"
+    },
+    {
+     "at": "w16",
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w19",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "body",
+     "pos": [
+      -3.0,
+      -3.6,
+      1.4
+     ],
+     "size": [
+      4.6,
+      1,
+      5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.8
+    ],
+    [
+     "heartbeat",
+     "w13",
+     1.1
+    ],
+    [
+     "heartbeat",
+     "w16",
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "There was only one way to get her back. I had to blink before my reflection did.",
+   "set": "mirror_hall",
+   "place": {
+    "leo": [
+     2.8,
+     0.4,
+     30
+    ],
+    "leor": [
+     -3.2,
+     -4.6,
+     -26
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": 20
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "furious"
+    },
+    {
+     "who": "leor",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w12",
+     "face": "blink"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w13",
+     "face": "furious"
+    },
+    {
+     "who": "leor",
+     "do": "face",
+     "at": "w15",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w13",
+     "on": "prop:view2",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I stepped up to the mirror, looked into my own eyes, and shut them tight.",
+   "set": "mirror_hall",
+   "place": {
+    "leo": [
+     7.0,
+     -1.3,
+     88
+    ],
+    "leor": [
+     -3.2,
+     -4.5,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.9,
+      -1.1
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.1,
+     "turn": -40
+    },
+    {
+     "who": "leor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w13",
+     "face": "blink"
+    },
+    {
+     "who": "leor",
+     "do": "face",
+     "at": "w15",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view2",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "leo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 55,
+     "world_az": true,
+     "kick": "w13"
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      -3.2,
+      -3.6,
+      2.7
+     ],
+     "size": [
+      3.2,
+      1,
+      3.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     "w10",
+     1
+    ],
+    [
+     "heartbeat",
+     "w11",
+     1.1
+    ],
+    [
+     "stinger",
+     "w13",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Something cold grabbed my hand. I pulled as hard as I could.",
+   "set": "mirror_hall",
+   "place": {
+    "leo": [
+     2.2,
+     -1.2,
+     84
+    ],
+    "miar": [
+     -1.9,
+     -2.7,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "miar",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blink"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": -40
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 0
+     },
+     "keep": true
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "miar",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 68,
+      "larm.swing": 68
+     },
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 68,
+      "larm.swing": 68
+     },
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": "w6",
+     "dist": 4.0,
+     "dur": 1.4
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    },
+    {
+     "who": "miar",
+     "do": "carry",
+     "at": "w6+0.8",
+     "to": [
+      1.0,
+      0.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "miar",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "miar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true,
+     "kick": "w2"
+    },
+    {
+     "at": "w5",
+     "on": "prop:tug",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "stinger",
+     "w2",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w6",
+     1
+    ],
+    [
+     "whoosh",
+     "w8",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "When I opened my eyes, Mia was hugging me. The other one was gone.",
+   "set": "mirror_hall",
+   "place": {
+    "leo": [
+     1.5,
+     1.0,
+     -50
+    ],
+    "mia": [
+     -1.2,
+     1.7,
+     52
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blink"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w5",
+     "to": "leo",
+     "until": "w9",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7"
+    },
+    {
+     "at": "w9",
+     "on": "prop:glass",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      7.4,
+      1,
+      9
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "We did it.",
+   "set": "mirror_hall",
+   "place": {
+    "leo": [
+     2.4,
+     1.2,
+     0
+    ],
+    "mia": [
+     -2.2,
+     1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": 0.1,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 0.3,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_covered",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    }
+   ],
+   "look": "room",
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next morning, everything felt normal. Mom made pancakes.",
+   "set": "family_table",
+   "place": {
+    "leo": [
+     4,
+     -10,
+     0
+    ],
+    "mia": [
+     0,
+     -10,
+     0
+    ],
+    "mom": [
+     -3.4,
+     -2.2,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4",
+     "seated": true,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "seated": true,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.03,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.03,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "pancakes"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 58
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mia",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "plates",
+     "pos": [
+      2,
+      -6.4,
+      2.8
+     ]
+    }
+   ],
+   "look": "room",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The sun was shining.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.4,
+     0,
+     -8
+    ],
+    "mia": [
+     -2.0,
+     0,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "look": "day",
+   "sfx": [
+    [
+     "bird",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia and I walked to school together, laughing.",
+   "set": "night_street",
+   "place": {
+    "leo": [
+     2.4,
+     -9,
+     0
+    ],
+    "mia": [
+     -2.0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.4,
+      4
+     ],
+     "stop": false
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.0,
+      4
+     ],
+     "stop": false
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "look": "shadow_day",
+   "not_shown": {
+    "school": "they are on the way there"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I looked up at the big sign above the door.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     1.6,
+     2,
+     0
+    ],
+    "mia": [
+     -3.4,
+     1.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w2",
+     "nod": -22
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": 38,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 50,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "sign": "it is revealed in the next line",
+    "door": "it is revealed in the next line"
+   }
+  },
+  {
+   "text": "Every single letter was backwards.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     30,
+     0,
+     0
+    ]
+   },
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:sg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    },
+    {
+     "at": "w2",
+     "on": "prop:sg2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "sg",
+     "pos": [
+      0,
+      -34,
+      4
+     ],
+     "size": [
+      28,
+      1,
+      18
+     ]
+    },
+    {
+     "name": "sg2",
+     "pos": [
+      0,
+      -35,
+      11
+     ],
+     "size": [
+      24,
+      1,
+      8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "stinger",
+     0,
+     1.1
+    ],
+    [
+     "dread",
+     "w2",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {}
+  },
+  {
+   "text": "I never pulled my sister out of the mirror.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     2.2,
+     2.4,
+     60
+    ],
+    "mia": [
+     -4.4,
+     3.4,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_head",
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w8",
+     "face": "creepy"
+    },
+    {
+     "who": "mia",
+     "do": "turn",
+     "at": 0,
+     "yaw": -60
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "mirror": "we are inside it"
+   },
+   "sfx": [
+    [
+     "heartbeat",
+     0,
+     1.1
+    ],
+    [
+     "heartbeat",
+     "w4",
+     1.1
+    ],
+    [
+     "dread",
+     "w8",
+     1.1
+    ]
+   ]
+  },
+  {
+   "text": "She pulled me in.",
+   "set": "mirror_hall",
+   "place": {
+    "mia": [
+     2.7,
+     0.2,
+     -6
+    ],
+    "leor": [
+     -2.9,
+     -4.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.86,
+     "dur": 0.01
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    },
+    {
+     "who": "leor",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "larm.raise": -25,
+      "larm.swing": 162
+     },
+     "keep": true
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 0.65,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 0.95,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 1.25,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 1.55,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 1.85,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 2.15,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 2.45,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 2.75,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 3.05,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 3.35,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 3.65,
+     "pose": {
+      "rarm.swing": 82,
+      "larm.swing": 128,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    },
+    {
+     "who": "leor",
+     "do": "pose",
+     "at": 3.95,
+     "pose": {
+      "rarm.swing": 128,
+      "larm.swing": 82,
+      "rarm.raise": -8,
+      "larm.raise": -8
+     },
+     "keep": true,
+     "dur": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:body",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1"
+    },
+    {
+     "at": "w2",
+     "on": "prop:view2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      -0.4,
+      -2.4,
+      0
+     ],
+     "size": [
+      10.8,
+      1,
+      8.2
+     ]
+    },
+    {
+     "name": "view2",
+     "pos": [
+      0.2,
+      -2,
+      0
+     ],
+     "size": [
+      11,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "tug",
+     "pos": [
+      2.0,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "glass",
+     "pos": [
+      -2.75,
+      -3.6,
+      0
+     ],
+     "size": [
+      6.2,
+      1,
+      8
+     ]
+    },
+    {
+     "name": "body",
+     "pos": [
+      -3.0,
+      -3.6,
+      1.8
+     ],
+     "size": [
+      4.8,
+      1,
+      5.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mirror_big",
+     "name": "mirror",
+     "pos": [
+      -2.6,
+      -3.5,
+      0
+     ],
+     "yaw": -35
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2.5,
+      4,
+      5.2
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "stinger",
+     0,
+     1.2
+    ],
+    [
+     "heartbeat",
+     "w2",
+     1.2
+    ],
+    [
+     "heartbeat",
+     "w3",
+     1.2
+    ],
+    [
+     "dread",
+     "w3",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

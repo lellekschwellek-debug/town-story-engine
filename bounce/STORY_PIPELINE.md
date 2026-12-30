@@ -430,6 +430,17 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **`pose` takes `"dur"`** (slow head tilt: 0.5).
 - **Example:** `scripts/lie_counter.plan.json`; scene list with times: `scripts/lie_counter.md`.
 
+### Mirror kit: "Never BLINK First" (2026-12-30)
+
+- **Set `mirror_hall`:** upstairs hallway, two doors, red runner; looks `room` (day), `room_storm`, `horror_room`, `lights_out`.
+- **`mirror_big[@depth]`:** golden standing mirror. The reflection is a second role with the same avatar (`"miar": "mia"`) 1 to 1.5 studs
+  behind the frame, facing out, so it can blink, grin, pound or step out. With the mirror at [-2.6, -3.5] yaw -35: viewer at
+  [2.9, -1.1] yaw 86 with `look` turn -32, reflection at [-3.2, -4.5] yaw -24, camera `world_az` 8-12.
+- **`mirror_covered`** (same place), `blanket_floor`, `pencil` (hand), face `blink` (eyes closed).
+- **`board@!GOOD|MORNING`** (blackboard, | = new line) and `paper@TEXT` (hand): a leading ! = mirror writing.
+- **A whole mirrored world:** flip the raw frames left-right before the captions are drawn.
+- **Example:** `scripts/blink_first.plan.json`.
+
 ## 4. Render
 
 ```

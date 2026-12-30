@@ -10,7 +10,22 @@ Use in plan.json:
 # name: size (x, y, z studs, base at z=0, front = +y), hand: can be held. Held items use the classic Roblox tool
 # hold: the right arm points forward and the item sits upright in the fist, its front (+y) pointing away from the
 # body (grip computed by grip()). Optional per-item "grip" (x, y, z in arm space) / "hold_rot" overrides.
-PROPS = {
+class _Props(dict):
+    """A name can carry an argument: PROPS["board@HELLO"] is PROPS["board"]."""
+
+    def __missing__(self, k):
+        if "@" in k:
+            return self[k.split("@")[0]]
+        raise KeyError(k)
+
+    def get(self, k, d=None):
+        return dict.get(self, str(k).split("@")[0], d)
+
+    def __contains__(self, k):
+        return dict.__contains__(self, str(k).split("@")[0])
+
+
+PROPS = _Props({
     # hand props
     "controller":   dict(size=(1.4, 0.8, 0.45), hand=True),
     "mug":          dict(size=(0.9, 0.7, 0.9), hand=True),
@@ -70,6 +85,13 @@ PROPS = {
     "lead_shoes":   dict(size=(3.0, 1.9, 1.2)),
     "power_off":    dict(size=(0.1, 0.1, 0.1), fx=True),              # night_street: all windows go dark at "show"
     # the counter kit
+    # mirror kit ("Never BLINK First")
+    "mirror_big":   dict(size=(7.1, 0.6, 8.8), fx=True),
+    "mirror_covered": dict(size=(7.5, 1.1, 8.6)),
+    "blanket_floor": dict(size=(4.0, 2.6, 0.8)),
+    "board":        dict(size=(7.6, 1.0, 7.3)),
+    "paper":        dict(size=(2.5, 0.1, 1.9), hand=True),
+    "pencil":       dict(size=(0.2, 0.2, 1.5), hand=True),
     "counter":      dict(size=(1.1, 1.1, 1.4), worn=[("Left Arm", (0, 0, None))]),
     "sleeve_glow":  dict(size=(1.1, 1.1, 0.4), worn=[("Left Arm", (0, 0, None))]),
     "milk_glass":   dict(size=(0.8, 0.8, 1.15), hand=True),
@@ -120,7 +142,7 @@ PROPS = {
     "show_stage":   dict(size=(21.6, 1.6, 10.4), fx=True),
     "lightning":    dict(size=(2.4, 0.3, 26.0), fx=True),
     "flash":        dict(size=(0.1, 0.1, 0.1), fx=True),
-}
+})
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.

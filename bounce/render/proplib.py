@@ -1057,6 +1057,88 @@ def siren_pole_on(k):
     siren_pole(k, True)
 
 
+# ---- the mirror kit ("Never BLINK First", 2026-12-30)
+def _kit_text(k, body, loc, size, color, flip=False, rot=(90, 0, 180), emit=0.0):
+    import sets_school
+    t = sets_school.text(body, loc, size, color, rot=tuple(math.radians(a) for a in rot), extrude=0.01, emit=emit)
+    if flip:
+        t.scale.x = -1
+    t.parent = k.root
+    return t
+
+
+def _mirror_frame(k):
+    for x in (-3.25, 3.25):
+        k.box((0.6, 0.5, 8.0), (x, 0.0, 4.0), "#c9962f", rough=0.35, bevel=0.1)
+        k.sphere(0.45, (x, 0.0, 8.1), "#e0b04a", rough=0.3)
+    k.box((7.1, 0.5, 0.6), (0, 0, 0.3), "#c9962f", rough=0.35, bevel=0.1)
+    k.box((7.1, 0.5, 0.6), (0, 0, 7.75), "#c9962f", rough=0.35, bevel=0.1)
+    k.sphere(0.6, (0, 0.05, 8.2), "#e0b04a", scale=(1.6, 0.6, 1), rough=0.3)
+
+
+def mirror_big(k, arg=""):
+    """A tall golden mirror (front +y). The reflection is a real character standing in the room behind the glass:
+    0.5 to 3 studs behind the frame, facing out. "mirror_big@2.6" = a shallow room behind it (default 5.2 deep)."""
+    dp = float(arg or 5.2)
+    _mirror_frame(k)
+    glass = dict(rough=1.0, bevel=0)
+    k.box((9.4, 0.1, 8.6), (0, -dp, 4.2), "#7fa9c9", emit=0.28, **glass)
+    for x in (-4.7, 4.7):
+        k.box((0.1, dp, 8.6), (x, -dp / 2, 4.2), "#5f88aa", emit=0.2, **glass)
+    k.box((9.4, dp, 0.1), (0, -dp / 2, 8.5), "#8fb6d2", emit=0.25, **glass)
+    k.box((9.4, dp, 0.08), (0, -dp / 2, 0.04), "#43657f", emit=0.1, **glass)
+    for x in (-3.95, 3.95):                                                      # hides the room's edges beside the frame
+        k.box((1.5, 0.1, 8.6), (x, -0.3, 4.2), "#2c2036", rough=0.9, bevel=0)
+    for (x, z, L) in ((-1.9, 6.4, 1.7), (-1.45, 6.15, 1.0)):                     # two shine lines on the glass
+        ob = k.box((0.1, 0.02, L), (x, 0.0, z), "#e8f6ff", rot=(0, 38, 0), emit=1.0, bevel=0)
+        ob.visible_shadow = False
+    _light(k, (0, -0.8, 7.2), "#bfe2ff", 95.0, 0.8)
+
+
+def mirror_covered(k):
+    """The same mirror under a teal blanket."""
+    _mirror_frame(k)
+    for i in range(9):
+        k.box((0.86, 0.3 + 0.12 * (i % 2), 7.3), (-3.2 + 0.8 * i, 0.42, 4.7), ("#1c6670", "#237c86")[i % 2], rough=0.95, bevel=0.14)
+    k.box((7.5, 1.1, 0.3), (0, 0.1, 8.35), "#237c86", rough=0.95, bevel=0.12)
+
+
+def blanket_floor(k):
+    """The blanket, fallen on the floor."""
+    for (x, y, sx, sy, a, c) in ((0, 0, 3.6, 2.0, 8, "#1c6670"), (-0.8, 0.4, 2.4, 1.4, -24, "#237c86"), (0.9, -0.3, 2.2, 1.3, 32, "#237c86"),
+                                 (0.1, 0.1, 1.5, 1.1, -10, "#2b8f99")):
+        k.box((sx, sy, 0.5), (x, y, 0.22 + 0.12 * abs(a) / 10), c, rot=(0, 0, a), rough=0.95, bevel=0.24)
+
+
+def board(k, arg=""):
+    """A school blackboard on a stand (front +y): "board@HELLO|KIDS". A leading ! writes it like in a mirror."""
+    flip = arg.startswith("!")
+    k.box((7.6, 0.3, 4.6), (0, 0, 5.0), "#8a5a34", rough=0.6)
+    k.box((7.0, 0.1, 4.0), (0, 0.16, 5.0), "#1f4a3a", rough=0.9, bevel=0)
+    for x in (-3.0, 3.0):
+        k.box((0.35, 0.35, 2.8), (x, -0.1, 1.4), "#8a5a34")
+        k.box((0.35, 2.0, 0.3), (x, 0, 0.15), "#8a5a34")
+    k.box((7.0, 0.5, 0.15), (0, 0.35, 2.85), "#8a5a34")
+    lines = [s for s in arg.lstrip("!").split("|") if s]
+    for i, s in enumerate(lines):
+        _kit_text(k, s.replace("_", " "), (0, 0.24, 5.0 + 1.2 * ((len(lines) - 1) / 2 - i)), 1.05, "#f4f7f2", flip, emit=0.6)
+
+
+def paper(k, arg=""):
+    """A sheet of paper standing upright (front +y) with big pencil letters: "paper@MIA"; ! = mirror writing."""
+    k.box((2.5, 0.05, 1.9), (0, 0, 0.95), "#fbfaf4", rough=0.9, bevel=0)
+    for z in (0.35, 0.65, 0.95, 1.25, 1.55):
+        k.box((2.3, 0.02, 0.02), (0, 0.03, z), "#9ec3e6", bevel=0)
+    if arg:
+        _kit_text(k, arg.lstrip("!").replace("_", " "), (0, 0.05, 0.92), 0.95, "#26262b", arg.startswith("!"))
+
+
+def pencil(k):
+    k.cyl(0.09, 1.3, (0, 0, 0.75), "#f7b32b", sides=8, bevel=0)
+    k.cyl(0.02, 0.22, (0, 0, 0.0), "#2b2b2b", r2=0.09, sides=8, bevel=0)
+    k.cyl(0.095, 0.16, (0, 0, 1.45), "#f28b9b", sides=8, bevel=0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -1065,13 +1147,14 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon fire_pit flames flames_low smoke_puff night_light_moon pine_wall "
     "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash family_photo family_photo_extra wall_clock cold_light "
     "ground_shadow ground_shadow_leo wall_shadow wall_shadow_eyes flashlight flashlight_off backpack_light backpack_light_off backpack lead_shoe lead_shoes "
-    "street_lamp street_lamp_off doorway counter sleeve_glow milk_glass veggies siren_pole siren_pole_on").split()}
+    "street_lamp street_lamp_off doorway counter sleeve_glow milk_glass veggies siren_pole siren_pole_on "
+    "mirror_big mirror_covered blanket_floor board paper pencil").split()}
 
 
 def build(name, parent=None):
     name, _, arg = name.partition("@")
     k = Kit("prop_" + name)
-    BUILDERS[name](k, arg) if arg and name == "counter" else BUILDERS[name](k)
+    BUILDERS[name](k, arg) if arg and name in ("counter", "board", "paper", "mirror_big") else BUILDERS[name](k)
     if parent is not None:
         k.root.parent = parent
     return k.root
