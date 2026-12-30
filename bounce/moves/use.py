@@ -56,7 +56,7 @@ def lie(a, t, x, y, z=0.0, yaw=0.0, dur=0.45, face=None):
 def pushups(a, t0, t1, n=3):
     """Push-ups from t0 to t1: the body lies face down along its yaw (feet stay put), arms straight down, n dips."""
     a.move(t0, 0.02, {"torso.pitch": 72.0, "head.nod": -30.0, "larm.swing": 74.0, "rarm.swing": 74.0, "larm.raise": 8.0, "rarm.raise": 8.0,
-                      "lleg.swing": 0.0, "rleg.swing": 0.0, "root.z": -0.9}, ease="smooth")
+                      "lleg.swing": 0.0, "rleg.swing": 0.0, "root.z": 0.0}, ease="smooth")
     a._pit_free = True
 
     @a.layer
@@ -64,7 +64,7 @@ def pushups(a, t0, t1, n=3):
         if t < t0 or t > t1:
             return {}
         u = 0.5 - 0.5 * math.cos(2 * math.pi * n * (t - t0) / max(0.1, t1 - t0))
-        return {"torso.pitch": 13.0 * u, "larm.swing": 26.0 * u, "rarm.swing": 26.0 * u, "root.z": -0.35 * u}
+        return {"torso.pitch": 13.0 * u, "larm.swing": 26.0 * u, "rarm.swing": 26.0 * u}
     return t1
 
 
