@@ -89,6 +89,47 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["forest_night"] = dict(     # deep forest at night: blue moonlight, dark haze between the trees, warm fire pops
+    exposure=0.0, sat=1.12, contrast=0.08, lift=(0.0, 0.0, 0.0),
+    bloom=0.6, bloom_threshold=0.85, bloom_size=0.6,
+    haze=dict(color="#10243a", start=22.0, scale=40.0, max=0.88),
+    dof=((18.0, 1.0), (10.0, 4.0), (5.5, 7.0)),
+    sun=dict(energy=1.5, elev=48.0, az=35.0, color="#a9c0ff", angle=2.0),
+    ambient=dict(color="#5264b4", strength=0.5), night=True, fills=1.0)
+LOOKS["forest_dark"] = dict(LOOKS["forest_night"],                      # the campfire is out
+    haze=dict(color="#0a1626", start=16.0, scale=30.0, max=0.92),
+    sun=dict(energy=0.8, elev=48.0, az=35.0, color="#8fabff", angle=2.0),
+    ambient=dict(color="#4458b0", strength=0.42), fills=0.8)
+LOOKS["sunrise"] = dict(LOOKS["day"],                                   # morning: soft gold light, peach-to-blue sky
+    haze=dict(color="#ffe3bd", start=40.0, scale=110.0, max=0.7),
+    sun=dict(energy=3.0, elev=24.0, az=-48.0, color="#ffdca0", angle=2.5),
+    ambient=dict(color="#c9b6ea", strength=0.65),
+    sky=[(0.0, "#fff0c2"), (0.08, "#ffd49a"), (0.25, "#ffc3a8"), (0.55, "#9cc7f2"), (1.0, "#4f93e0")],
+    clouds=[(0.5, "#ffe6d2"), (0.75, "#ffffff")])
+LOOKS["room_night"] = dict(LOOKS["room"], exposure=0.45, sat=1.1,        # the bedroom with the lamp off
+    ambient=dict(color="#6478d8", strength=0.42), lights=0.10, night=True)
+LOOKS["room_storm"] = dict(LOOKS["room_night"], exposure=1.05, lights=0.16)       # bedroom at night, faces readable without a lamp
+LOOKS["room_open"] = dict(LOOKS["room_storm"], open_door=True, exposure=0.72, contrast=0.14, lights=0.1)             # room_storm without the painted door: stand a doorway there
+LOOKS["horror_room"] = dict(LOOKS["room_night"], exposure=0.8, sat=1.05, contrast=0.12,     # scary night indoors, faces readable
+    ambient=dict(color="#5d74c8", strength=0.36), lights=0.16, bloom=0.6)
+LOOKS["red_room"] = dict(LOOKS["room_night"], exposure=0.75, sat=1.2, contrast=0.1,         # every light turned red
+    ambient=dict(color="#ff4030", strength=0.36), lights=0.1, bloom=0.6)
+LOOKS["horror_night"] = dict(LOOKS["forest_night"], exposure=0.35,                          # foggy street at midnight
+    haze=dict(color="#142238", start=16.0, scale=34.0, max=0.9))
+LOOKS["shadow_night"] = dict(LOOKS["horror_night"], exposure=0.75,         # night street; no real cast shadows, so the
+    haze=dict(color="#1a2a48", start=26.0, scale=60.0, max=0.85))         # story's own shadow props are the only ones
+LOOKS["shadow_night"]["sun"] = dict(LOOKS["horror_night"]["sun"], shadow=False)
+LOOKS["shadow_blackout"] = dict(LOOKS["shadow_night"], exposure=0.95, blackout=True)
+LOOKS["shadow_day"] = dict(LOOKS["day"])
+LOOKS["shadow_day"]["sun"] = dict(LOOKS["day"]["sun"], shadow=False)
+LOOKS["shadow_dusk"] = dict(LOOKS["dusk"])
+LOOKS["shadow_dusk"]["sun"] = dict(LOOKS["dusk"]["sun"], shadow=False)
+LOOKS["storm"] = dict(LOOKS["day"], exposure=0.1, sat=1.0,                # a thunderstorm at noon: slate-blue sky, cold light
+    haze=dict(color="#5b6a86", start=40.0, scale=90.0, max=0.8),
+    sun=dict(energy=1.1, elev=50.0, az=-30.0, color="#c3d2ff", angle=8.0),
+    ambient=dict(color="#7f8fc0", strength=0.62),
+    sky=[(0.0, "#6c7a96"), (0.2, "#4d5a78"), (0.6, "#333e5a"), (1.0, "#20283e")],
+    clouds=[(0.4, "#5a6785"), (0.75, "#8a96b2")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
@@ -1283,6 +1324,24 @@ def prop(p, fps=24):
             if len(key) > 6:                  # 7th value: scale (creatures that grow / shrink)
                 r.scale = (key[6],) * 3
                 r.keyframe_insert("scale", frame=f)
+        legs = [o for o in _all_children(r) if o.name.startswith("deerleg")]
+        if legs and p.get("path"):            # the Deer: legs swing while its path moves (one step ~4 studs)
+            ks, dist, last = p["path"], 0.0, None
+            for i in range(int(ks[-1][0] * fps) + 2):
+                x_, y_, _z = _mover_pos([(k[0], k[1], k[2], 0.0) for k in ks], i / fps)
+                step = math.hypot(x_ - last[0], y_ - last[1]) if last else 0.0
+                last, dist = (x_, y_), dist + step
+                for o in legs:
+                    sw = math.sin(dist * math.pi / o.get("stride", 4.0)) * min(1.0, step * fps / 3.0) * 30
+                    o.rotation_euler = (math.radians(sw * o.get("side", 1)), 0, 0)
+                    o.keyframe_insert("rotation_euler", frame=i + 1)
+        tails = [o for o in _all_children(r) if o.name.startswith("pettail") and o.get("wag")]
+        if tails and p.get("path"):           # pets: happy tails wag from side to side
+            for i in range(int(p["path"][-1][0] * fps) + 2):
+                for o in tails:
+                    o.rotation_euler[2] = math.radians(o["wag"] * math.sin(i / fps * 2 * math.pi * 2.6))
+                    o.rotation_euler[1] = o.rotation_euler[2]
+                    o.keyframe_insert("rotation_euler", frame=i + 1)
         wings = [o for o in _all_children(r) if o.name.startswith("bugwing")]
         if wings and p.get("path"):           # buzzing wings: flap on every frame of the path
             t_end = p["path"][-1][0]

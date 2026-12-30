@@ -665,6 +665,17 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["girth"] = round(g, 4)
+                if getattr(a, "scale_keys", None):                    # whole body size (plan_story grow)
+                    g = 1.0
+                    for (t0, val, dur) in sorted(a.scale_keys):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            g = g + (val - g) * (t - t0) / dur
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["scale"] = round(g, 4)
                 if getattr(a, "bug_keys", None):                      # cooties stage 0..3 (plan_story bug/cure)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.bug_keys):

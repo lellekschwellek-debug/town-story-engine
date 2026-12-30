@@ -110,6 +110,11 @@ cam.rotation_mode = "QUATERNION"
 # ------------------------------------------------------------------ set
 SET = bsets.build(SET_NAME, scene, LOOK)
 for p in data.get("props", []):
+    if p.get("prop") == "power_off" or p.get("kind") == "power_off":
+        sys.path.insert(0, os.path.join(HERE, "setlib"))
+        import night_street
+        night_street.window_power(int(round(next(t for t, v in p["vis"] if v) * data["fps"])) + 1)
+        continue
     bsets.prop(p, data["fps"])
 bsets.finish(LOOK)
 
@@ -164,11 +169,29 @@ def _hand_item(kind, arm):
             bx("camera_flash", (0.3, 0.1, 0.18), (-0.55, 0.78, -0.8), "#f8fafc", 0.6)]
 
 
+def _worn(kind):
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), "core"))
+    import propinfo
+    return propinfo.PROPS.get(kind.split("@")[0], {}).get("worn")
+
+
 for aname, items in (data.get("held") or {}).items():
     arm = rigs[aname]["parts"].get("Right Arm")
     if arm is None:
         continue
     for kind, t0, t1 in items:
+        if _worn(kind):                      # shadow at the feet, backpack, shoes: parented to a body part
+            for part, off in _worn(kind):
+                par = rigs[aname]["root"] if part == "root" else rigs[aname]["parts"][part]
+                import proplib
+                rt = proplib.build(kind, parent=par)
+                z = off[2] if off[2] is not None else min(c[2] for c in par.bound_box) - 0.06
+                yaw = 0.0
+                if part == "root":            # "ground_shadow@120" = the shadow points that way (0 = in front of him)
+                    yaw = float(kind.split("@")[1]) if "@" in kind else 0.0
+                rt.location, rt.rotation_euler = (off[0], off[1], z), (0, 0, math.radians(yaw))
+                HELD.setdefault(aname, []).append(([rt] + list(rt.children_recursive), t0, t1))
+            continue
         HELD.setdefault(aname, []).append((_hand_item(kind, arm), t0, t1))
 
 for aname, rig in rigs.items():
@@ -338,7 +361,7 @@ HOLES = {}
 
 def _make_hole(aname):
     import random as _r
-    rng = _r.Random(hash(aname) & 0xffff)
+    rng = _r.Random(aname)                                # same hole every run (hash() changes per process)
     root = bpy.data.objects.new(aname + "_hole", None)
     scene.collection.objects.link(root)
     pit = bpy.data.meshes.new("pit")
@@ -373,8 +396,27 @@ def _make_hole(aname):
     HOLES[aname] = (root, objs)
 
 
+def _sunk_frames(aname):
+    """Frame indexes where the actor is really in the ground. A short shallow dip (run step, landing) is not."""
+    depth = []
+    for fr in frames:
+        st = fr["actors"].get(aname, {})
+        lying = abs((st.get("joints") or {}).get("Torso", (0, 0, 0))[0]) > 1.0        # on the back: the root is low, the body is not
+        depth.append(0.0 if lying else -st.get("loc", (0, 0, 0))[2])
+    out, run = set(), []
+    for k, d in enumerate(depth + [0.0]):
+        if d > 0.08:
+            run.append(k)
+            continue
+        if run and (len(run) > 0.18 * data["fps"] or max(depth[j] for j in run) > 0.6):
+            out.update(run)
+        run = []
+    return out
+
+
+SUNK = {aname: _sunk_frames(aname) for aname in rigs}
 for aname in rigs:
-    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
+    if SUNK[aname]:
         _make_hole(aname)
 
 GROUND = {}      # (round x, round y) -> top of the floor there (sidewalks and paths sit above z = 0)
@@ -554,6 +596,9 @@ for i, fr in enumerate(frames):
         r.rotation_euler = (0, 0, st["yaw"])
         r.keyframe_insert("location", frame=f)
         r.keyframe_insert("rotation_euler", frame=f)
+        if "scale" in st:
+            r.scale = (st["scale"],) * 3
+            r.keyframe_insert("scale", frame=f)
         r.hide_render = not st.get("vis", True)
         r.keyframe_insert("hide_render", frame=f)
         for part, e in st["joints"].items():
@@ -581,7 +626,7 @@ def _apply_frame(scn, *_):
         if name in HOLES:
             root, objs = HOLES[name]
             depth = -st["loc"][2]
-            show = vis and depth > 0.08
+            show = vis and (scn.frame_current - 1) in SUNK[name]
             for o in objs:
                 o.hide_render = not show
             if show:
@@ -609,7 +654,7 @@ HOLE_Z = {}                         # (actor, frame) -> floor height under that 
 for _fi, _fr in enumerate(frames):
     for _n in HOLES:
         _st = _fr["actors"].get(_n)
-        if _st and _st["loc"][2] < -0.08:
+        if _st and _fi in SUNK[_n]:
             HOLE_Z[(_n, _fi + 1)] = _ground_z(_st["loc"][0], _st["loc"][1])
 bpy.app.handlers.frame_change_pre.append(_apply_frame)
 

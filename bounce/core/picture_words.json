@@ -129,7 +129,8 @@
    ],
    "need": [
     "prop:plates",
-    "set:dining_room"
+    "set:dining_room",
+    "set:family_table"
    ]
   },
   {
@@ -203,7 +204,8 @@
     "set:bedroom",
     "set:maze_deadend",
     "set:maze_exit",
-    "prop:door_leaf"
+    "prop:door_leaf",
+    "set:grandma_room"
    ]
   },
   {
@@ -322,7 +324,9 @@
    "need": [
     "set:dining_room",
     "set:cafeteria",
-    "prop:table"
+    "prop:table",
+    "set:family_table",
+    "set:night_kitchen"
    ]
   },
   {
@@ -340,7 +344,9 @@
    ],
    "need": [
     "set:dining_room",
-    "set:kitchen"
+    "set:kitchen",
+    "set:family_table",
+    "set:night_kitchen"
    ]
   },
   {
@@ -389,7 +395,10 @@
     "room"
    ],
    "need": [
-    "set:bedroom"
+    "set:bedroom",
+    "set:dining_room",
+    "set:grandma_room",
+    "set:family_table"
    ]
   },
   {
@@ -411,7 +420,8 @@
    ],
    "need": [
     "set:school_front",
-    "set:driveway"
+    "set:driveway",
+    "set:night_street"
    ]
   },
   {
@@ -423,7 +433,11 @@
    "need": [
     "set:driveway",
     "set:bedroom",
-    "set:dining_room"
+    "set:dining_room",
+    "set:grandma_room",
+    "set:family_table",
+    "set:night_street",
+    "set:night_kitchen"
    ]
   },
   {
@@ -605,7 +619,9 @@
    ],
    "need": [
     "verb:walk",
-    "verb:run"
+    "verb:run",
+    "verb:sneak",
+    "verb:carry"
    ]
   },
   {
@@ -878,19 +894,8 @@
    ],
    "need": [
     "prop:cereal_bowl",
-    "set:dining_room"
-   ]
-  },
-  {
-   "words": [
-    "photo",
-    "photos",
-    "picture"
-   ],
-   "need": [
-    "verb:photo",
-    "prop:shelf_photo",
-    "held:camera"
+    "set:dining_room",
+    "set:family_table"
    ]
   },
   {
@@ -900,7 +905,8 @@
     "puppy"
    ],
    "need": [
-    "creature:dog"
+    "creature:dog",
+    "creature:pup"
    ]
   },
   {
@@ -946,7 +952,8 @@
     "set:maze_deadend",
     "set:maze_exit",
     "set:maze_aerial",
-    "prop:maze_slab"
+    "prop:maze_slab",
+    "prop:wall_shadow"
    ]
   },
   {
@@ -994,6 +1001,297 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "forest",
+    "woods"
+   ],
+   "need": [
+    "set:forest_camp",
+    "set:forest_edge"
+   ]
+  },
+  {
+   "words": [
+    "trees",
+    "tree"
+   ],
+   "need": [
+    "set:forest_camp",
+    "set:forest_edge",
+    "set:park",
+    "prop:trees"
+   ]
+  },
+  {
+   "words": [
+    "campfire",
+    "fire"
+   ],
+   "need": [
+    "prop:campfire",
+    "prop:fire"
+   ]
+  },
+  {
+   "words": [
+    "deer"
+   ],
+   "need": [
+    "creature:deer"
+   ]
+  },
+  {
+   "words": [
+    "bush"
+   ],
+   "need": [
+    "prop:bush"
+   ]
+  },
+  {
+   "words": [
+    "wood"
+   ],
+   "need": [
+    "held:firewood",
+    "prop:wood"
+   ]
+  },
+  {
+   "words": [
+    "rain",
+    "raining"
+   ],
+   "need": [
+    "prop:rain"
+   ]
+  },
+  {
+   "words": [
+    "tent",
+    "tents"
+   ],
+   "need": [
+    "prop:tent",
+    "prop:tents"
+   ]
+  },
+  {
+   "words": [
+    "cat",
+    "cats"
+   ],
+   "need": [
+    "creature:cat"
+   ]
+  },
+  {
+   "words": [
+    "unicorn",
+    "unicorns"
+   ],
+   "need": [
+    "creature:unicorn"
+   ]
+  },
+  {
+   "words": [
+    "dragon",
+    "dragons"
+   ],
+   "need": [
+    "creature:dragon"
+   ]
+  },
+  {
+   "words": [
+    "snail"
+   ],
+   "need": [
+    "creature:snail"
+   ]
+  },
+  {
+   "words": [
+    "pet",
+    "pets"
+   ],
+   "need": [
+    "creature:pup",
+    "creature:cat",
+    "creature:unicorn",
+    "creature:dragon",
+    "creature:snail",
+    "creature:dog"
+   ]
+  },
+  {
+   "words": [
+    "egg",
+    "eggs"
+   ],
+   "need": [
+    "prop:egg"
+   ]
+  },
+  {
+   "words": [
+    "rock"
+   ],
+   "need": [
+    "prop:rock",
+    "held:rock"
+   ]
+  },
+  {
+   "words": [
+    "pancakes"
+   ],
+   "need": [
+    "prop:pancakes",
+    "held:pancakes"
+   ]
+  },
+  {
+   "words": [
+    "thunder",
+    "thunderstorm",
+    "storm"
+   ],
+   "need": [
+    "prop:bolt",
+    "prop:flash1"
+   ]
+  },
+  {
+   "words": [
+    "stage",
+    "show"
+   ],
+   "need": [
+    "prop:stage"
+   ]
+  },
+  {
+   "words": [
+    "clock",
+    "midnight"
+   ],
+   "need": [
+    "prop:clock"
+   ]
+  },
+  {
+   "words": [
+    "shadow",
+    "shadows"
+   ],
+   "need": [
+    "held:ground_shadow",
+    "held:ground_shadow_leo",
+    "prop:shadow",
+    "prop:wall_shadow"
+   ]
+  },
+  {
+   "words": [
+    "flashlight"
+   ],
+   "need": [
+    "held:flashlight",
+    "held:flashlight_off",
+    "held:backpack_light"
+   ]
+  },
+  {
+   "words": [
+    "backpack"
+   ],
+   "need": [
+    "held:backpack_light"
+   ]
+  },
+  {
+   "words": [
+    "shoes"
+   ],
+   "need": [
+    "held:lead_shoe",
+    "prop:shoes"
+   ]
+  },
+  {
+   "words": [
+    "garden",
+    "gardens"
+   ],
+   "need": [
+    "set:driveway",
+    "set:night_street"
+   ]
+  },
+  {
+   "words": [
+    "counter",
+    "wrist"
+   ],
+   "need": [
+    "held:counter"
+   ]
+  },
+  {
+   "words": [
+    "sleeve",
+    "sleeves",
+    "cuff"
+   ],
+   "need": [
+    "held:counter",
+    "held:sleeve_glow"
+   ]
+  },
+  {
+   "words": [
+    "milk"
+   ],
+   "need": [
+    "held:milk_glass"
+   ]
+  },
+  {
+   "words": [
+    "vegetables"
+   ],
+   "need": [
+    "prop:veggies"
+   ]
+  },
+  {
+   "words": [
+    "siren",
+    "sirens"
+   ],
+   "need": [
+    "prop:siren"
+   ]
+  },
+  {
+   "words": [
+    "veins"
+   ],
+   "need": [
+    "held:counter"
+   ]
+  },
+  {
+   "words": [
+    "teacher"
+   ],
+   "need": [
+    "set:school_hall"
    ]
   }
  ]

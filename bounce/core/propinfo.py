@@ -53,6 +53,33 @@ PROPS = {
     "cereal_bowl":  dict(size=(1.6, 1.6, 0.7)),
     "wedding_arch": dict(size=(8.0, 1.0, 7.8)),
     "rocking_chair": dict(size=(2.2, 2.8, 4.0)),
+    "family_photo": dict(size=(5.0, 0.5, 3.7)),
+    "family_photo_extra": dict(size=(5.0, 0.5, 3.7)),
+    "wall_clock":   dict(size=(3.4, 0.5, 3.4)),
+    # the shadow kit; worn = (rig part, offset) pairs, put on with the verb "wear"
+    "ground_shadow": dict(size=(4.2, 7.2, 0.1), fx=True, worn=[("root", (0, 0, 0))]),
+    "ground_shadow_leo": dict(size=(4.2, 7.6, 0.1), fx=True, worn=[("root", (0, 0, 0))]),
+    "wall_shadow":  dict(size=(4.2, 0.1, 5.6), fx=True),
+    "wall_shadow_eyes": dict(size=(4.2, 0.1, 5.6), fx=True),
+    "flashlight":   dict(size=(0.7, 1.4, 0.6), hand=True),
+    "flashlight_off": dict(size=(0.7, 1.4, 0.6), hand=True),
+    "backpack_light": dict(size=(1.8, 1.8, 2.4), worn=[("Torso", (0, 0, 0))]),
+    "backpack_light_off": dict(size=(1.8, 1.8, 2.4), worn=[("Torso", (0, 0, 0))]),
+    "backpack":     dict(size=(1.8, 1.8, 2.4), worn=[("Torso", (0, 0, 0))]),
+    "lead_shoe":    dict(size=(1.3, 1.9, 1.1), worn=[("Left Leg", (0, 0, None)), ("Right Leg", (0, 0, None))]),
+    "lead_shoes":   dict(size=(3.0, 1.9, 1.2)),
+    "power_off":    dict(size=(0.1, 0.1, 0.1), fx=True),              # night_street: all windows go dark at "show"
+    # the counter kit
+    "counter":      dict(size=(1.1, 1.1, 1.4), worn=[("Left Arm", (0, 0, None))]),
+    "sleeve_glow":  dict(size=(1.1, 1.1, 0.4), worn=[("Left Arm", (0, 0, None))]),
+    "milk_glass":   dict(size=(0.8, 0.8, 1.15), hand=True),
+    "veggies":      dict(size=(2.8, 2.8, 1.1)),
+    "siren_pole":   dict(size=(2.6, 2.0, 8.2), fx=True),
+    "siren_pole_on": dict(size=(2.6, 2.0, 8.2), fx=True),
+    "doorway":      dict(size=(5.0, 1.9, 6.7), fx=True),
+    "street_lamp":  dict(size=(1.5, 1.5, 10.8), fx=True),
+    "street_lamp_off": dict(size=(1.5, 1.5, 10.8), fx=True),
+    "cold_light":        dict(size=(0.1, 0.1, 0.1), fx=True),
     "shelf_photo":  dict(size=(3.0, 0.9, 1.4)),
     "sandbox":      dict(size=(9.0, 8.4, 0.9)),
     "slide":        dict(size=(3.0, 11.0, 6.4)),
@@ -71,11 +98,35 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # the forest (99 nights); fx = see-through effect, never blocks the camera
+    "fire_pit":     dict(size=(4.4, 4.4, 1.0)),
+    "flames":       dict(size=(2.0, 2.0, 3.2)),
+    "flames_low":   dict(size=(1.0, 1.0, 1.6)),
+    "smoke_puff":   dict(size=(1.8, 1.8, 0.6), fx=True),
+    "night_light_moon": dict(size=(1.25, 0.8, 1.45), hand=True, grip=(0.0, 0.1, -1.6)),
+    "pine_wall":    dict(size=(16.0, 8.0, 28.0)),
+    "bush":         dict(size=(5.0, 2.4, 2.5)),
+    "firewood":     dict(size=(2.7, 0.8, 1.3), hand=True),
+    "tent":         dict(size=(6.4, 6.4, 4.6)),
+    "rain":         dict(size=(26.0, 22.0, 36.0), fx=True),
+    # pets ("Potato")
+    "egg":          dict(size=(1.9, 1.9, 2.5)),
+    "egg_cracked":  dict(size=(1.9, 1.9, 2.5)),
+    "egg_shells":   dict(size=(3.6, 1.0, 0.8)),
+    "potato":       dict(size=(2.6, 1.8, 1.7)),
+    "rock":         dict(size=(1.7, 1.5, 1.4), hand=True),
+    "pancakes":     dict(size=(2.0, 2.0, 1.05), hand=True),
+    "pet_fence":    dict(size=(12.6, 0.3, 1.7)),
+    "show_stage":   dict(size=(21.6, 1.6, 10.4), fx=True),
+    "lightning":    dict(size=(2.4, 0.3, 26.0), fx=True),
+    "flash":        dict(size=(0.1, 0.1, 0.1), fx=True),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
 SURFACES = {
+    "night_kitchen": {"kitchen_table": (-3.4, -5.6, 3.4, -2.6, 2.8)},
+    "family_table": {"dining_table": (-10.0, -8.5, 10.0, -4.7, 2.8)},
     "dining_room": {"dining_table": (-10.0, -8.4, 10.0, -3.6, 3.05)},
     "bedroom": {"desk": (8.7, -0.5, 11.6, 5.3, 3.15), "bed": (-11.4, -8.0, -5.4, 2.0, 2.5)},
     "cafeteria": {"caf_table_l": (-26.0, 3.8, -17.0, 6.2, 3.1), "caf_table_r": (17.0, 3.8, 26.0, 6.2, 3.1)},
@@ -85,7 +136,9 @@ SURFACES = {
 
 # Seats per set: name -> (x, y, yaw, h). yaw = the way the sitter faces (0 = toward the camera side +y).
 SEATS = {
+    "night_kitchen": {"chair": (0.0, -7.0, 0.0, 1.55)},
     "dining_room": {"chair%d" % (i + 1): (x, -10.0, 0.0, 1.55) for i, x in enumerate((-8, -4, 0, 4, 8))},
+    "family_table": {"chair%d" % (i + 1): (x, -10.0, 0.0, 1.55) for i, x in enumerate((-8, -4, 0, 4, 8))},
     "park": {"bench%d" % (i + 1): (x, -4.6, 0.0, 1.45) for i, x in enumerate((-22.0, -6.0, 10.0, 34.0))},
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},

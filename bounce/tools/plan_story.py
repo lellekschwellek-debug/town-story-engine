@@ -489,7 +489,7 @@ def build_beat(plan, i):
             continue
         a = actors[d["who"]]
         busy.add(d["who"])
-        if verb in ("walk", "run", "scurry", "carry"):
+        if verb in ("walk", "run", "scurry", "carry", "sneak"):
             gait = "walk" if verb == "walk" else verb
             W.walk(a, t, d["to"][0], d["to"][1], scene=S, gait=gait, stop_at_end=d.get("stop", verb != "run"))
             walkers.append((t, a))
@@ -536,7 +536,7 @@ def build_beat(plan, i):
         elif verb == "hop":
             J.hop(a, t, scene=S)
         elif verb == "pose":
-            A.pose(a, t, d["pose"], face=d.get("face"))
+            A.pose(a, t, d["pose"], dur=d.get("dur"), face=d.get("face"))
             reactions.append((t, a))
         elif verb == "look":
             A.look(a, t, turn=d.get("turn", 0.0), nod=d.get("nod", 0.0))
@@ -585,6 +585,8 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="boing", gain=0.6)
             S.effect(t + 0.1, "sparkle", pos=(px, py, 4.5), n=2, area=1.0)
             reactions.append((t, a))
+        elif verb == "wear":                         # {"item": a propinfo "worn" prop ("ground_shadow@150"), "until"}
+            hold_item(a, d["item"], t, at(d["until"]) if "until" in d else dur + 1)
         elif verb == "hold":                         # {"item": any propinfo.HAND item, "until", "arm": "down"}
             t_end = at(d["until"]) if "until" in d else dur
             item = d.get("item", "phone")
@@ -624,7 +626,13 @@ def build_beat(plan, i):
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
             st_["box"] = False
+            arms = SI.P["sit_arms_raise"]
+            if d.get("seated"):                      # "seated": true = already sits there when the beat starts, arms in
+                SI.P["sit_arms_raise"], t = 7, -2.0
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
+            SI.P["sit_arms_raise"] = arms
+            if d.get("seated"):
+                done = t = 0.0
             if on.startswith("swing"):
                 done = U.hold_ropes(a, done)
             SI.sit_idle(a, done, at(d["until"]) if "until" in d else dur)
@@ -745,6 +753,8 @@ def build_beat(plan, i):
         elif verb == "fly":                          # {"h": 5 (studs), "dur"}: hover with a buzz bob
             fly_to(a, t, d.get("h", 5.0), d.get("dur", 0.6))
             S.effect(t, "sfx", name="whoosh", gain=0.5)
+        elif verb == "grow":                         # {"to": 2.0 (times normal size), "dur"}: the whole body
+            a.scale_keys = getattr(a, "scale_keys", [(0.0, 1.0, 0.0)]) + [(t, float(d.get("to", 2.0)), d.get("dur", 0.4))]
         elif verb == "land":
             fly_to(a, t, 0.0, d.get("dur", 0.45))
         elif verb == "hide":

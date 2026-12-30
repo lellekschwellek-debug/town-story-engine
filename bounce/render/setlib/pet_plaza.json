@@ -1,0 +1,10 @@
+{
+  "use": "the sunny town square where pets are adopted, traded and shown: a nursery with a giant egg on the roof, trading stalls, trees, houses",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-16, -9, 16, 8],
+  "regions": [],
+  "lanes": [[-60, -13.5, 60, -13.5]],
+  "spots": [[-20, -10, 200], [20, -10, 160]]
+}

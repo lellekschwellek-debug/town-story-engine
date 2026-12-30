@@ -1,0 +1,2890 @@
+{
+ "cast": {
+  "remy": "remy",
+  "skye": "skye",
+  "milo": "milo",
+  "nora": "nora",
+  "teacher": "teacher",
+  "dad": "dad",
+  "grandma": "grandma",
+  "lunchlady": "lunchlady",
+  "ben": "ben",
+  "tess": "tess",
+  "pizza_guy": "pizza_guy",
+  "kai": "kai",
+  "zoe": "zoe",
+  "jax": "jax",
+  "mayor": "mayor",
+  "principal": "principal",
+  "doctor": "doctor",
+  "mom": "mom"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, one lie and the ground swallows you whole.",
+   "set": "school_front",
+   "place": {
+    "remy": [
+     0,
+     1,
+     0
+    ],
+    "skye": [
+     -5.5,
+     -1,
+     -35
+    ],
+    "milo": [
+     5.5,
+     -1,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sink",
+     "at": 0,
+     "to": 2.9,
+     "dur": 0.3,
+     "slam": true
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "skye",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "remy",
+     "do": "sink",
+     "at": "w8",
+     "to": 7.6,
+     "dur": 0.6,
+     "slam": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "amount": 0.45
+    },
+    {
+     "at": "w4",
+     "on": [
+      "remy",
+      "skye",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "It's dark down there. No snacks, no wifi. Forever.",
+   "set": "maze_hall",
+   "place": {
+    "remy": [
+     -2.4,
+     2,
+     -12
+    ],
+    "nora": [
+     2.4,
+     2,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "floor"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w1",
+     "turn": 20
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 12
+    },
+    {
+     "at": "w4",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w8",
+     "on": [
+      "remy",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My teacher said, I love grading homework. Gone.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w7"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w4",
+     "face": "love"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "sink",
+     "at": "w7-0.15",
+     "to": 7.6,
+     "dur": 0.45,
+     "slam": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w5",
+     "on": "teacher",
+     "size": "medium",
+     "height": "high",
+     "az": -20,
+     "kick": "w7"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "Dad told Grandma her cookies were delicious. Gone.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -2.3,
+     2,
+     -15
+    ],
+    "grandma": [
+     2.6,
+     2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "until": "w5"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w6",
+     "face": "pain"
+    },
+    {
+     "who": "dad",
+     "do": "sink",
+     "at": "w7-0.15",
+     "to": 7.6,
+     "dur": 0.45,
+     "slam": true
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6+0.35",
+     "on": [
+      "dad",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 12
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "on": "dining_table",
+     "x": 0,
+     "name": "cookies"
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady said the meatloaf was real meat. We never saw her again.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     0,
+     1,
+     0
+    ],
+    "ben": [
+     -5,
+     1.5,
+     -50
+    ],
+    "tess": [
+     5,
+     1.5,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray",
+     "until": "w8"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w7",
+     "face": "sus"
+    },
+    {
+     "who": "lunchlady",
+     "do": "sink",
+     "at": "w8",
+     "to": 7.6,
+     "dur": 0.6,
+     "slam": true
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w8+0.3"
+    },
+    {
+     "who": "tess",
+     "do": "shock",
+     "at": "w8+0.4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunchlady",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lunchlady",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 15,
+     "kick": "w8"
+    },
+    {
+     "at": "w11",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "The pizza guy said, five more minutes. Gone, pizza and all.",
+   "set": "driveway",
+   "place": {
+    "pizza_guy": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pizza_guy",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box"
+    },
+    {
+     "who": "pizza_guy",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "pizza_guy",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "pizza_guy",
+     "do": "sink",
+     "at": "w7-0.15",
+     "to": 7.6,
+     "dur": 0.6,
+     "slam": true
+    },
+    {
+     "who": "pizza_guy",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pizza_guy",
+     "size": "medium",
+     "height": "chest",
+     "az": 42
+    },
+    {
+     "at": "w5",
+     "on": "pizza_guy",
+     "size": "wide",
+     "height": "high",
+     "az": 18,
+     "kick": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And me? I'm Kai, the worst liar in the whole town.",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     0,
+     6,
+     0,
+     1.5
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "wave",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w6",
+     "to": 2.1,
+     "dur": 0.3,
+     "slam": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": -30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Homework? Did it. Teeth? Brushed them. The broken lamp? That was the wind.",
+   "set": "bedroom",
+   "place": {
+    "kai": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": "w0",
+     "item": "homework",
+     "until": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w2",
+     "to": 1,
+     "dur": 0.3,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": "w3",
+     "item": "toothbrush",
+     "until": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "loop",
+     "at": "w3",
+     "kind": "scrub",
+     "until": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w5",
+     "to": 2,
+     "dur": 0.3,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      3,
+      1.4
+     ],
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w12",
+     "to": 3.4,
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w12",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": [
+      "kai",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      3.4,
+      1.0,
+      0.1
+     ],
+     "yaw": 20
+    }
+   ]
+  },
+  {
+   "text": "Luckily, my best friend Zoe always pulls me out.",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     2.7,
+     6,
+     15,
+     2.4
+    ],
+    "zoe": [
+     -2.7,
+     6,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "pop",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w3",
+     "on": [
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But there's a secret second rule. If you shout a truth that's super embarrassing, the ground spits people back out.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -2.2,
+     3,
+     0
+    ],
+    "jax": [
+     2.6,
+     3,
+     0,
+     7.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w8",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w13",
+     "face": "blushing"
+    },
+    {
+     "who": "jax",
+     "do": "pop",
+     "at": "w16"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w16",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "at": "w17",
+     "height": 3.5
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w18",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w8",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w13",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w15",
+     "on": [
+      "kai",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w16"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "Like, I still sleep with three night-lights.",
+   "set": "bedroom",
+   "place": {
+    "kai": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -8.6,
+      "y": 0.5
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:night-lights",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "nl1",
+     "pos": [
+      -10.2,
+      3.2,
+      0.0
+     ],
+     "yaw": 0,
+     "scale": 2.0
+    },
+    {
+     "prop": "night_light",
+     "name": "night-lights",
+     "pos": [
+      -8.4,
+      3.2,
+      0.0
+     ],
+     "scale": 2.0
+    },
+    {
+     "prop": "night_light",
+     "name": "nl3",
+     "pos": [
+      -6.6,
+      3.2,
+      0.0
+     ],
+     "scale": 2.0
+    }
+   ],
+   "look": "hall_night"
+  },
+  {
+   "text": "Then the Mayor wanted to win the election.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hips",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.1,
+      4.6,
+      0
+     ]
+    }
+   ],
+   "followers": [
+    {
+     "leader": "mayor",
+     "n": 8,
+     "cols": 4,
+     "gap": 3.8,
+     "row": 3.4,
+     "back": 3.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "VOTE MAYOR",
+     "pos": [
+      0,
+      1,
+      10.5
+     ],
+     "show": 0,
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "text": "He promised everything, but the ground never touched him.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     4,
+     0
+    ],
+    "kai": [
+     -5,
+     5.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w6",
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "wide",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w7",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 40
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.1,
+      4.6,
+      0
+     ]
+    }
+   ],
+   "followers": [
+    {
+     "leader": "mayor",
+     "n": 8,
+     "cols": 4,
+     "gap": 3.8,
+     "row": 3.4,
+     "back": 3.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I saw why. He was making Zoe say his lies for him.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     -3.2,
+     3,
+     -25
+    ],
+    "zoe": [
+     1.2,
+     4,
+     0
+    ],
+    "kai": [
+     6.5,
+     5.5,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      1.2,
+      4
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w10",
+     "pose": "hips",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mayor",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      3.3,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Free pizza for everyone! She sank to her knees.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     -3.6,
+     3,
+     -25
+    ],
+    "zoe": [
+     1.2,
+     4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box",
+     "until": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w5",
+     "to": 1.6,
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mayor",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "kick": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      3.4,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "No more homework! Down to her neck.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     -3.6,
+     3,
+     -25
+    ],
+    "zoe": [
+     1.2,
+     4,
+     0,
+     1.6
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w3",
+     "to": 3.7,
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w3",
+     "on": [
+      "mayor",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 10,
+     "kick": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      3.4,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Summer vacation forever! And my best friend was gone.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     -3.6,
+     3,
+     -25
+    ],
+    "zoe": [
+     1.2,
+     4,
+     0,
+     3.7
+    ],
+    "kai": [
+     4.8,
+     5.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w2+0.35",
+     "to": 7.6,
+     "dur": 0.6,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "face": "sob"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w1+0.3",
+     "on": [
+      "mayor",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -8,
+     "kick": "w2+0.35"
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I yelled truths into the hole, but she was way too deep. I needed help.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -2.6,
+     4,
+     -25
+    ],
+    "zoe": [
+     1.2,
+     4,
+     0,
+     7.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      1.2,
+      7
+     ],
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w11",
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w13",
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran to the principal. He said, everything is under control. Gone.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -9,
+     1.5,
+     -90
+    ],
+    "principal": [
+     1.5,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3,
+      1.5
+     ],
+     "stop": true
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -30
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hips",
+     "face": "smug"
+    },
+    {
+     "who": "principal",
+     "do": "sink",
+     "at": "w11-0.15",
+     "to": 7.6,
+     "dur": 0.45,
+     "slam": true
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w10",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w11+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w9",
+     "on": [
+      "kai",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "kick": "w11"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I ran to the doctor. He said, this won't hurt a bit. Gone.",
+   "set": "doctor_office",
+   "place": {
+    "kai": [
+     -6,
+     3,
+     -90
+    ],
+    "doctor": [
+     1.8,
+     2.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.6,
+      3
+     ],
+     "stop": true
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -30
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hold_forward",
+     "face": "grin"
+    },
+    {
+     "who": "doctor",
+     "do": "sink",
+     "at": "w12-0.15",
+     "to": 7.6,
+     "dur": 0.45,
+     "slam": true
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": "w11",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w12+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "doctor",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w9",
+     "on": [
+      "kai",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "kick": "w12"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran to my mom. She said, sweetie, I'm not scared. Gone.",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     -7,
+     8,
+     -90
+    ],
+    "mom": [
+     2,
+     6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.4,
+      7
+     ],
+     "stop": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -30
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w9",
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "sink",
+     "at": "w11-0.15",
+     "to": 7.6,
+     "dur": 0.45,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w11",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "kai",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "kick": "w11"
+    },
+    {
+     "at": "w11+0.35",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "By sunset, the whole town was underground. Just me and the Mayor.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     3,
+     3,
+     20
+    ],
+    "kai": [
+     -3,
+     3,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w1",
+     "turn": 12
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w11",
+     "pose": "both_arms_up",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "high",
+     "az": 25
+    },
+    {
+     "at": "w3",
+     "on": [
+      "mayor",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": [
+      "mayor",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He laughed. You're the worst liar here, kid. You're next.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     3,
+     0
+    ],
+    "kai": [
+     -5,
+     4,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -2,
+      9
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w9",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 12
+    },
+    {
+     "at": "w4",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I realized. Nobody has more embarrassing truths than me.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 18
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I grabbed the microphone.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -7,
+     4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0.2,
+      3.8
+     ],
+     "stop": true
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w4+0.25",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.0,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I cried at a pizza commercial! Pop.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     4.5,
+     0
+    ],
+    "grandma": [
+     -4,
+     1.5,
+     -10,
+     7.6
+    ],
+    "dad": [
+     4,
+     1.5,
+     10,
+     7.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "pop",
+     "at": "w6+0.00"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w6+0.00",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pop",
+     "at": "w6+0.12"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6+0.12",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w6-0.1",
+     "on": [
+      "kai",
+      "dad",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.0,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I waved at a girl who was waving at somebody else! Pop.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     4.5,
+     0
+    ],
+    "lunchlady": [
+     -4,
+     1.5,
+     -10,
+     7.6
+    ],
+    "principal": [
+     4,
+     1.5,
+     10,
+     7.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "wave",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w9",
+     "face": "blushing"
+    },
+    {
+     "who": "lunchlady",
+     "do": "pop",
+     "at": "w11+0.00"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w11+0.00",
+     "face": "joy"
+    },
+    {
+     "who": "principal",
+     "do": "pop",
+     "at": "w11+0.12"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w11+0.12",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w7",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w10",
+     "on": [
+      "kai",
+      "lunchlady",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w11"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.0,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I laughed at a joke for ten minutes and still don't get it! Pop.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     4.5,
+     0
+    ],
+    "pizza_guy": [
+     -4,
+     1.5,
+     -10,
+     7.6
+    ],
+    "doctor": [
+     4,
+     1.5,
+     10,
+     7.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug",
+     "face": "worried"
+    },
+    {
+     "who": "pizza_guy",
+     "do": "pop",
+     "at": "w13+0.00"
+    },
+    {
+     "who": "pizza_guy",
+     "do": "face",
+     "at": "w13+0.00",
+     "face": "joy"
+    },
+    {
+     "who": "doctor",
+     "do": "pop",
+     "at": "w13+0.12"
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": "w13+0.12",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w11",
+     "on": [
+      "kai",
+      "pizza_guy",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w13"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.0,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I called my teacher Mom! Twice!",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     4.5,
+     0
+    ],
+    "teacher": [
+     -4,
+     1.5,
+     -10,
+     7.6
+    ],
+    "mom": [
+     4,
+     1.5,
+     10,
+     7.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "scream"
+    },
+    {
+     "who": "teacher",
+     "do": "pop",
+     "at": "w4+0.00"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w4+0.00",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pop",
+     "at": "w5+0.00"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5+0.00",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": -8
+    },
+    {
+     "at": "w3",
+     "on": [
+      "kai",
+      "teacher",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.0,
+      4.4,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I've had a crush on Zoe since second grade!",
+   "set": "park",
+   "place": {
+    "kai": [
+     -2.4,
+     4.5,
+     0
+    ],
+    "zoe": [
+     2.4,
+     4,
+     0,
+     7.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "love",
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "pop",
+     "at": "w8"
+    },
+    {
+     "who": "zoe",
+     "do": "jump",
+     "at": "w8+0.25",
+     "height": 4
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w8"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.8
+    ]
+   ],
+   "followers": [
+    {
+     "leader": "kai",
+     "n": 8,
+     "cols": 4,
+     "gap": 3.8,
+     "row": 3.4,
+     "back": 4,
+     "appear": "w8",
+     "appear_step": 0.04
+    }
+   ]
+  },
+  {
+   "text": "The Mayor screamed, that's cheating! I have never told a lie!",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -3,
+      10
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "leader": "mayor",
+     "n": 8,
+     "cols": 4,
+     "gap": 3.8,
+     "row": 3.4,
+     "back": 3.2
+    }
+   ]
+  },
+  {
+   "text": "Oops. The ground ate him in one bite.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     4,
+     0
+    ],
+    "kai": [
+     -5,
+     3.2,
+     -35
+    ],
+    "zoe": [
+     5,
+     3.2,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "sink",
+     "at": "w2",
+     "to": 2.6,
+     "dur": 0.25,
+     "slam": true
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "sink",
+     "at": "w7",
+     "to": 9,
+     "dur": 0.4,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w3+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w1",
+     "on": [
+      "mayor",
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "kick": "w7"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ate": "the ground does the eating: the Mayor is swallowed on screen"
+   }
+  },
+  {
+   "text": "Then Zoe looked at me. So, do you really like me?",
+   "set": "park",
+   "place": {
+    "kai": [
+     -2,
+     4,
+     -20
+    ],
+    "zoe": [
+     2,
+     4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w2",
+     "turn": 10
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w9",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "blushing"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "And I said, nope.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -2,
+     4,
+     -20
+    ],
+    "zoe": [
+     2.2,
+     4,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w3+0.15",
+     "to": 3.7,
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w3+0.2",
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "kick": "w3+0.2"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    1
+   ]
+  }
+ ]
+}

@@ -367,6 +367,69 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+### Forest kit: 99 nights in the forest (2026-12-28)
+
+- **Sets:** `forest_camp` (clearing, night by default; campfire spot (0, -3), path out at -y) and `forest_edge` (day,
+  KEEP OUT sign, dark path into the pines).
+- **Looks:** `forest_night`, `forest_dark` (the fire is out), `sunrise`, and `room_night` for the bedroom.
+- **The Deer:** creature `deer[:reach|:sit][:soft|:asleep][:light]`, scale 2.3 = 17 studs. Its legs swing while it
+  walks. Swap variants with show/hide. Frame it with a `frames` box. `eyes` = two glowing eyes in the dark.
+- **Props:** `fire_pit` + `flames` / `flames_low` (each has its own light; hide them to put the fire out),
+  `smoke_puff` (embers), `night_light_moon` (hand, glows), `pine_wall` (slide two of them to shut the path), `bush`,
+  `firewood` (hand), `tent`, `rain` (loop its z from 12 to 0).
+- **Example:** `scripts/forest_99.plan.json`. **Test:** `python bounce/run.py bounce/scenes/foresttest.py ...`
+
+### Pet kit: "Potato" (2026-12-28)
+
+- **Set:** `pet_plaza` (sunny square, PET NURSERY with a giant egg on the roof, TRADE stalls). Looks: `storm` (thunderstorm
+  by day) and `room_storm` (bedroom at night, faces readable).
+- **Pets** (`render/pets.py`, through `turkeys`): `pup[:sad|:lie][:glow]`, `cat[:#colour]`, `unicorn[:#mane]`,
+  `dragon[:#colour]`, `snail`. Legs move when they walk, tails wag. Swap variants with show/hide; grow with `scale_keys`.
+- **Props:** `egg`, `egg_cracked`, `egg_shells`, `potato`, `rock`, `pancakes`, `pet_fence`, `show_stage`, and the flashes
+  `lightning` (outside, bolt) / `flash` (indoors): show them for 0.1 s. Name them `bolt` / `flash1` for the check.
+- **Sounds:** `thunder`, `bark`. **Lying on the floor:** `lie` with z 0.6, in a beat of its own (not after a run).
+- **Example:** `scripts/potato_pet.plan.json`. **Test:** `python bounce/run.py bounce/scenes/pettest.py ...`
+
+### Horror kit: "One Too MANY" (2026-12-29)
+
+- **Sets:** `family_table` (plain dining room, seats chair1-5, nothing tall on the table) and `grandma_room` (old living
+  room; hang a `door_leaf` in the door hole at [-1.85, -8.75, 0], scale 1.06, swing it with a path to yaw -98).
+- **Looks:** `horror_room` (scary night indoors), `red_room` (every light red), `horror_night` (foggy street).
+- **Faces:** `creepy` (much too big smile), `creepy_red` (red eyes).
+- **Verb `grow`:** `{"do": "grow", "to": 2.15, "dur": 0.9}` scales the whole body (2.15 = head at the 11 stud ceiling).
+- **`"seated": true` on `sit`:** already sits there when the beat starts, arms at the sides.
+- **Props:** `family_photo`, `family_photo_extra` (one too many), `wall_clock` (midnight), `cold_light` (invisible pale
+  light for faces in the dark; keep z under 5 indoors or the ceiling burns out).
+- **Sounds:** `stinger`, `heartbeat`, `dread`, `wood_knock`. Night sets: area lights without shadows (else grainy faces).
+- **Example:** `scripts/one_too_many.plan.json`.
+
+### Shadow kit: "Own Shadow" (2026-12-29)
+
+- **Sets:** `night_street` (road toward the camera, houses, fences; lamps are props) and `night_kitchen` (table + `chair` seat,
+  bare back wall for a shadow; stand a `doorway` + `door_leaf` against the wall for a front door).
+- **Looks:** `shadow_night`, `shadow_dusk`, `shadow_day` (no real cast shadows, so the story's shadow props are the only ones)
+  and `shadow_blackout` (all windows dark). Prop `power_off` with `show` turns the windows off mid-beat.
+- **Verb `wear`:** `{"do": "wear", "item": "ground_shadow@150"}` puts on a worn prop: `ground_shadow[_leo]` (@ = direction,
+  0 = in front of him), `backpack`, `backpack_light[_off]`, `lead_shoe`. Also a hand item without the arm pose.
+- **Verb `sneak`:** slow-motion walking.
+- **Shadow people:** cast `shade_red`, `shade_ben`, `shade_fogg`, `shade_mia`, `shade_jax`, `shade_nora`, `shade_theo`, `shade_milo`,
+  `shade_zoe`: black, glowing white eyes; never give them a `face`. Rise from the floor: `grow` 0.02 -> 1 while a
+  `ground_shadow` prop hides.
+- **Props:** `flashlight[_off]` (hand), `wall_shadow[_eyes]`, `ground_shadow` (floor), `lead_shoes`, `street_lamp[_off]`.
+- **Example:** `scripts/own_shadow.plan.json`.
+
+### Counter kit: "The Lie COUNTER" (2026-12-29)
+
+- **Worn item `counter`** (verb `wear`): `counter@07#ffd3b0#2f74e0` = red number, skin colour, optional colour of the pulled-up
+  sleeve. Instead of a number: `blank`, or `v1` / `v2` (black veins, thin / swollen; swap them every 0.36 s to pulse). It sits on
+  the left wrist and reads the right way round with `{"do": "pose", "pose": {"larm.raise": 84}, "keep": true}`. Count down with
+  several `wear` actions, each `until` the next one starts. Close-up: a `frames` box 2.4 studs beside the person, 3.4 high.
+- **`sleeve_glow`** (wear): red light under the sleeve; switch it on and off so it blinks.
+- **Props:** `milk_glass` (hand), `veggies`, `siren_pole[_on]`. **Sounds:** `siren`, `beep`, `creak`.
+- **Look `room_open`:** dark bedroom without the painted door; stand a `doorway` at [-6, 9.7] (yaw 180) and a `door_leaf` there.
+- **`pose` takes `"dur"`** (slow head tilt: 0.5).
+- **Example:** `scripts/lie_counter.plan.json`; scene list with times: `scripts/lie_counter.md`.
+
 ## 4. Render
 
 ```

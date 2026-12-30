@@ -1,0 +1,3045 @@
+{
+ "cast": {
+  "remy": "remy",
+  "skye": "skye",
+  "nora": "nora",
+  "teacher": "teacher",
+  "grandma": "grandma",
+  "milo": "milo",
+  "mom": "mom",
+  "doctor": "doctor",
+  "mia": "mia",
+  "ben": "ben",
+  "dad": "dad",
+  "jax": "jax",
+  "lily": "lily",
+  "tess": "tess",
+  "principal": "principal"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, if you laugh, you float away forever.",
+   "set": "school_front",
+   "place": {
+    "remy": [
+     0,
+     1,
+     0
+    ],
+    "skye": [
+     -5.2,
+     0,
+     -30
+    ],
+    "nora": [
+     5.2,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "remy",
+     "do": "fly",
+     "at": 0,
+     "h": 5.2,
+     "dur": 0.6
+    },
+    {
+     "who": "skye",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w5+0.1"
+    },
+    {
+     "who": "remy",
+     "do": "fly",
+     "at": "w7",
+     "h": 24,
+     "dur": 1.3
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "amount": 0.4,
+     "pose_at": 0.35
+    },
+    {
+     "at": "w5",
+     "on": [
+      "remy",
+      "skye",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": -10,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "My teacher saw a funny video on his phone. Gone.",
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w9"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w9-0.15",
+     "face": "joy"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w9-0.15",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "teacher",
+     "do": "fly",
+     "at": "w9-0.15",
+     "h": 20,
+     "dur": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w5",
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w8+0.15",
+     "on": "teacher",
+     "size": "wide",
+     "height": "ground",
+     "az": 12,
+     "punch": "w9"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Grandma remembered a joke from 1962. Gone, cookies and all.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6-0.1",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w6-0.1",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "fly",
+     "at": "w6-0.1",
+     "h": 9,
+     "dur": 1.9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -22
+    },
+    {
+     "at": "w3",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6-0.2",
+     "on": [
+      "grandma",
+      "prop:cookies"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 12,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookies",
+     "pos": [
+      2.6,
+      6,
+      0
+     ],
+     "path": [
+      [
+       "w0",
+       2.6,
+       6,
+       0,
+       0
+      ],
+      [
+       "w6",
+       2.6,
+       6,
+       0,
+       0
+      ],
+      [
+       "w7+0.6",
+       2.8,
+       6,
+       60,
+       7
+      ],
+      [
+       "w9+0.4",
+       3,
+       6,
+       160,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And me? I'm Milo. I'm the unfunniest kid in the whole town.",
+   "set": "school_hall",
+   "place": {
+    "milo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I tell jokes all day long, and nobody has ever laughed. Not even my mom.",
+   "set": "driveway",
+   "place": {
+    "milo": [
+     -2.4,
+     6,
+     -18
+    ],
+    "mom": [
+     2.6,
+     6,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w12",
+     "pose": "facepalm",
+     "face": "pain",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 18
+    },
+    {
+     "at": "w7",
+     "on": [
+      "milo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Why did the chair go to the doctor? It had a bad back. See? Nothing.",
+   "set": "doctor_office",
+   "place": {
+    "milo": [
+     -2.5,
+     3,
+     -15
+    ],
+    "doctor": [
+     2.6,
+     3,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hold_forward",
+     "face": "grin"
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w11",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "at": "w13",
+     "pose": "facepalm",
+     "face": "pain"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w14",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w7",
+     "on": [
+      "milo",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w13",
+     "on": "doctor",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      0.1,
+      1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My best friend Mia just groans. But she still eats lunch with me every single day.",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     2.4,
+     2,
+     16
+    ],
+    "mia": [
+     -2.4,
+     2,
+     -16
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w5",
+     "pose": "facepalm",
+     "face": "pain"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w9",
+     "item": "pizza_slice",
+     "until": "w15"
+    },
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": "w9",
+     "item": "tray"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w14",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mia",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "And there's a secret second rule. If a joke is so bad that it makes you groan, you drop right back down.",
+   "set": "park",
+   "place": {
+    "milo": [
+     -2.6,
+     4,
+     -10
+    ],
+    "ben": [
+     3,
+     3,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": 0,
+     "h": 7,
+     "dur": 0.1
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w8",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w16",
+     "pose": "facepalm",
+     "face": "pain"
+    },
+    {
+     "who": "ben",
+     "do": "land",
+     "at": "w18",
+     "dur": 0.35
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w19"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w5",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 18
+    },
+    {
+     "at": "w8",
+     "on": "milo",
+     "size": "medium",
+     "height": "ground",
+     "az": -12
+    },
+    {
+     "at": "w14",
+     "on": [
+      "milo",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w19"
+    },
+    {
+     "at": "w20",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "flying": {
+    "ben": 7
+   }
+  },
+  {
+   "text": "I found that out when my dad floated up over our house. I yelled, I had a pizza joke, but it's way too cheesy!",
+   "set": "driveway",
+   "place": {
+    "milo": [
+     -3,
+     7,
+     -20
+    ],
+    "dad": [
+     3,
+     4.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "fly",
+     "at": "w7",
+     "h": 9,
+     "dur": 0.9
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w13",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": "w17",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w17",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": [
+      "milo",
+      "dad"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": "milo",
+     "size": "medium",
+     "height": "ground",
+     "az": -12
+    },
+    {
+     "at": "w17",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dad groaned so hard, he landed flat on the driveway.",
+   "set": "driveway",
+   "place": {
+    "milo": [
+     -5,
+     7,
+     -35
+    ],
+    "dad": [
+     1.5,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "facepalm",
+     "face": "pain"
+    },
+    {
+     "who": "dad",
+     "do": "land",
+     "at": "w4",
+     "dur": 0.45
+    },
+    {
+     "who": "dad",
+     "do": "fall",
+     "at": "w5",
+     "face": "dizzy"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w5+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": [
+      "milo",
+      "dad"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "kick": "w5",
+     "world_az": true,
+     "pose_at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "dad": 7
+   }
+  },
+  {
+   "text": "Then Jax moved to our town. Jax was the funniest kid alive.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -6,
+     2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      2
+     ],
+     "stop": true
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "And he wanted to win the talent show. So he got rid of everybody else.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     5,
+     0
+    ],
+    "nora": [
+     -4.6,
+     2.4,
+     -10
+    ],
+    "ben": [
+     4.6,
+     2.4,
+     10
+    ],
+    "lily": [
+     -9.6,
+     -1.5,
+     -15
+    ],
+    "tess": [
+     9.6,
+     -1.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hips",
+     "face": "evil",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w11+0.2",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w11+0.2",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": "w11+0.2",
+     "h": 12,
+     "dur": 1.9
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w11+0.5",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w11+0.5",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w11+0.5",
+     "h": 12,
+     "dur": 1.9
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w13",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w13",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "fly",
+     "at": "w13",
+     "h": 12,
+     "dur": 1.9
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w13+0.25",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w13+0.25",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "tess",
+     "do": "fly",
+     "at": "w13+0.25",
+     "h": 12,
+     "dur": 1.9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w10+0.1",
+     "on": [
+      "jax",
+      "nora",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.1,
+      4.6,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "TALENT SHOW",
+     "pos": [
+      0,
+      0,
+      11
+     ],
+     "show": 0,
+     "hide": "w8",
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "text": "The principal tried to stop him. Jax said one word. Underpants. Gone.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -2.8,
+     4,
+     -20
+    ],
+    "principal": [
+     2.8,
+     4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.8,
+      7
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w8",
+     "face": "evil"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w11-0.15",
+     "face": "joy"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w11-0.15",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "principal",
+     "do": "fly",
+     "at": "w11-0.15",
+     "h": 11,
+     "dur": 1.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w10",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11-0.25",
+     "on": [
+      "jax",
+      "principal"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "punch": "w11"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Then he looked at Mia. Mia bit her lip. She thought about homework.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -3,
+     4,
+     -25
+    ],
+    "mia": [
+     2.6,
+     4,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0,
+     "turn": -20
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6",
+     "face": "pain"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w10",
+     "item": "homework"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w9",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "But then Jax did a silly little dance.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     4.5,
+     0
+    ],
+    "mia": [
+     6,
+     2.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "jump",
+     "at": 0,
+     "height": 2.2
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "at": "w5",
+     "height": 2.6
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w7",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 12
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "And Mia laughed. I ran to grab her hand, but she slipped away. Up, up, up into the clouds.",
+   "set": "park",
+   "place": {
+    "mia": [
+     2.8,
+     3,
+     0
+    ],
+    "milo": [
+     -9,
+     4.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w2",
+     "h": 3.2,
+     "dur": 0.6
+    },
+    {
+     "who": "milo",
+     "do": "run",
+     "at": "w4",
+     "to": [
+      -2.6,
+      4.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "milo",
+     "do": "turn",
+     "at": "w6",
+     "yaw": -20
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w11",
+     "face": "sob"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w11",
+     "h": 9,
+     "dur": 0.7
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w13",
+     "h": 20,
+     "dur": 2.4
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w15",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "punch": "w2"
+    },
+    {
+     "at": "w4",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w8+0.1",
+     "on": [
+      "milo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w13",
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "follow": true
+    },
+    {
+     "at": "w16",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I looked up. The whole sky was full of people. My teacher. My grandma. My best friend.",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     6.5,
+     0
+    ],
+    "teacher": [
+     -5,
+     0,
+     0
+    ],
+    "grandma": [
+     5,
+     0,
+     0
+    ],
+    "mia": [
+     0,
+     -3,
+     0
+    ],
+    "principal": [
+     -9,
+     -5,
+     0
+    ],
+    "lily": [
+     9,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0,
+     "nod": -20
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w3",
+     "on": [
+      "teacher",
+      "grandma",
+      "mia",
+      "principal",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w12",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w14",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "teacher": 9,
+    "grandma": 9.5,
+    "mia": 13,
+    "principal": 14,
+    "lily": 14
+   }
+  },
+  {
+   "text": "Jax just smiled. You can't stop me, he said. Nobody has ever laughed at you.",
+   "set": "park",
+   "place": {
+    "jax": [
+     2.6,
+     4,
+     15
+    ],
+    "milo": [
+     -2.8,
+     4,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -1,
+      9
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w9",
+     "face": "teary"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w12",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w3",
+     "on": [
+      "jax",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And that's when I realized. He was right. Nobody laughs at my jokes. Everybody groans.",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w8",
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w13",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -18
+    },
+    {
+     "at": "w13",
+     "on": "milo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "punch": "w14"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I grabbed the microphone, and I took a deep breath.",
+   "set": "park",
+   "place": {
+    "milo": [
+     -7,
+     4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0.2,
+      3.8
+     ],
+     "stop": true
+    },
+    {
+     "who": "milo",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w4",
+     "face": "furious"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hips",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 52,
+     "follow": true
+    },
+    {
+     "at": "w4+0.3",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.0,
+      4.6,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Why did the bike fall over? Because it was two tired! My teacher groaned. Thud.",
+   "set": "park",
+   "place": {
+    "milo": [
+     -2.6,
+     4.5,
+     0
+    ],
+    "teacher": [
+     3.4,
+     2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w14+0.1"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "teacher",
+     "do": "drop",
+     "at": "w14",
+     "height": 7.5,
+     "time": 0.55,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "prop:bike"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w12",
+     "on": [
+      "milo",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w14"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      -0.9,
+      5.2,
+      0
+     ]
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      1.5,
+      4.4,
+      0
+     ],
+     "yaw": 70,
+     "hide": "w11"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "What do you call cheese that isn't yours? Nacho cheese! Grandma groaned. Thud, cookies and all.",
+   "set": "park",
+   "place": {
+    "milo": [
+     -2.6,
+     4.5,
+     0
+    ],
+    "grandma": [
+     3.4,
+     2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w10"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w8",
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w12+0.1"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "grandma",
+     "do": "drop",
+     "at": "w12",
+     "height": 7.5,
+     "time": 0.55,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w8",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w10",
+     "on": [
+      "milo",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w12"
+    },
+    {
+     "at": "w13",
+     "on": [
+      "grandma",
+      "prop:cookies"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 10
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      -0.9,
+      5.2,
+      0
+     ]
+    },
+    {
+     "prop": "cookie_jar",
+     "name": "cookies",
+     "pos": [
+      6.2,
+      3.6,
+      0
+     ],
+     "path": [
+      [
+       "w0",
+       6.2,
+       3.6,
+       0,
+       22
+      ],
+      [
+       "w11+0.2",
+       6.2,
+       3.6,
+       0,
+       22
+      ],
+      [
+       "w12",
+       6.2,
+       3.6,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I told forty-seven terrible jokes. It was raining people.",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     7,
+     0
+    ],
+    "principal": [
+     -6,
+     2.5,
+     0
+    ],
+    "lily": [
+     6,
+     2.5,
+     0
+    ],
+    "nora": [
+     -3.2,
+     -5,
+     0
+    ],
+    "ben": [
+     3.4,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "principal",
+     "do": "drop",
+     "at": "w3",
+     "height": 7.5,
+     "time": 0.55,
+     "face": "dizzy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "lily",
+     "do": "drop",
+     "at": "w5",
+     "height": 7.5,
+     "time": 0.55,
+     "face": "dizzy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "nora",
+     "do": "drop",
+     "at": "w7",
+     "height": 7.5,
+     "time": 0.55,
+     "face": "dizzy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "ben",
+     "do": "drop",
+     "at": "w8",
+     "height": 7.5,
+     "time": 0.55,
+     "face": "dizzy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "principal",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w7"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Mia was too high. She couldn't even hear me.",
+   "set": "park",
+   "place": {
+    "mia": [
+     0,
+     2,
+     0
+    ],
+    "milo": [
+     -3,
+     6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "milo"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "mia": 18
+   }
+  },
+  {
+   "text": "So I saved my worst joke for last. Why can't your nose be twelve inches long? Because then it would be a foot!",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "milo",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      0.5,
+      10
+     ],
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w11",
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w16",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "jump",
+     "at": "w22",
+     "height": 2.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w13",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w16",
+     "on": "milo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "punch": "w22"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "pos": [
+      2.0,
+      4.6,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole town groaned. And way up in the clouds, so did Mia.",
+   "set": "park",
+   "place": {
+    "teacher": [
+     -3,
+     3.5,
+     -8
+    ],
+    "grandma": [
+     3,
+     3.5,
+     8
+    ],
+    "principal": [
+     0,
+     1.5,
+     0
+    ],
+    "mia": [
+     50,
+     -20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w10",
+     "pose": "facepalm",
+     "face": "pain",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "grandma",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    1
+   ],
+   "flying": {
+    "mia": 24
+   }
+  },
+  {
+   "text": "She fell, and fell, and landed right in my arms.",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     4,
+     0
+    ],
+    "mia": [
+     3.2,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": 0.05,
+     "h": 13,
+     "dur": 0.9
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w5-0.55",
+     "h": 0,
+     "dur": 0.5
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "scoop",
+     "at": "w5",
+     "target": "mia",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "milo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "pose_at": "w5-0.1"
+    },
+    {
+     "at": "w5-0.1",
+     "on": "milo",
+     "size": "medium",
+     "height": "high",
+     "az": 30,
+     "kick": "w5"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "fell": "she drops out of the sky into his arms (land + scoop)"
+   },
+   "flying": {
+    "mia": 20
+   }
+  },
+  {
+   "text": "Jax was furious. That's not even funny! My jokes are the best in the whole world!",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      1,
+      10
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w7",
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 12
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Then he told himself one. And he laughed. Oops. Bye, Jax.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     4,
+     0
+    ],
+    "milo": [
+     -5,
+     3,
+     -25
+    ],
+    "mia": [
+     5,
+     3,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "at": "w7+0.2",
+     "h": 2.4,
+     "dur": 0.6
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "at": "w9",
+     "h": 24,
+     "dur": 1.7
+    },
+    {
+     "who": "milo",
+     "do": "wave",
+     "at": "w9",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w9",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": "w8",
+     "on": [
+      "jax",
+      "milo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "punch": "w9"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia said, tell me one more. So I did. And for the first time ever, somebody laughed.",
+   "set": "school_front",
+   "place": {
+    "milo": [
+     -2.4,
+     3,
+     -15
+    ],
+    "mia": [
+     2.4,
+     3,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hold_forward",
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w12",
+     "pose": "facepalm",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w15",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w9",
+     "on": [
+      "milo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w15",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "It was me.",
+   "set": "school_front",
+   "place": {
+    "milo": [
+     -2.2,
+     3,
+     0
+    ],
+    "mia": [
+     3.4,
+     3,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "fly",
+     "at": 0,
+     "h": 2.2,
+     "dur": 0.6
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "fly",
+     "at": "w2+0.15",
+     "h": 22,
+     "dur": 1.5
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w2-0.05",
+     "on": [
+      "milo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "punch": "w2+0.15"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  }
+ ]
+}

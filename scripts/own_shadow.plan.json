@@ -1,0 +1,5868 @@
+{
+ "cast": {
+  "jax": "jax",
+  "s_jax": "shade_jax",
+  "jax2": "jax",
+  "mom": "mom",
+  "theo": "theo",
+  "nora": "nora",
+  "dad": "dad",
+  "zoe": "zoe",
+  "milo": "milo",
+  "tom": "fogg",
+  "mia": "mia",
+  "red": "red",
+  "dex": "dex",
+  "ben": "ben",
+  "s_ben": "shade_ben",
+  "s_mia": "shade_mia",
+  "s_nora": "shade_nora",
+  "s_theo": "shade_theo",
+  "s_milo": "shade_milo",
+  "s_zoe": "shade_zoe",
+  "s_tom": "shade_fogg",
+  "s_red": "shade_red"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, never walk faster than your own shadow after sunset.",
+   "set": "night_street",
+   "place": {
+    "jax": [
+     2.2,
+     -6,
+     0
+    ],
+    "s_jax": [
+     -1.8,
+     -4.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2.6,
+      2.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "s_jax",
+     "do": "grow",
+     "at": 0,
+     "to": 0.15,
+     "dur": 0.01
+    },
+    {
+     "who": "s_jax",
+     "do": "grow",
+     "at": 0.04,
+     "to": 1.95,
+     "dur": 0.75
+    },
+    {
+     "who": "s_jax",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "s_jax",
+     "do": "walk",
+     "at": "w9",
+     "to": [
+      -0.6,
+      -1.2
+     ],
+     "stop": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:rise",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.3
+    },
+    {
+     "at": "w5",
+     "on": "s_jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "prop:rise",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "rise",
+     "pos": [
+      -1.6,
+      -3.4,
+      0
+     ],
+     "size": [
+      6,
+      2,
+      10
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "shadow",
+     "pos": [
+      -1.8,
+      -4.4,
+      0
+     ],
+     "hide": 0.35
+    }
+   ],
+   "look": "shadow_dusk",
+   "sfx": [
+    [
+     "stinger",
+     0,
+     0.7
+    ],
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "dread",
+     "w9",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "If you pass your shadow, it takes your place.",
+   "set": "night_street",
+   "place": {
+    "jax": [
+     2.2,
+     0,
+     14
+    ],
+    "s_jax": [
+     -2.2,
+     0,
+     -14
+    ],
+    "jax2": [
+     -2.2,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "s_jax",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      2,
+      1
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "vanish",
+     "at": "w6"
+    },
+    {
+     "who": "s_jax",
+     "do": "hide",
+     "at": "w8"
+    },
+    {
+     "who": "jax2",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "jax2",
+     "do": "face",
+     "at": 0,
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "s_jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "jax",
+      "s_jax"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "jax2",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "shadow",
+     "pos": [
+      2.2,
+      0,
+      0
+     ],
+     "yaw": 60,
+     "hide": "w6"
+    }
+   ],
+   "look": "shadow_dusk",
+   "sfx": [
+    [
+     "ui_glitch",
+     "w6",
+     0.7
+    ],
+    [
+     "stinger",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So every evening, everyone sneaks home in slow motion.",
+   "set": "night_street",
+   "place": {
+    "mom": [
+     -4.6,
+     -7,
+     0
+    ],
+    "theo": [
+     -1.6,
+     -4,
+     0
+    ],
+    "nora": [
+     1.6,
+     -8,
+     0
+    ],
+    "dad": [
+     4.8,
+     -5,
+     0
+    ],
+    "zoe": [
+     -7.6,
+     -11,
+     0
+    ],
+    "milo": [
+     8,
+     -12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "sneak",
+     "at": 0,
+     "to": [
+      -4.6,
+      2
+     ],
+     "stop": false
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@8"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "sneak",
+     "at": 0,
+     "to": [
+      -1.6,
+      5
+     ],
+     "stop": false
+    },
+    {
+     "who": "theo",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@8"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "sneak",
+     "at": 0,
+     "to": [
+      1.6,
+      1
+     ],
+     "stop": false
+    },
+    {
+     "who": "nora",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@8"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "sneak",
+     "at": 0,
+     "to": [
+      4.8,
+      4
+     ],
+     "stop": false
+    },
+    {
+     "who": "dad",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@8"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "sneak",
+     "at": 0,
+     "to": [
+      -7.6,
+      -2
+     ],
+     "stop": false
+    },
+    {
+     "who": "zoe",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@8"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "sneak",
+     "at": 0,
+     "to": [
+      8,
+      -3
+     ],
+     "stop": false
+    },
+    {
+     "who": "milo",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "theo",
+      "nora",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "theo",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -16,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    }
+   ],
+   "look": "shadow_dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Our mailman Tom even wears lead shoes, so he never trips.",
+   "set": "night_street",
+   "place": {
+    "tom": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "tom",
+     "do": "wear",
+     "at": 0,
+     "item": "lead_shoe"
+    },
+    {
+     "who": "tom",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@8"
+    },
+    {
+     "who": "tom",
+     "do": "sneak",
+     "at": 0,
+     "to": [
+      0,
+      4
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:feet",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true,
+     "kick": "w5"
+    },
+    {
+     "at": "w7",
+     "on": "tom",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "feet",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "size": [
+      5.4,
+      2,
+      3.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    }
+   ],
+   "look": "shadow_dusk",
+   "sfx": [
+    [
+     "metal_heavy",
+     "w5",
+     0.7
+    ],
+    [
+     "metal_heavy",
+     "w7",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "At school, we only play tag at noon.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     -5,
+     -7,
+     0
+    ],
+    "theo": [
+     0,
+     -10,
+     0
+    ],
+    "red": [
+     5,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3.2,
+      1
+     ],
+     "stop": true
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0.2,
+     "to": [
+      0,
+      -1
+     ],
+     "stop": true
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0.1,
+     "to": [
+      3.2,
+      1.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "mia",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@90"
+    },
+    {
+     "who": "theo",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@90"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@90"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "theo",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "look": "shadow_day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And the fastest kid in school hasn't gone outside at night in three years.",
+   "set": "bedroom",
+   "place": {
+    "dex": [
+     1.4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_face",
+     "face": "terror"
+    },
+    {
+     "who": "dex",
+     "do": "shock",
+     "at": "w12"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "dex",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "punch": "w12"
+    }
+   ],
+   "look": "room_storm",
+   "signs": [
+    {
+     "text": "3 YEARS",
+     "pos": [
+      1.4,
+      -2.4,
+      6.9
+     ],
+     "show": "w12",
+     "size": 0.6,
+     "color": "#ef4444"
+    }
+   ],
+   "not_shown": {
+    "school": "we see the kid at home"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Last Tuesday, my neighbor Ben missed his bus. So he ran.",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@160"
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "at": "w8",
+     "to": [
+      7,
+      5
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w8",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true,
+     "world_az": true
+    }
+   ],
+   "bus": "missed",
+   "look": "shadow_dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He ran right past his own shadow. And his shadow stood up.",
+   "set": "night_street",
+   "place": {
+    "ben": [
+     1.4,
+     -20,
+     0
+    ],
+    "s_ben": [
+     -1.4,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.4,
+      9
+     ],
+     "stop": false
+    },
+    {
+     "who": "s_ben",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_ben",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "s_ben",
+     "do": "grow",
+     "at": "w10-0.25",
+     "to": 1.35,
+     "dur": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:spot",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "s_ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w11",
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "spot",
+     "pos": [
+      -1.4,
+      -4,
+      0
+     ],
+     "size": [
+      4.5,
+      2,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -1,
+      3,
+      6
+     ]
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "shadow",
+     "pos": [
+      -1.4,
+      -7,
+      0
+     ],
+     "hide": "w10"
+    }
+   ],
+   "look": "shadow_night",
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "dread",
+     "w7",
+     0.7
+    ],
+    [
+     "stinger",
+     "w11",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next morning, Ben was back in his garden. But he had no shadow anymore. And he didn't say a single word.",
+   "set": "driveway",
+   "place": {
+    "ben": [
+     -1.8,
+     0,
+     0
+    ],
+    "red": [
+     3.0,
+     0.6,
+     -10
+    ],
+    "mia": [
+     6.6,
+     -0.6,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow@-50"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack_light"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@-50"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w12",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w12",
+     "turn": 35,
+     "nod": 30
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w12",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": "w17",
+     "turn": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w20",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "ben",
+      "red"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w12"
+    },
+    {
+     "at": "w15",
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w20"
+    }
+   ],
+   "look": "shadow_day",
+   "sfx": [
+    [
+     "bird",
+     0,
+     0.5
+    ],
+    [
+     "dread",
+     "w9",
+     0.5
+    ],
+    [
+     "heartbeat",
+     "w17",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My name is Leo. I always carry a small flashlight on my backpack.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack_light"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@170"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w8",
+     "yaw": -60
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w12"
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      5.5
+     ]
+    }
+   ],
+   "look": "shadow_dusk",
+   "sfx": [
+    [
+     "ui_toggle",
+     "w9",
+     0.7
+    ]
+   ],
+   "not_shown": {
+    "carry": "it is clipped on his backpack"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It keeps my shadow behind me, no matter how fast I run.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     0,
+     -24,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack_light"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@180"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      6
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    }
+   ],
+   "look": "shadow_night",
+   "sfx": [
+    [
+     "whoosh",
+     "w9",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My little sister Mia calls it my magic light. I promised her I would always come home.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     2.6,
+     0,
+     20
+    ],
+    "mia": [
+     -1.4,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack_light"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      2,
+      2
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "love"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w10"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w14"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w14",
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "room",
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then, last night, the power went out in the whole town. Every street light died.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack_light_off"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@180",
+     "until": "w14"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w9",
+     "turn": 40
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:street",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "prop:street",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w13",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w14"
+    }
+   ],
+   "frames": [
+    {
+     "name": "street",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "size": [
+      17,
+      2,
+      11
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ],
+     "hide": "w11"
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ],
+     "hide": "w12"
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ],
+     "hide": "w12"
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ],
+     "hide": "w13"
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ],
+     "hide": "w13"
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ],
+     "hide": "w14"
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "dark lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ],
+     "show": "w11"
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "dark lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ],
+     "show": "w12"
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "dark lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ],
+     "show": "w12"
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "dark lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ],
+     "show": "w13"
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "dark lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ],
+     "show": "w13"
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "dark lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ],
+     "show": "w14"
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      5
+     ]
+    },
+    {
+     "prop": "power_off",
+     "name": "cue",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "show": "w4"
+    }
+   ],
+   "look": "shadow_night",
+   "sfx": [
+    [
+     "ui_glitch",
+     "w4",
+     0.8
+    ],
+    [
+     "thud",
+     "w11",
+     0.9
+    ],
+    [
+     "thud",
+     "w12",
+     0.9
+    ],
+    [
+     "thud",
+     "w13",
+     1.0
+    ],
+    [
+     "stinger",
+     "w14",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone panicked. Without light, nobody could see where their shadow was.",
+   "set": "night_street",
+   "place": {
+    "mom": [
+     -4.4,
+     -4,
+     0
+    ],
+    "theo": [
+     3.6,
+     -13,
+     0
+    ],
+    "nora": [
+     -1,
+     -1,
+     0
+    ],
+    "dad": [
+     6,
+     -1.6,
+     0
+    ],
+    "zoe": [
+     -7.4,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2.6,
+      -5
+     ],
+     "stop": true
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -5.4,
+      -14
+     ],
+     "stop": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3.4,
+      -9.5
+     ],
+     "stop": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w4",
+     "turn": 35,
+     "nod": 32
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w7",
+     "turn": -35,
+     "nod": 32
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w6",
+     "turn": -30,
+     "nod": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.1
+    },
+    {
+     "at": "w2",
+     "on": [
+      "nora",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "not_shown": {
+    "shadow": "it is too dark to see one",
+    "light": "the lamps are off"
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "heartbeat",
+     "w4",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I heard footsteps. Hundreds of them. But nobody was walking.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ],
+    "mom": [
+     -6.4,
+     -7,
+     0
+    ],
+    "dad": [
+     6.4,
+     -6.4,
+     0
+    ],
+    "theo": [
+     -2.6,
+     -11,
+     0
+    ],
+    "zoe": [
+     3,
+     -12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack_light_off"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w2",
+     "turn": 38
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w4",
+     "turn": -38
+    },
+    {
+     "who": "red",
+     "do": "hide",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "prop:still",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "still",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "not_shown": {
+    "walking": "nobody walks, that is the point"
+   },
+   "sfx": [
+    [
+     "step_concrete",
+     "w3",
+     1.2
+    ],
+    [
+     "step_concrete",
+     "w3+0.2",
+     1.2
+    ],
+    [
+     "step_concrete",
+     "w3+0.4",
+     1.3
+    ],
+    [
+     "step_concrete",
+     "w4",
+     1.3
+    ],
+    [
+     "step_concrete",
+     "w4+0.15",
+     1.3
+    ],
+    [
+     "step_concrete",
+     "w4+0.3",
+     1.4
+    ],
+    [
+     "step_concrete",
+     "w4+0.45",
+     1.4
+    ],
+    [
+     "heartbeat",
+     "w8",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The shadows were getting up.",
+   "set": "night_street",
+   "place": {
+    "s_mia": [
+     -1.7,
+     -1.5,
+     0
+    ],
+    "s_ben": [
+     2.0,
+     -2.5,
+     0
+    ],
+    "s_nora": [
+     -5.4,
+     -4,
+     0
+    ],
+    "s_theo": [
+     5.6,
+     -5,
+     0
+    ],
+    "s_milo": [
+     -3,
+     -9,
+     0
+    ],
+    "s_zoe": [
+     1,
+     -9,
+     0
+    ],
+    "s_jax": [
+     7.6,
+     -10,
+     0
+    ],
+    "s_tom": [
+     -7.6,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "s_mia",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_mia",
+     "do": "show",
+     "at": 0.25
+    },
+    {
+     "who": "s_mia",
+     "do": "grow",
+     "at": 0.25,
+     "to": 1.2,
+     "dur": 0.65
+    },
+    {
+     "who": "s_ben",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_ben",
+     "do": "show",
+     "at": 0.38
+    },
+    {
+     "who": "s_ben",
+     "do": "grow",
+     "at": 0.38,
+     "to": 1.0,
+     "dur": 0.65
+    },
+    {
+     "who": "s_nora",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_nora",
+     "do": "show",
+     "at": 0.51
+    },
+    {
+     "who": "s_nora",
+     "do": "grow",
+     "at": 0.51,
+     "to": 1.0,
+     "dur": 0.65
+    },
+    {
+     "who": "s_theo",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_theo",
+     "do": "show",
+     "at": 0.64
+    },
+    {
+     "who": "s_theo",
+     "do": "grow",
+     "at": 0.64,
+     "to": 1.2,
+     "dur": 0.65
+    },
+    {
+     "who": "s_milo",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_milo",
+     "do": "show",
+     "at": 0.77
+    },
+    {
+     "who": "s_milo",
+     "do": "grow",
+     "at": 0.77,
+     "to": 1.0,
+     "dur": 0.65
+    },
+    {
+     "who": "s_zoe",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_zoe",
+     "do": "show",
+     "at": 0.9
+    },
+    {
+     "who": "s_zoe",
+     "do": "grow",
+     "at": 0.9,
+     "to": 1.0,
+     "dur": 0.65
+    },
+    {
+     "who": "s_jax",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_jax",
+     "do": "show",
+     "at": 1.03
+    },
+    {
+     "who": "s_jax",
+     "do": "grow",
+     "at": 1.03,
+     "to": 1.2,
+     "dur": 0.65
+    },
+    {
+     "who": "s_tom",
+     "do": "grow",
+     "at": 0,
+     "to": 0.02,
+     "dur": 0.01
+    },
+    {
+     "who": "s_tom",
+     "do": "show",
+     "at": 1.1600000000000001
+    },
+    {
+     "who": "s_tom",
+     "do": "grow",
+     "at": 1.1600000000000001,
+     "to": 1.0,
+     "dur": 0.65
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:risers",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "prop:risers",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "risers",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ],
+     "size": [
+      10,
+      2,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -4,
+      -13,
+      6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim2",
+     "pos": [
+      4,
+      -13,
+      6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim3",
+     "pos": [
+      0,
+      -6,
+      8
+     ]
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "shadow",
+     "pos": [
+      -1.7,
+      -1.5,
+      0
+     ],
+     "hide": 0.4,
+     "yaw": -25
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "mark 1",
+     "pos": [
+      2.0,
+      -2.5,
+      0
+     ],
+     "hide": 0.53,
+     "yaw": 12
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "mark 2",
+     "pos": [
+      -5.4,
+      -4,
+      0
+     ],
+     "hide": 0.66,
+     "yaw": -1
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "mark 3",
+     "pos": [
+      5.6,
+      -5,
+      0
+     ],
+     "hide": 0.79,
+     "yaw": -14
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "mark 4",
+     "pos": [
+      -3,
+      -9,
+      0
+     ],
+     "hide": 0.92,
+     "yaw": 23
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "mark 5",
+     "pos": [
+      1,
+      -9,
+      0
+     ],
+     "hide": 1.05,
+     "yaw": 10
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "mark 6",
+     "pos": [
+      7.6,
+      -10,
+      0
+     ],
+     "hide": 1.1800000000000002,
+     "yaw": -3
+    },
+    {
+     "prop": "ground_shadow",
+     "name": "mark 7",
+     "pos": [
+      -7.6,
+      -10,
+      0
+     ],
+     "hide": 1.31,
+     "yaw": -16
+    }
+   ],
+   "look": "shadow_blackout",
+   "sfx": [
+    [
+     "dread",
+     0,
+     1.0
+    ],
+    [
+     "stinger",
+     "w4",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I switched on my flashlight and ran home to Mia.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     0,
+     -14,
+     0
+    ],
+    "s_ben": [
+     -5.6,
+     -22,
+     0
+    ],
+    "s_nora": [
+     5.6,
+     -24,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@180"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "flashlight_off",
+     "until": "w1"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": "w1",
+     "item": "flashlight"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": "w5",
+     "to": [
+      0,
+      6
+     ],
+     "stop": false
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "not_shown": {
+    "home": "on the way"
+   },
+   "sfx": [
+    [
+     "ui_toggle",
+     "w1",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "On the way, I saw Tom's lead shoes. They stood in the middle of the street. Empty.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     4.4,
+     -4.8,
+     34
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@200"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "flashlight"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:shoes"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "prop:shoebox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w16",
+     "on": "prop:shoes",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "kick": "w16"
+    }
+   ],
+   "frames": [
+    {
+     "name": "shoebox",
+     "pos": [
+      -0.6,
+      -1.6,
+      0
+     ],
+     "size": [
+      4.4,
+      2,
+      2.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "lead_shoes",
+     "name": "shoes",
+     "pos": [
+      -0.6,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -0.6,
+      2,
+      4
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "sfx": [
+    [
+     "metal_heavy",
+     "w7",
+     0.6
+    ],
+    [
+     "heartbeat",
+     "w12",
+     0.9
+    ],
+    [
+     "stinger",
+     "w16",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My neighbors stood outside their houses. Nobody moved. Nobody blinked. And nobody had a shadow.",
+   "set": "night_street",
+   "place": {
+    "mom": [
+     -6.4,
+     -3,
+     0
+    ],
+    "dad": [
+     6.4,
+     -3,
+     0
+    ],
+    "theo": [
+     -7.6,
+     -10,
+     0
+    ],
+    "zoe": [
+     7.6,
+     -10,
+     0
+    ],
+    "nora": [
+     -4.0,
+     -7.5,
+     0
+    ],
+    "milo": [
+     4.0,
+     -7.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dad",
+      "nora",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w9"
+    },
+    {
+     "at": "w10",
+     "on": [
+      "mom",
+      "dad",
+      "nora",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "kick": "w14"
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      5,
+      6
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "not_shown": {
+    "shadow": "nobody has one"
+   },
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.7
+    ],
+    [
+     "heartbeat",
+     "w7",
+     0.9
+    ],
+    [
+     "heartbeat",
+     "w9",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "They just turned their heads and watched me run.",
+   "set": "night_street",
+   "place": {
+    "mom": [
+     -6.4,
+     -3,
+     0
+    ],
+    "dad": [
+     6.4,
+     -3,
+     0
+    ],
+    "theo": [
+     -7.6,
+     -10,
+     0
+    ],
+    "zoe": [
+     7.6,
+     -10,
+     0
+    ],
+    "nora": [
+     -4.0,
+     -7.5,
+     0
+    ],
+    "milo": [
+     4.0,
+     -7.5,
+     0
+    ],
+    "red": [
+     0,
+     -17,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w2",
+     "turn": -20
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w2",
+     "turn": -20
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": "w2",
+     "turn": -20
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w6",
+     "face": "creepy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w6",
+     "face": "creepy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "creepy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "creepy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "creepy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w6",
+     "face": "creepy"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@180"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "flashlight"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      7
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "kick": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      5,
+      6
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ],
+    [
+     "stinger",
+     "w6",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then my flashlight flickered. Once. Twice. And it went dark.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w0",
+     "item": "flashlight",
+     "until": "w3"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w3+0.12",
+     "item": "flashlight",
+     "until": "w3+0.25"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w3+0.4",
+     "item": "flashlight",
+     "until": "w4"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w4+0.2",
+     "item": "flashlight",
+     "until": "w5"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w5+0.12",
+     "item": "flashlight",
+     "until": "w5+0.24"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w5+0.4",
+     "item": "flashlight",
+     "until": "w9"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w3",
+     "item": "flashlight_off",
+     "until": "w3+0.12"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w3+0.25",
+     "item": "flashlight_off",
+     "until": "w3+0.4"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w4",
+     "item": "flashlight_off",
+     "until": "w4+0.2"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w5",
+     "item": "flashlight_off",
+     "until": "w5+0.12"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w5+0.24",
+     "item": "flashlight_off",
+     "until": "w5+0.4"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w9",
+     "item": "flashlight_off",
+     "until": "w9+5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      4
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "sfx": [
+    [
+     "ui_glitch",
+     "w3",
+     0.7
+    ],
+    [
+     "ui_glitch",
+     "w4",
+     0.8
+    ],
+    [
+     "ui_glitch",
+     "w5",
+     0.9
+    ],
+    [
+     "ui_toggle",
+     "w9",
+     1.0
+    ],
+    [
+     "heartbeat",
+     "w6",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Something was breathing behind me. I turned around.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     1.5,
+     1.6,
+     0
+    ],
+    "s_red": [
+     -1.5,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "terror"
+    },
+    {
+     "who": "s_red",
+     "do": "grow",
+     "at": 0,
+     "to": 1.45,
+     "dur": 0.01
+    },
+    {
+     "who": "s_red",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.3,
+      -2.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 48
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:tall"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "prop:tall"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "kick": "w7"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tall",
+     "pos": [
+      -1.4,
+      -2.6,
+      0
+     ],
+     "size": [
+      4,
+      2,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      5
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "sfx": [
+    [
+     "dread",
+     0,
+     1.0
+    ],
+    [
+     "heartbeat",
+     "w3",
+     1.0
+    ],
+    [
+     "stinger",
+     "w7",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It had my hat. It had my hands. But its eyes were empty and white.",
+   "set": "night_street",
+   "place": {
+    "s_red": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "s_red",
+     "do": "look",
+     "at": 0,
+     "turn": 25
+    },
+    {
+     "who": "s_red",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "s_red",
+     "do": "look",
+     "at": "w8",
+     "turn": 0,
+     "nod": 12
+    },
+    {
+     "who": "s_red",
+     "do": "grow",
+     "at": "w10",
+     "to": 1.25,
+     "dur": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "s_red",
+     "size": "close",
+     "height": "chest",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "s_red",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "s_red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w14"
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      3,
+      -5,
+      6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim2",
+     "pos": [
+      -3,
+      -5,
+      6
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      5,
+      4
+     ]
+    }
+   ],
+   "look": "shadow_blackout",
+   "not_shown": {
+    "hands": "it holds them up"
+   },
+   "sfx": [
+    [
+     "dread",
+     "w8",
+     0.9
+    ],
+    [
+     "heartbeat",
+     "w12",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It reached for me. I hit the flashlight. Come on, come on. Light! And the thing was gone.",
+   "set": "night_street",
+   "place": {
+    "red": [
+     2.0,
+     0,
+     20
+    ],
+    "s_red": [
+     -3.4,
+     -1,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "s_red",
+     "do": "grow",
+     "at": 0,
+     "to": 1.3,
+     "dur": 0.01
+    },
+    {
+     "who": "s_red",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "s_red",
+     "do": "walk",
+     "at": "w2",
+     "to": [
+      -1.6,
+      -0.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 60
+    },
+    {
+     "who": "s_red",
+     "do": "vanish",
+     "at": "w12+0.15"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w15",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w0",
+     "item": "flashlight_off",
+     "until": "w12"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": "w12",
+     "item": "flashlight",
+     "until": "w12+9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "s_red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w5"
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": [
+      "red",
+      "prop:thing"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w12"
+    }
+   ],
+   "frames": [
+    {
+     "name": "thing",
+     "pos": [
+      -2,
+      -0.5,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 0",
+     "pos": [
+      -9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 1",
+     "pos": [
+      9.4,
+      -34,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 2",
+     "pos": [
+      -9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 3",
+     "pos": [
+      9.4,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 4",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp_off",
+     "name": "lamp 5",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      6,
+      5
+     ]
+    },
+    {
+     "prop": "flash",
+     "name": "flash1",
+     "pos": [
+      0,
+      3,
+      7
+     ],
+     "show": "w12",
+     "hide": "w12+0.12"
+    }
+   ],
+   "look": "shadow_blackout",
+   "sfx": [
+    [
+     "dread",
+     0,
+     0.9
+    ],
+    [
+     "hit_soft",
+     "w5",
+     1.0
+    ],
+    [
+     "hit_soft",
+     "w8",
+     1.0
+    ],
+    [
+     "hit_soft",
+     "w10",
+     1.1
+    ],
+    [
+     "ui_toggle",
+     "w12",
+     1.2
+    ],
+    [
+     "whoosh",
+     "w12+0.15",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran the last few steps home.",
+   "set": "driveway",
+   "place": {
+    "red": [
+     7,
+     -12,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@180"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -0.6,
+      5.5
+     ],
+     "stop": false
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "flashlight"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "look": "shadow_blackout",
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      1,
+      2,
+      6
+     ]
+    }
+   ],
+   "not_shown": {
+    "steps": "footsteps"
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I pulled the front door open. It was dark inside. And very, very quiet.",
+   "set": "night_kitchen",
+   "place": {
+    "red": [
+     -5.6,
+     -13.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "ground_shadow_leo@200"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "walk",
+     "at": "w2+0.15",
+     "to": [
+      -5.6,
+      -10.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": "w6+0.3",
+     "item": "flashlight"
+    },
+    {
+     "who": "red",
+     "do": "sneak",
+     "at": "w7",
+     "to": [
+      -5.6,
+      -3.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w12",
+     "turn": 35
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w14",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w11",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      -5.6,
+      -10.4,
+      0
+     ],
+     "size": [
+      5.4,
+      2,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door frame",
+     "pos": [
+      -5.6,
+      -12,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -7.449999999999999,
+      -10.2,
+      0
+     ],
+     "scale": 1.04,
+     "path": [
+      [
+       0,
+       -7.449999999999999,
+       -10.2,
+       0
+      ],
+      [
+       "w2",
+       -7.449999999999999,
+       -10.2,
+       0
+      ],
+      [
+       "w2+0.5",
+       -7.449999999999999,
+       -10.2,
+       -98
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      -5.6,
+      0,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "door_open",
+     "w2",
+     1.0
+    ],
+    [
+     "dread",
+     "w9",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia sat at the kitchen table, completely calm, in the dark.",
+   "set": "night_kitchen",
+   "place": {
+    "mia": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "prop:tablebox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tablebox",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      7.4,
+      2,
+      6.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door frame",
+     "pos": [
+      -5.6,
+      -12,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -7.449999999999999,
+      -10.2,
+      0
+     ],
+     "scale": 1.04,
+     "yaw": -98
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      -1,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     "w1",
+     0.8
+    ],
+    [
+     "heartbeat",
+     "w7",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia, are you okay, I said. She didn't answer. It's me, Leo. I'm home.",
+   "set": "night_kitchen",
+   "place": {
+    "mia": [
+     0,
+     -7,
+     0
+    ],
+    "red": [
+     -5.2,
+     -5.4,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w13",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door frame",
+     "pos": [
+      -5.6,
+      -12,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -7.449999999999999,
+      -10.2,
+      0
+     ],
+     "scale": 1.04,
+     "yaw": -98
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      -1,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -5,
+      0,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     "w8",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I pointed my flashlight at her, to see if she was safe. She smiled at me.",
+   "set": "night_kitchen",
+   "place": {
+    "mia": [
+     0,
+     -7,
+     0
+    ],
+    "red": [
+     -5.2,
+     -4.8,
+     -62
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair",
+     "face": "blank",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "blank"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": "w1",
+     "item": "flashlight"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w9",
+     "turn": 28
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w13",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w13"
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door frame",
+     "pos": [
+      -5.6,
+      -12,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -7.449999999999999,
+      -10.2,
+      0
+     ],
+     "scale": 1.04,
+     "yaw": -98
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      -1,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -5,
+      0,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "not_shown": {
+    "pointed": "with the flashlight"
+   },
+   "sfx": [
+    [
+     "ui_toggle",
+     "w3",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I was so happy. Then I looked at the wall behind her.",
+   "set": "night_kitchen",
+   "place": {
+    "mia": [
+     0,
+     -7,
+     0
+    ],
+    "red": [
+     -4.6,
+     -5.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "flashlight"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "mia",
+      "prop:wallbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wallbox",
+     "pos": [
+      1,
+      -10.5,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door frame",
+     "pos": [
+      -5.6,
+      -12,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -7.449999999999999,
+      -10.2,
+      0
+     ],
+     "scale": 1.04,
+     "yaw": -98
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      -1,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -5,
+      0,
+      5
+     ]
+    },
+    {
+     "prop": "wall_shadow",
+     "name": "wall_shadow",
+     "pos": [
+      1.2,
+      -11.8,
+      0.2
+     ],
+     "scale": 1.6
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "dread",
+     "w4",
+     0.8
+    ],
+    [
+     "heartbeat",
+     "w9",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "There were two of us in that kitchen. But together, we cast only one single shadow.",
+   "set": "night_kitchen",
+   "place": {
+    "mia": [
+     0,
+     -7,
+     0
+    ],
+    "red": [
+     -4.6,
+     -5.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair",
+     "face": "happy",
+     "seated": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "wear",
+     "at": 0,
+     "item": "backpack"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "flashlight"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w14",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": [
+      "mia",
+      "red",
+      "prop:wallbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w14"
+    },
+    {
+     "at": "w15",
+     "on": "prop:headbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "wallbox",
+     "pos": [
+      1,
+      -10.5,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9.2
+     ]
+    },
+    {
+     "name": "headbox",
+     "pos": [
+      0.8,
+      -10.5,
+      3.4
+     ],
+     "size": [
+      5.6,
+      2,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door frame",
+     "pos": [
+      -5.6,
+      -12,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -7.449999999999999,
+      -10.2,
+      0
+     ],
+     "scale": 1.04,
+     "yaw": -98
+    },
+    {
+     "prop": "cold_light",
+     "name": "pale",
+     "pos": [
+      0,
+      -1,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "rim",
+     "pos": [
+      -5,
+      0,
+      5
+     ]
+    },
+    {
+     "prop": "wall_shadow",
+     "name": "wall_shadow",
+     "pos": [
+      1.2,
+      -11.8,
+      0.2
+     ],
+     "scale": 1.6,
+     "hide": "w15"
+    },
+    {
+     "prop": "wall_shadow_eyes",
+     "name": "wall_shadow",
+     "pos": [
+      1.2,
+      -11.8,
+      0.2
+     ],
+     "scale": 1.6,
+     "show": "w15"
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     0,
+     0.9
+    ],
+    [
+     "heartbeat",
+     "w9",
+     1.0
+    ],
+    [
+     "heartbeat",
+     "w13",
+     1.1
+    ],
+    [
+     "stinger",
+     "w15",
+     1.2
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

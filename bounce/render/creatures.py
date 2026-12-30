@@ -7,6 +7,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   cootie      the small cootie bug that spreads it (green, big eyes); scale 0.3-0.5 for swarms
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
+  deer        the forest's Deer on two legs ("deer[:reach|:sit][:soft|:asleep][:light]"); scale 2.3 = 17 studs tall
+  eyes        two glowing eyes in the dark (float them with "z")
+  pup cat unicorn dragon snail   pets with moving legs and wagging tails: see render/pets.py
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
@@ -14,9 +17,10 @@ Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "styl
 """
 import math
 
+import pets
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "deer", "eyes") + pets.STYLES
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -194,10 +198,79 @@ def gatekeeper(k, pose="down", red=False):
             piv.rotation_euler = (math.radians(6), math.radians(sx * 6), 0)
 
 
+def deer(k, pose="stand", mood="hunt", light=False):
+    """The Deer: a very tall, thin deer that walks on two legs. Leg pivots "deerleg_*" swing along its path
+    (sets.prop). mood: "hunt" (glowing eyes), "soft" (big friendly eyes), "asleep". pose "sit": on the ground, arms
+    around its knees; light=True puts the night light in its lap."""
+    import bpy
+    fur, fur2, pale, hoof, horn = "#7b5234", "#6a4529", "#d9b88f", "#2a211c", "#cdb18a"
+    sit = pose == "sit"
+    dz = -2.45 if sit else 0.0
+
+    def pivot(name, loc, rot, side):
+        p = bpy.data.objects.new(name, None)
+        bpy.context.scene.collection.objects.link(p)
+        p.parent, p.location, p.rotation_euler = k.root, loc, tuple(math.radians(a) for a in rot)
+        p["side"] = side
+        return p
+
+    def under(p, parts):
+        for o in parts:
+            o.parent = p
+    for sx, nm in ((-1, "L"), (1, "R")):
+        if sit:                                                                            # knees up, hooves in front
+            k.box((0.62, 0.62, 2.0), (sx * 0.5, 0.95, 1.05), fur2, rot=(-42, 0, 0), bevel=0.1)
+            k.box((0.5, 0.5, 1.9), (sx * 0.5, 1.95, 0.95), fur2, rot=(20, 0, 0), bevel=0.1)
+            k.box((0.62, 0.8, 0.35), (sx * 0.5, 2.45, 0.18), hoof, bevel=0.08)
+        else:
+            p = pivot("deerleg_" + nm, (sx * 0.5, 0.0, 3.2), (0, 0, 0), sx)
+            under(p, [k.box((0.66, 0.7, 1.7), (0, 0, -0.75), fur2, bevel=0.1),
+                      k.box((0.46, 0.46, 1.6), (0, -0.08, -2.1), fur2, bevel=0.08),
+                      k.box((0.62, 0.8, 0.36), (0, 0.08, -3.02), hoof, bevel=0.08)])
+        p = pivot("deerarm_" + nm, (sx * 1.02, 0.1, 5.35 + dz),
+                  {"reach": (82, 0, -sx * 8), "sit": (52, 0, sx * 24)}.get(pose, (10, -sx * 5, 0)), sx)
+        under(p, [k.box((0.5, 0.52, 1.7), (0, 0, -0.75), fur, bevel=0.1),
+                  k.box((0.42, 0.42, 1.5), (0, 0.05, -2.2), fur2, bevel=0.08),
+                  k.box((0.55, 0.6, 0.45), (0, 0.05, -3.05), hoof, bevel=0.1)])
+    k.box((1.75, 1.25, 2.6), (0, 0, 4.4 + dz), fur, bevel=0.25)                            # body
+    k.box((1.1, 0.16, 2.0), (0, 0.6, 4.35 + dz), pale, bevel=0.06)                         # pale chest
+    k.box((0.4, 0.5, 0.5), (0, -0.75, 3.35 + dz), pale, rot=(30, 0, 0), bevel=0.12)        # tail
+    k.box((0.8, 0.8, 1.2), (0, 0.15, 5.95 + dz), fur, rot=(-14, 0, 0), bevel=0.15)         # neck
+    hz = 6.75 + dz
+    k.box((1.25, 1.15, 1.1), (0, 0.4, hz), fur, bevel=0.2)                                 # head
+    k.box((0.78, 1.0, 0.62), (0, 1.2, hz - 0.24), pale, bevel=0.18)                        # snout
+    k.sphere(0.2, (0, 1.7, hz - 0.14), "#111111", scale=(1.2, 0.7, 0.9), rough=0.3)      # nose
+    for sx in (-1, 1):
+        k.box((0.85, 0.2, 0.42), (sx * 0.95, 0.15, hz + 0.32), fur2, rot=(0, -sx * 18, 0), bevel=0.1)   # ears
+        k.box((0.5, 0.06, 0.22), (sx * 0.95, 0.27, hz + 0.32), pale, rot=(0, -sx * 18, 0), bevel=0.02)
+        for (L, x, z, r) in ((1.5, 0.62, 1.1, 24), (1.5, 1.22, 2.35, 28), (1.0, 1.15, 1.5, 62), (0.9, 0.84, 2.1, -14),
+                             (0.9, 1.6, 2.55, 58)):                                        # antlers
+            k.box((0.2, 0.2, L), (sx * x, 0.1, hz + z), horn, rot=(0, sx * r, 0), rough=0.8, bevel=0.05)
+        if mood == "hunt":
+            k.sphere(0.25, (sx * 0.38, 0.98, hz + 0.2), "#fff3b0", scale=(1, 0.5, 1), emit=8.0)
+            k.box((0.62, 0.16, 0.16), (sx * 0.38, 1.02, hz + 0.5), hoof, rot=(0, sx * 20, 0), bevel=0.04)
+        elif mood == "asleep":
+            k.box((0.52, 0.12, 0.14), (sx * 0.42, 1.0, hz + 0.2), "#0b0b0b", rot=(0, sx * 14, 0), bevel=0.03)
+    if mood == "soft":
+        _eyes(k, 0.42, 0.96, hz + 0.3, r=0.27)
+    if light:
+        import proplib
+        r = proplib.build("night_light_moon", parent=k.root)
+        r.location = (0, 3.0, 0.1)
+        r.scale = (0.62, 0.62, 0.62)
+
+
+def eyes(k):
+    for sx in (-1, 1):
+        k.sphere(0.25, (sx * 0.38, 0, 0.3), "#fff3b0", scale=(1, 0.5, 1), emit=8.0)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
-    if style == "beetle":
+    if style in pets.STYLES:                         # pup, cat, unicorn, dragon, snail (render/pets.py)
+        pets.build(k, style, arg)
+    elif style == "beetle":
         beetle(k, cap=arg or None)
     elif style == "ladybug":
         ladybug(k, sash=(arg == "sash"))
@@ -212,6 +285,12 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
+    elif style == "deer":                            # "deer", "deer:reach", "deer:sit:soft:light"
+        opts = arg.split(":") if arg else []
+        deer(k, pose=next((o for o in opts if o in ("reach", "sit")), "stand"),
+             mood=next((o for o in opts if o in ("soft", "asleep")), "hunt"), light="light" in opts)
+    elif style == "eyes":
+        eyes(k)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

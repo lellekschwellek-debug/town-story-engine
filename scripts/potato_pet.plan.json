@@ -1,0 +1,4868 @@
+{
+ "cast": {
+  "ivy": "ivy",
+  "mayor": "mayor",
+  "red": "red",
+  "mia": "mia",
+  "kai": "kai",
+  "grandma": "grandma",
+  "skye": "skye"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, if you trade your pet, it forgets you forever.",
+   "set": "pet_plaza",
+   "place": {
+    "ivy": [
+     5.5,
+     -9.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ivy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -0.8,
+      0.8
+     ],
+     "stop": false
+    },
+    {
+     "who": "ivy",
+     "do": "fall",
+     "at": "w9+0.1",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true,
+     "kick": "w5"
+    },
+    {
+     "at": "w8",
+     "on": "ivy",
+     "size": "medium",
+     "height": "ground",
+     "az": -28,
+     "kick": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "c",
+     "style": "cat",
+     "at": [
+      1.0,
+      -7.8,
+      32
+     ],
+     "walk": [
+      [
+       0,
+       -11.4,
+       12.3
+      ]
+     ],
+     "speed": 11.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "chase",
+     "pos": [
+      2,
+      -2,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TRADED",
+     "pos": [
+      1,
+      -4,
+      8.6
+     ],
+     "show": "w5",
+     "hide": "w8",
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.9
+    ],
+    [
+     "punch",
+     "w5",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Ivy traded her cat for a unicorn. The next day, her cat walked right past her.",
+   "set": "pet_plaza",
+   "place": {
+    "ivy": [
+     2.4,
+     0,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ivy",
+     "do": "wave",
+     "at": "w3",
+     "face": "grin"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": "w8",
+     "face": "happy"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": "w12",
+     "pose": "hold_forward",
+     "face": "teary",
+     "keep": true
+    },
+    {
+     "who": "ivy",
+     "do": "turn",
+     "at": "w13",
+     "yaw": 45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "prop:uni"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w6"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "ivy",
+      "prop:pass"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "u",
+     "style": "unicorn",
+     "at": [
+      -2.3,
+      -1,
+      8
+     ],
+     "show": "w6"
+    },
+    {
+     "id": "c",
+     "style": "cat",
+     "at": [
+      -0.6,
+      2.6,
+      0
+     ],
+     "hide": "w6"
+    },
+    {
+     "id": "c2",
+     "style": "cat",
+     "at": [
+      8,
+      3.6,
+      90
+     ],
+     "show": "w7",
+     "walk": [
+      [
+       "w7",
+       -13,
+       3.6
+      ]
+     ],
+     "speed": 4.6
+    }
+   ],
+   "frames": [
+    {
+     "name": "uni",
+     "pos": [
+      -2.6,
+      -1,
+      0
+     ],
+     "size": [
+      4,
+      2,
+      6.4
+     ]
+    },
+    {
+     "name": "pass",
+     "pos": [
+      -1,
+      3.6,
+      0
+     ],
+     "size": [
+      4,
+      2,
+      3
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "The mayor traded his dog for a dragon. The dragon ate his front door.",
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     3.4,
+     1.2,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "shock",
+     "at": "w10"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w12",
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "prop:drg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    },
+    {
+     "at": "w8",
+     "on": [
+      "prop:drg",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "kick": "w10"
+    },
+    {
+     "at": "w12",
+     "on": [
+      "mayor",
+      "prop:drg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -4.2,
+      2.6,
+      0
+     ],
+     "show": "w9",
+     "path": [
+      [
+       "w9",
+       -7.4,
+       1.2,
+       12,
+       0
+      ],
+      [
+       "w10-0.1",
+       -6.6,
+       1.2,
+       8,
+       1.0
+      ],
+      [
+       "w12",
+       -4.6,
+       1.4,
+       0,
+       2.2,
+       -35
+      ],
+      [
+       "w13",
+       -3.4,
+       0.6,
+       0,
+       3.4,
+       -60
+      ]
+     ],
+     "hide": "w13+0.2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "dog",
+     "at": [
+      -1.5,
+      2.4,
+      0
+     ],
+     "scale": 1,
+     "hide": "w7"
+    },
+    {
+     "id": "d",
+     "style": "dragon",
+     "at": [
+      -3.2,
+      -1,
+      0
+     ],
+     "scale": 1.3,
+     "show": "w7",
+     "pecks": [
+      "w10",
+      "w13"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drg",
+     "pos": [
+      -3.5,
+      -1,
+      0
+     ],
+     "size": [
+      5,
+      2,
+      6.8
+     ]
+    }
+   ],
+   "not_shown": {
+    "ate": "the dragon swallows the door"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.6
+    ],
+    [
+     "punch",
+     "w10",
+     0.8
+    ],
+    [
+     "thud",
+     "w13",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "I'm Leo. And in this town, every kid gets one egg.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ],
+    "mia": [
+     5,
+     -1,
+     6
+    ],
+    "kai": [
+     -5,
+     -1,
+     -6
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": "w7",
+     "height": 1.4
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w8",
+     "height": 1.4
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": [
+      "mia",
+      "red",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "egg",
+     "name": "egg",
+     "pos": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "prop": "egg",
+     "name": "egg 2",
+     "pos": [
+      5,
+      2,
+      0
+     ]
+    },
+    {
+     "prop": "egg",
+     "name": "egg 3",
+     "pos": [
+      -5,
+      2,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kai's egg hatched into a golden dragon. Mia's egg hatched into a unicorn. And then, my egg cracked.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     0,
+     -0.6,
+     0
+    ],
+    "mia": [
+     7.6,
+     -1,
+     6
+    ],
+    "kai": [
+     -7.6,
+     -1,
+     -6
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w12",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": "w12",
+     "height": 1.6
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w14",
+     "pose": "hands_on_face",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w17"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:p1"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w5"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "mia",
+      "prop:p2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w12"
+    },
+    {
+     "at": "w13",
+     "on": [
+      "red",
+      "prop:egg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w17"
+    }
+   ],
+   "props": [
+    {
+     "prop": "egg",
+     "name": "egg",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "hide": "w17"
+    },
+    {
+     "prop": "egg_cracked",
+     "name": "egg 4",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "show": "w17"
+    },
+    {
+     "prop": "egg",
+     "name": "egg 2",
+     "pos": [
+      6.5,
+      2.6,
+      0
+     ],
+     "hide": "w12-0.1"
+    },
+    {
+     "prop": "egg",
+     "name": "egg 3",
+     "pos": [
+      -6.5,
+      2.6,
+      0
+     ],
+     "hide": "w5"
+    },
+    {
+     "prop": "egg_shells",
+     "name": "shells",
+     "pos": [
+      -3.6,
+      3.6,
+      0
+     ],
+     "show": "w5"
+    },
+    {
+     "prop": "egg_shells",
+     "name": "shells2",
+     "pos": [
+      3.4,
+      3.6,
+      0
+     ],
+     "show": "w12-0.1"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d",
+     "style": "dragon",
+     "at": [
+      -4.1,
+      0.9,
+      -5
+     ],
+     "show": "w5",
+     "scale_keys": [
+      [
+       "w5",
+       0.25
+      ],
+      [
+       "w6",
+       1
+      ]
+     ]
+    },
+    {
+     "id": "u",
+     "style": "unicorn",
+     "at": [
+      4.1,
+      0.7,
+      8
+     ],
+     "show": "w12-0.1",
+     "scale_keys": [
+      [
+       "w12-0.1",
+       0.25
+      ],
+      [
+       "w12+0.35",
+       1
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "p1",
+     "pos": [
+      -4.4,
+      1.4,
+      0
+     ],
+     "size": [
+      6.2,
+      2,
+      5.8
+     ]
+    },
+    {
+     "name": "p2",
+     "pos": [
+      4.4,
+      1.4,
+      0
+     ],
+     "size": [
+      6.2,
+      2,
+      6.2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w5",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w5",
+     0.7
+    ],
+    [
+     "ui_pop",
+     "w12-0.1",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.7
+    ],
+    [
+     "punch",
+     "w17",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "And out came a potato. Okay, it was a puppy. But he really looked like a potato. So I named him Potato.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     2.8,
+     0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w13",
+     "pose": "shrug",
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w17",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w19",
+     "xy": [
+      -1,
+      3
+     ],
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:spud",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w4"
+    },
+    {
+     "at": "w5",
+     "on": "prop:pupbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "punch": "w9"
+    },
+    {
+     "at": "w10",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w17",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -14
+    }
+   ],
+   "props": [
+    {
+     "prop": "potato",
+     "name": "potato",
+     "pos": [
+      -1,
+      3,
+      0
+     ],
+     "show": "w1",
+     "hide": "w5+0.15",
+     "path": [
+      [
+       "w1",
+       -1,
+       3,
+       0,
+       3.5
+      ],
+      [
+       "w1+0.3",
+       -1,
+       3,
+       0,
+       0
+      ],
+      [
+       "w5",
+       -1,
+       3,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "egg_shells",
+     "name": "shells",
+     "pos": [
+      -1,
+      3.4,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      -1,
+      3,
+      6
+     ],
+     "show": "w5+0.15",
+     "scale_keys": [
+      [
+       "w5+0.15",
+       0.7
+      ],
+      [
+       "w9",
+       1.15
+      ]
+     ],
+     "pecks": [
+      "w13"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "spud",
+     "pos": [
+      -1,
+      3,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "pupbox",
+     "pos": [
+      -1,
+      3,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1+0.3",
+     0.8
+    ],
+    [
+     "ui_pop",
+     "w5+0.15",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Everybody laughed. The sign said, common. The most common pet in the whole world.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     3.2,
+     1.6,
+     20
+    ],
+    "mia": [
+     6,
+     -3.4,
+     -10
+    ],
+    "kai": [
+     -3.2,
+     -1.4,
+     -20
+    ],
+    "ivy": [
+     -7.6,
+     -1.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      0,
+      2.5
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": 0,
+     "height": 1
+    },
+    {
+     "who": "ivy",
+     "do": "jump",
+     "at": 0.2,
+     "height": 1
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "pain"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w7",
+     "pose": "facepalm",
+     "face": "pain",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "kai",
+      "ivy",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "prop:pupsign",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w5"
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      0,
+      2.5,
+      0
+     ],
+     "scale": 1.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupsign",
+     "pos": [
+      0,
+      2.5,
+      0
+     ],
+     "size": [
+      5,
+      2,
+      7
+     ]
+    },
+    {
+     "name": "pupbox",
+     "pos": [
+      0,
+      2.5,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "COMMON",
+     "pos": [
+      0,
+      2,
+      5.4
+     ],
+     "show": "w5",
+     "size": 0.8,
+     "color": "#9ca3af"
+    }
+   ],
+   "not_shown": {
+    "laughed": "three kids laugh"
+   }
+  },
+  {
+   "text": "But that night, there was a thunderstorm. And Potato was shaking.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     3.4,
+     0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w8",
+     "nod": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "prop:pupbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    }
+   ],
+   "props": [
+    {
+     "prop": "flash",
+     "name": "flash1",
+     "pos": [
+      0,
+      2,
+      7
+     ],
+     "show": "w6",
+     "hide": "w6+0.10"
+    },
+    {
+     "prop": "flash",
+     "name": "flash2",
+     "pos": [
+      1,
+      2,
+      7
+     ],
+     "show": "w6+0.20",
+     "hide": "w6+0.28"
+    },
+    {
+     "prop": "flash",
+     "name": "flash1",
+     "pos": [
+      0,
+      2,
+      7
+     ],
+     "show": "w10",
+     "hide": "w10+0.10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p0",
+     "style": "pup",
+     "at": [
+      -1,
+      2,
+      0
+     ],
+     "scale": 1.15,
+     "hide": "w6"
+    },
+    {
+     "id": "p",
+     "style": "pup:lie",
+     "at": [
+      -1,
+      2,
+      0
+     ],
+     "scale": 1.15,
+     "show": "w6"
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -1,
+      2,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      3.2
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thunder",
+     "w6",
+     1.0
+    ],
+    [
+     "thunder",
+     "w10",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "So I lay down on the floor, right next to him. And I said, I've got you.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     2.2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "lie",
+     "at": 0,
+     "x": 3.0,
+     "y": 1.2,
+     "z": 0.6,
+     "yaw": 180,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 22,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup:lie",
+     "at": [
+      -0.6,
+      2.4,
+      0
+     ],
+     "scale": 1.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -0.6,
+      2.4,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      2.6
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next day, Grandma told me a secret second rule. If a pet is truly, truly loved, it glows.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     3,
+     0,
+     -14
+    ],
+    "red": [
+     -3,
+     0,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hips",
+     "face": "grin"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w8",
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w18"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w16",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": [
+      "grandma",
+      "red",
+      "prop:dream"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "punch": "w18"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      0,
+      2.6,
+      0
+     ],
+     "scale": 1.15,
+     "hide": "w18"
+    },
+    {
+     "id": "p2",
+     "style": "pup:glow",
+     "at": [
+      0,
+      2.6,
+      0
+     ],
+     "scale": 1.15,
+     "show": "w18"
+    }
+   ],
+   "frames": [
+    {
+     "name": "dream",
+     "pos": [
+      0,
+      2.6,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w18",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "But nobody in town had ever seen a pet glow.",
+   "set": "pet_plaza",
+   "place": {
+    "grandma": [
+     4,
+     0,
+     8
+    ],
+    "red": [
+     -4,
+     0,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w5",
+     "pose": "shrug",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      -1,
+      2.6,
+      0
+     ],
+     "scale": 1.15,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -1,
+      2.6,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3.2
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Potato and I did everything together. We ran in the park.",
+   "set": "park",
+   "place": {
+    "red": [
+     7,
+     -9,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.5,
+      5.9
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 18,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      2.5,
+      -8.6,
+      30
+     ],
+     "scale": 1.15,
+     "walk": [
+      [
+       0,
+       -8.9,
+       11.4
+      ]
+     ],
+     "speed": 5.6
+    }
+   ],
+   "frames": [
+    {
+     "name": "mid",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "We ate pancakes. He even ate my homework.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     2.6,
+     0,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "eat",
+     "at": "w1",
+     "item": "pancakes",
+     "until": "w2+0.3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w7+0.35",
+     "pose": "facepalm",
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "prop:pupbox",
+      "prop:homework"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "punch": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pancakes",
+     "name": "pancakes2",
+     "pos": [
+      -1.3,
+      4.6,
+      0
+     ],
+     "hide": "w3"
+    },
+    {
+     "prop": "homework",
+     "name": "homework",
+     "pos": [
+      -1.3,
+      4.4,
+      0.1
+     ],
+     "show": "w3",
+     "hide": "w7+0.45",
+     "path": [
+      [
+       "w3",
+       -1.3,
+       4.4,
+       15,
+       0.1
+      ],
+      [
+       "w5",
+       -1.3,
+       4.2,
+       15,
+       0.1,
+       0
+      ],
+      [
+       "w7",
+       -1.3,
+       3.9,
+       10,
+       0.9,
+       50
+      ],
+      [
+       "w7+0.45",
+       -1.3,
+       3.4,
+       0,
+       1.4,
+       70
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      -1.3,
+      2,
+      0
+     ],
+     "scale": 1.15,
+     "pecks": [
+      "w0+0.3",
+      "w2",
+      "w5+0.1"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -1.3,
+      2,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But then came Skye. She already had thirty-six pets. And she wanted mine.",
+   "set": "pet_plaza",
+   "place": {
+    "skye": [
+     0,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      2.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w11",
+     "face": "grin"
+    },
+    {
+     "who": "skye",
+     "do": "point",
+     "at": "w12",
+     "xy": [
+      0,
+      6
+     ],
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "prop:zoo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    },
+    {
+     "at": "w9",
+     "on": "skye",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "z0",
+     "style": "dragon:#ef4444",
+     "at": [
+      4.6,
+      -3.4,
+      0
+     ]
+    },
+    {
+     "id": "z1",
+     "style": "unicorn",
+     "at": [
+      0.2,
+      -7,
+      0
+     ]
+    },
+    {
+     "id": "z2",
+     "style": "dragon:#3b82f6",
+     "at": [
+      -4.8,
+      -3.4,
+      0
+     ]
+    },
+    {
+     "id": "z3",
+     "style": "cat:#8b95a7",
+     "at": [
+      7.8,
+      -1.4,
+      0
+     ]
+    },
+    {
+     "id": "z4",
+     "style": "cat",
+     "at": [
+      -8,
+      -1.4,
+      0
+     ]
+    },
+    {
+     "id": "z5",
+     "style": "unicorn:#38bdf8",
+     "at": [
+      9,
+      -5.4,
+      0
+     ]
+    },
+    {
+     "id": "z6",
+     "style": "dragon:#22c55e",
+     "at": [
+      -9.4,
+      -5.6,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "zoo",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "size": [
+      17,
+      2,
+      7
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "36 PETS",
+     "pos": [
+      0,
+      -1,
+      8.4
+     ],
+     "show": "w7",
+     "hide": "w9",
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "text": "She offered me ten dragons for Potato. I said no.",
+   "set": "pet_plaza",
+   "place": {
+    "skye": [
+     -4.4,
+     0,
+     -22
+    ],
+    "red": [
+     5,
+     -0.4,
+     22
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w9",
+     "turn": 18
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye",
+      "prop:d10",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w3"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      1.6,
+      2.4,
+      0
+     ],
+     "scale": 1.15
+    },
+    {
+     "id": "d1",
+     "style": "dragon:#ef4444",
+     "at": [
+      4,
+      -6,
+      0
+     ],
+     "show": "w3+0.00"
+    },
+    {
+     "id": "d2",
+     "style": "dragon:#3b82f6",
+     "at": [
+      -5,
+      -6,
+      0
+     ],
+     "show": "w3+0.05"
+    },
+    {
+     "id": "d3",
+     "style": "dragon:#22c55e",
+     "at": [
+      8,
+      -5,
+      0
+     ],
+     "show": "w3+0.10"
+    },
+    {
+     "id": "d4",
+     "style": "dragon",
+     "at": [
+      -9.4,
+      -5,
+      0
+     ],
+     "show": "w3+0.15"
+    },
+    {
+     "id": "d5",
+     "style": "dragon:#3b82f6",
+     "at": [
+      2,
+      -9.5,
+      0
+     ],
+     "show": "w3+0.20"
+    },
+    {
+     "id": "d6",
+     "style": "dragon:#ef4444",
+     "at": [
+      -3,
+      -9.5,
+      0
+     ],
+     "show": "w3+0.25"
+    },
+    {
+     "id": "d7",
+     "style": "dragon",
+     "at": [
+      6.6,
+      -9.8,
+      0
+     ],
+     "show": "w3+0.30"
+    },
+    {
+     "id": "d8",
+     "style": "dragon:#22c55e",
+     "at": [
+      -7.6,
+      -9.8,
+      0
+     ],
+     "show": "w3+0.35"
+    },
+    {
+     "id": "d9",
+     "style": "dragon:#ef4444",
+     "at": [
+      11.6,
+      -8.6,
+      0
+     ],
+     "show": "w3+0.40"
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      1.6,
+      2.4,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3.2
+     ]
+    },
+    {
+     "name": "d10",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "size": [
+      16,
+      2,
+      6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "So she smiled, and said, can I just pet him? I said yes. Big mistake.",
+   "set": "pet_plaza",
+   "place": {
+    "skye": [
+     -4.6,
+     -0.2,
+     -16
+    ],
+    "red": [
+     4.6,
+     -0.2,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "skye",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      0,
+      2.4
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w12"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w12",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w14"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w14",
+     "pose": "both_arms_up",
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "skye",
+      "prop:pupbox",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": [
+      "prop:pupsign",
+      "skye",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w14"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      -0.2,
+      2.4,
+      0
+     ],
+     "scale": 1.15,
+     "hide": "w14"
+    },
+    {
+     "id": "p2",
+     "style": "pup:sad",
+     "at": [
+      -0.2,
+      2.4,
+      0
+     ],
+     "scale": 1.15,
+     "show": "w14"
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      0.2,
+      2.4,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3.2
+     ]
+    },
+    {
+     "name": "pupsign",
+     "pos": [
+      0.2,
+      1,
+      0
+     ],
+     "size": [
+      4,
+      2,
+      8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TRADE ACCEPTED",
+     "pos": [
+      0.2,
+      -2,
+      8
+     ],
+     "show": "w14",
+     "size": 0.85,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w14",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Potato? He looked at me. And he had no idea who I was.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     3,
+     1,
+     22
+    ],
+    "skye": [
+     -6.5,
+     -1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "teary"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w12",
+     "face": "cry"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w1",
+     "on": "prop:pupbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup:sad",
+     "at": [
+      -1,
+      2.4,
+      0
+     ],
+     "scale": 1.15,
+     "walk": [
+      [
+       "w9",
+       -6,
+       1.6
+      ]
+     ],
+     "speed": 3
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -1,
+      2.4,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3.2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And do you know what Skye gave me for him? A rock.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     1.8,
+     0,
+     6
+    ],
+    "skye": [
+     -5,
+     -1,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "wave",
+     "at": "w5",
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11+0.5",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "skye"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": [
+      "red",
+      "prop:rock"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "kick": "w11"
+    }
+   ],
+   "props": [
+    {
+     "prop": "rock",
+     "name": "rock",
+     "pos": [
+      -1.2,
+      3,
+      0
+     ],
+     "path": [
+      [
+       "w10",
+       -1.2,
+       3,
+       0,
+       9
+      ],
+      [
+       "w11",
+       -1.2,
+       3,
+       20,
+       0
+      ]
+     ],
+     "show": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w11",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "gave": "the rock drops at his feet"
+   }
+  },
+  {
+   "text": "I tried everything. I brought him pancakes. I even brought my homework. Nothing.",
+   "set": "driveway",
+   "place": {
+    "red": [
+     3.6,
+     1.4,
+     28
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": "w4",
+     "item": "pancakes",
+     "until": "w7"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": "w8",
+     "item": "homework",
+     "until": "w12"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w12",
+     "pose": "hands_on_face",
+     "face": "cry",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "punch": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": [
+      "prop:pupbox",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -8
+    }
+   ],
+   "props": [
+    {
+     "prop": "pet_fence",
+     "name": "fence",
+     "pos": [
+      -3.6,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup:sad",
+     "at": [
+      -1.4,
+      -0.2,
+      0
+     ],
+     "scale": 1.15,
+     "walk": [
+      [
+       "w12",
+       -9,
+       -2
+      ]
+     ],
+     "speed": 2.6
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -1.4,
+      -0.2,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then came the big pet show. Skye walked out with all her pets. And at the very end, there was Potato.",
+   "set": "pet_plaza",
+   "place": {
+    "skye": [
+     0,
+     -4.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "skye",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      1.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w13",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:stagebox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "skye",
+      "prop:zoo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": "prop:pupbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 6
+    }
+   ],
+   "props": [
+    {
+     "prop": "show_stage",
+     "name": "stage",
+     "pos": [
+      0,
+      -7,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "z0",
+     "style": "dragon:#ef4444",
+     "at": [
+      6.4,
+      -3.8,
+      0
+     ]
+    },
+    {
+     "id": "z1",
+     "style": "unicorn",
+     "at": [
+      3.0,
+      -4.4,
+      0
+     ]
+    },
+    {
+     "id": "z2",
+     "style": "dragon",
+     "at": [
+      -3.4,
+      -4.2,
+      0
+     ]
+    },
+    {
+     "id": "z3",
+     "style": "cat:#8b95a7",
+     "at": [
+      8.4,
+      -1.2,
+      0
+     ]
+    },
+    {
+     "id": "z4",
+     "style": "unicorn:#38bdf8",
+     "at": [
+      -6.8,
+      -4.2,
+      0
+     ]
+    },
+    {
+     "id": "p",
+     "style": "pup:sad",
+     "at": [
+      -8.4,
+      -2.4,
+      -8
+     ],
+     "scale": 1.15,
+     "walk": [
+      [
+       "w13",
+       -7.6,
+       2.0
+      ]
+     ],
+     "speed": 2.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "stagebox",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      20,
+      2,
+      10
+     ]
+    },
+    {
+     "name": "zoo",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "size": [
+      15,
+      2,
+      6
+     ]
+    },
+    {
+     "name": "pupbox",
+     "pos": [
+      -7.7,
+      0.6,
+      0
+     ],
+     "size": [
+      4,
+      2,
+      3.8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PET SHOW",
+     "pos": [
+      0,
+      -5.6,
+      9.4
+     ],
+     "show": 0,
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Suddenly, the sky went dark. Thunder! The unicorn ran away. And Potato started shaking.",
+   "set": "pet_plaza",
+   "place": {
+    "skye": [
+     1.5,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "look",
+     "at": 0,
+     "nod": -18
+    },
+    {
+     "who": "skye",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5-0.1",
+     "on": [
+      "skye",
+      "prop:zoo"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "kick": "w5"
+    },
+    {
+     "at": "w6",
+     "on": [
+      "prop:hide2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "prop:pupbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w13"
+    }
+   ],
+   "props": [
+    {
+     "prop": "show_stage",
+     "name": "stage",
+     "pos": [
+      0,
+      -7,
+      0
+     ]
+    },
+    {
+     "prop": "lightning",
+     "name": "bolt",
+     "pos": [
+      -9,
+      -46,
+      0
+     ],
+     "show": "w5",
+     "hide": "w5+0.10"
+    },
+    {
+     "prop": "lightning",
+     "name": "lightning2",
+     "pos": [
+      -8,
+      -46,
+      0
+     ],
+     "show": "w5+0.20",
+     "hide": "w5+0.28"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d",
+     "style": "dragon",
+     "at": [
+      4.6,
+      -3.6,
+      0
+     ],
+     "walk": [
+      [
+       "w5+0.3",
+       14,
+       -5
+      ]
+     ],
+     "speed": 8
+    },
+    {
+     "id": "u",
+     "style": "unicorn",
+     "at": [
+      -2.5,
+      -3.6,
+      0
+     ],
+     "walk": [
+      [
+       "w7-0.2",
+       -24,
+       1
+      ]
+     ],
+     "speed": 12
+    },
+    {
+     "id": "p",
+     "style": "pup:lie",
+     "at": [
+      -6.4,
+      1.6,
+      0
+     ],
+     "hover": 0.05,
+     "scale": 1.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "zoo",
+     "pos": [
+      0,
+      -3,
+      0
+     ],
+     "size": [
+      12,
+      2,
+      6
+     ]
+    },
+    {
+     "name": "hide2",
+     "pos": [
+      -6.5,
+      -2,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      5.6
+     ]
+    },
+    {
+     "name": "pupbox",
+     "pos": [
+      -6.4,
+      1.6,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      3
+     ]
+    }
+   ],
+   "look": "storm",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thunder",
+     "w5",
+     1.0
+    ],
+    [
+     "thunder",
+     "w13",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "And that's when I realized. Potato forgot me. But I never forgot him.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hips",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w10"
+    }
+   ],
+   "look": "storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I ran onto the stage.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     10.5,
+     -3.6,
+     60
+    ],
+    "skye": [
+     -8,
+     -2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2.6,
+      1.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "skye",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -18,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "prop:stage"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "show_stage",
+     "name": "stage",
+     "pos": [
+      0,
+      -7,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup:lie",
+     "at": [
+      -2.4,
+      2.6,
+      0
+     ],
+     "hover": 0.05,
+     "scale": 1.15
+    }
+   ],
+   "look": "storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I lay down on the floor next to him, just like the first night. And I said, I've got you.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     2.6,
+     1.4,
+     0
+    ],
+    "skye": [
+     -8,
+     -2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "lie",
+     "at": 0,
+     "x": 2.6,
+     "y": 1.4,
+     "z": 0.6,
+     "yaw": 180,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w14",
+     "face": "happy"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w14",
+     "on": [
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -6
+    }
+   ],
+   "props": [
+    {
+     "prop": "show_stage",
+     "name": "stage",
+     "pos": [
+      0,
+      -7,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup:lie",
+     "at": [
+      -1.2,
+      2.6,
+      0
+     ],
+     "hover": 0.05,
+     "scale": 1.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -1.2,
+      2.6,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      2.8
+     ]
+    }
+   ],
+   "look": "storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Potato stopped shaking. He sniffed my hand. His tail moved. Once. Twice.",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     3.9,
+     1.2,
+     22
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0.1,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 70
+     },
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:pupbox",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:pupbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": "w7",
+     "on": [
+      "prop:tailbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 125,
+     "world_az": true,
+     "punch": "w10"
+    },
+    {
+     "at": "w11",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "show_stage",
+     "name": "stage",
+     "pos": [
+      0,
+      -7,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup:sad",
+     "at": [
+      -0.6,
+      2.6,
+      -8
+     ],
+     "scale": 1.15,
+     "hide": "w8",
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "p2",
+     "style": "pup",
+     "at": [
+      -0.6,
+      2.6,
+      -8
+     ],
+     "scale": 1.15,
+     "show": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -0.6,
+      2.6,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      3.2
+     ]
+    },
+    {
+     "name": "tailbox",
+     "pos": [
+      -0.6,
+      2.4,
+      0
+     ],
+     "size": [
+      3.6,
+      2,
+      3.2
+     ]
+    }
+   ],
+   "look": "storm",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And then, he started to glow. Brighter and brighter! Bigger and bigger! Until he was as big as a house!",
+   "set": "pet_plaza",
+   "place": {
+    "red": [
+     5.6,
+     2.6,
+     24
+    ],
+    "skye": [
+     -8.6,
+     1.6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w16",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w12",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w5"
+    },
+    {
+     "at": "w6",
+     "on": [
+      "prop:grow1",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "prop:grow2",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": [
+      "prop:giant",
+      "red",
+      "skye"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w16"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.15,
+     "hide": "w5"
+    },
+    {
+     "id": "p2",
+     "style": "pup:glow",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.15,
+     "show": "w5",
+     "scale_keys": [
+      [
+       "w5",
+       1
+      ],
+      [
+       "w6",
+       1.1
+      ],
+      [
+       "w8",
+       1.6
+      ],
+      [
+       "w9",
+       1.9
+      ],
+      [
+       "w11",
+       3.2
+      ],
+      [
+       "w12",
+       4.2
+      ],
+      [
+       "w16+0.1",
+       4.8
+      ]
+     ],
+     "z_keys": [
+      [
+       "w5",
+       0
+      ],
+      [
+       "w16",
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      3.4
+     ]
+    },
+    {
+     "name": "grow1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      5,
+      2,
+      5
+     ]
+    },
+    {
+     "name": "grow2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9
+     ]
+    },
+    {
+     "name": "giant",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      15
+     ]
+    }
+   ],
+   "look": "storm",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.8
+    ],
+    [
+     "rise",
+     "w6",
+     0.6
+    ],
+    [
+     "thud",
+     "w16",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "house": "size comparison: the glowing puppy towers over the kids"
+   }
+  },
+  {
+   "text": "He barked one time. And every pet in town remembered.",
+   "set": "pet_plaza",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "kick": "w1"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "prop:zoo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "punch": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "pup:glow",
+     "at": [
+      0,
+      -13,
+      0
+     ],
+     "scale": 4.8,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "a",
+     "style": "cat",
+     "at": [
+      3.4,
+      1.8,
+      -5
+     ]
+    },
+    {
+     "id": "a2",
+     "style": "dog",
+     "at": [
+      0.8,
+      2.6,
+      0
+     ]
+    },
+    {
+     "id": "a3",
+     "style": "unicorn",
+     "at": [
+      6.6,
+      -1.5,
+      0
+     ]
+    },
+    {
+     "id": "a4",
+     "style": "dragon:#ef4444",
+     "at": [
+      -5.4,
+      0,
+      5
+     ]
+    },
+    {
+     "id": "a5",
+     "style": "cat:#8b95a7",
+     "at": [
+      -1.9,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "size": [
+      12,
+      2,
+      15
+     ]
+    },
+    {
+     "name": "zoo",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      6
+     ]
+    }
+   ],
+   "look": "storm",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bark",
+     "w1",
+     1.0
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "The cat ran back to Ivy. The dog ran back to the mayor.",
+   "set": "pet_plaza",
+   "place": {
+    "ivy": [
+     5.2,
+     -0.4,
+     -60
+    ],
+    "mayor": [
+     -5.5,
+     0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "ivy",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "jump",
+     "at": "w12",
+     "height": 1.6
+    },
+    {
+     "who": "ivy",
+     "do": "jump",
+     "at": "w5",
+     "height": 1.6
+    },
+    {
+     "who": "mayor",
+     "do": "turn",
+     "at": "w12",
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "prop:catbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mayor",
+      "prop:dogbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "c",
+     "style": "cat",
+     "at": [
+      -7.5,
+      4.4,
+      -90
+     ],
+     "walk": [
+      [
+       0,
+       1.4,
+       3.4
+      ]
+     ],
+     "speed": 8
+    },
+    {
+     "id": "d",
+     "style": "dog",
+     "at": [
+      9.5,
+      4.6,
+      90
+     ],
+     "walk": [
+      [
+       "w6",
+       -1.9,
+       2.8
+      ]
+     ],
+     "speed": 9
+    }
+   ],
+   "frames": [
+    {
+     "name": "catbox",
+     "pos": [
+      1.4,
+      3.4,
+      0
+     ],
+     "size": [
+      2.6,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "dogbox",
+     "pos": [
+      -1.9,
+      2.8,
+      0
+     ],
+     "size": [
+      2.6,
+      2,
+      3
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Skye stood there, all alone. So I gave her back her rock.",
+   "set": "pet_plaza",
+   "place": {
+    "skye": [
+     -2.4,
+     0,
+     -8
+    ],
+    "red": [
+     8.5,
+     -3,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "rock",
+     "until": "w12"
+    },
+    {
+     "who": "red",
+     "do": "walk",
+     "at": "w6-0.3",
+     "to": [
+      2.6,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w10",
+     "yaw": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "skye",
+     "do": "shock",
+     "at": "w12"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w12+0.2",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "skye"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w12"
+    }
+   ],
+   "props": [
+    {
+     "prop": "rock",
+     "name": "rock",
+     "pos": [
+      0.2,
+      2.6,
+      0
+     ],
+     "show": "w12-0.05",
+     "path": [
+      [
+       "w12-0.05",
+       0.6,
+       2.2,
+       0,
+       1.6
+      ],
+      [
+       "w12+0.15",
+       0.2,
+       2.6,
+       30,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w12+0.15",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "gave": "he drops the rock in front of her"
+   }
+  },
+  {
+   "text": "But the next morning, there was an egg at her door. It cracked. And out came a snail. That's even more common than a potato.",
+   "set": "driveway",
+   "place": {
+    "skye": [
+     3,
+     0,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w14",
+     "pose": "hands_on_face",
+     "face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w17+0.3",
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w21",
+     "pose": "shrug",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye",
+      "prop:egg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": [
+      "prop:egg",
+      "skye"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "kick": "w12"
+    },
+    {
+     "at": "w13",
+     "on": "prop:snailbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "punch": "w17"
+    },
+    {
+     "at": "w18",
+     "on": [
+      "skye",
+      "prop:snailbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -6
+    }
+   ],
+   "props": [
+    {
+     "prop": "egg",
+     "name": "egg",
+     "pos": [
+      -1.2,
+      3,
+      0
+     ],
+     "hide": "w12"
+    },
+    {
+     "prop": "egg_cracked",
+     "name": "egg 2",
+     "pos": [
+      -1.2,
+      3,
+      0
+     ],
+     "show": "w12",
+     "hide": "w14"
+    },
+    {
+     "prop": "egg_shells",
+     "name": "shells",
+     "pos": [
+      -1.2,
+      3.4,
+      0
+     ],
+     "show": "w14"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s",
+     "style": "snail",
+     "at": [
+      -1.2,
+      3,
+      6
+     ],
+     "show": "w14",
+     "scale_keys": [
+      [
+       "w14",
+       0.4
+      ],
+      [
+       "w17",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "snailbox",
+     "pos": [
+      -1.2,
+      3,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      2.8
+     ]
+    }
+   ],
+   "look": "sunrise",
+   "not_shown": {
+    "door": "in front of her house"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "COMMON",
+     "pos": [
+      -1.2,
+      2,
+      5.6
+     ],
+     "show": "w21",
+     "size": 0.7,
+     "color": "#9ca3af"
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w12",
+     0.5
+    ],
+    [
+     "ui_pop",
+     "w14",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Skye looked at the snail. The snail looked at Skye. And she never, ever traded it.",
+   "set": "driveway",
+   "place": {
+    "skye": [
+     2.6,
+     0.2,
+     16
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0.1,
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w10",
+     "face": "happy"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w13",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:snailbox",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w10",
+     "on": [
+      "skye",
+      "prop:snailbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s",
+     "style": "snail",
+     "at": [
+      -1.6,
+      2.6,
+      -25
+     ],
+     "scale": 1.2,
+     "pecks": [
+      "w7"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "snailbox",
+     "pos": [
+      -1.6,
+      2.6,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      2.8
+     ]
+    }
+   ],
+   "look": "sunrise",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Potato? He's small again now. But every time there's thunder, my whole room glows.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     2.6,
+     0,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -1,
+      2.4
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w10"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w14",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pupbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 6
+    },
+    {
+     "at": "w2",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "prop:pupbox"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "punch": "w14"
+    }
+   ],
+   "props": [
+    {
+     "prop": "flash",
+     "name": "flash1",
+     "pos": [
+      0,
+      2,
+      7
+     ],
+     "show": "w10",
+     "hide": "w10+0.10"
+    },
+    {
+     "prop": "flash",
+     "name": "flash2",
+     "pos": [
+      1,
+      2,
+      7
+     ],
+     "show": "w10+0.20",
+     "hide": "w10+0.28"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "pup",
+     "at": [
+      -1,
+      2.4,
+      0
+     ],
+     "scale": 1.15,
+     "hide": "w11"
+    },
+    {
+     "id": "p2",
+     "style": "pup:glow",
+     "at": [
+      -1,
+      2.4,
+      0
+     ],
+     "scale": 1.15,
+     "show": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "pupbox",
+     "pos": [
+      -1,
+      2.4,
+      0
+     ],
+     "size": [
+      3.2,
+      2,
+      3.4
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thunder",
+     "w10",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.8
+    ]
+   ]
+  }
+ ]
+}

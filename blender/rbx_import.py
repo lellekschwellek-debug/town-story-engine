@@ -64,6 +64,9 @@ def head_material(name, face_path, color):
     nt.links.new(tex.outputs["Alpha"], mix.inputs[0])
     nt.links.new(tex.outputs["Color"], mix.inputs[7])
     nt.links.new(mix.outputs[2], bsdf.inputs["Base Color"])
+    if "shade_" in os.path.basename(os.path.dirname(face_path)):       # shadow people: the white eyes glow
+        nt.links.new(tex.outputs["Color"], bsdf.inputs["Emission Color"])
+        bsdf.inputs["Emission Strength"].default_value = 1.6
     return mat
 
 
