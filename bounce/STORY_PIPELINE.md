@@ -512,3 +512,15 @@ settings.json, e.g. edge `es-MX-JorgeNeural`; dubs also need `pip install faster
 
 Captions come from `captions.json` (the spoken language); `timings.json` keeps the source words so every `wN` still
 lands in its beat. Spanish runs ~15 % longer than English: expect the 1.25x speed cap.
+
+### Curtain kit: "Never OPEN the Curtains" (2026-12-30)
+
+- **Sets:** `window_room` (bedroom with a real window hole: people can stand outside it, or between curtain and glass; seat `bed`),
+  `small_bathroom` (small window hole), `snow_house` (front of a house: window, door hole). The docstrings give every coordinate.
+- **Looks:** `horror_door` (window_room without its door), `snow_night`, `snow_day`, `house_night` (snow_house without snow).
+- **Props:** `curtain[@plum|teal|blue]` (one panel: hang two, slide them with a path), `curtain_shade[@up|@knock]` (outline of a tall figure
+  on the curtain), `pale_hand` (fingers around a curtain's edge), `snowfall` (loop z 12 -> 0), `sunbeam`, `bed_clock@11:55`,
+  `road_sign@MY_TOWN|300_KM`, `moving_box`, `blanket_on`, `church_tower` + `church_bell` (swing it with pitch).
+- **Sounds:** `glass_knock`, `church_bell`, `clock_tick`, `wind`, `alarm`.
+- **Traps:** never end a set's name in `_night` (it is read as a look). Named hand poses stand a sitting person up: use a joint pose instead.
+- **Example:** `scripts/never_open.plan.json`.

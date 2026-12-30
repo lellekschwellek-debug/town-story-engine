@@ -1,0 +1,15 @@
+{
+ "use": "small bathroom with a little window, at night",
+ "look": "horror_room",
+ "surface": "tile",
+ "ambience": null,
+ "stage": [
+  -9,
+  -4,
+  9,
+  8
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}

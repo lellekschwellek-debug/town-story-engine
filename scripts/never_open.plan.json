@@ -1,0 +1,8340 @@
+{
+ "cast": {
+  "remy": "remy",
+  "shade": "shade_jax",
+  "kai": "kai",
+  "nora": "nora",
+  "theo": "theo",
+  "sh": "shade_theo",
+  "milo": "milo",
+  "mom": "mom",
+  "gary": "gary",
+  "lily": "lily"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, there is one single rule",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     7.0,
+     -4.0,
+     60
+    ],
+    "shade": [
+     4.4,
+     -12.2,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "shade",
+     "do": "grow",
+     "at": 0,
+     "to": 1.25,
+     "dur": 0.01
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "remy",
+     "do": "run",
+     "at": 0.35,
+     "to": [
+      1.0,
+      0.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "remy",
+     "do": "turn",
+     "at": "w5-0.1",
+     "yaw": 0
+    },
+    {
+     "who": "shade",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.6,
+      -10.3
+     ],
+     "stop": true
+    },
+    {
+     "who": "shade",
+     "do": "turn",
+     "at": 0.3,
+     "yaw": 0
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0.38,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 4,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.4
+    },
+    {
+     "at": "w3+0.02",
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3+0.3"
+    },
+    {
+     "at": "w5",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -3.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3",
+       -3.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3+0.3",
+       -0.55,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       6.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3",
+       6.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3+0.3",
+       3.55,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt3",
+     "pos": [
+      2.4,
+      -8.1,
+      5.6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "stinger",
+     0.02,
+     1.0
+    ],
+    [
+     "glass_knock",
+     0.4,
+     1.4
+    ],
+    [
+     "glass_knock",
+     0.65,
+     1.3
+    ],
+    [
+     "cloth",
+     "w3",
+     1.5
+    ],
+    [
+     "whoosh",
+     "w3",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "that nobody ever says out loud.",
+   "set": "night_street",
+   "place": {
+    "kai": [
+     4.0,
+     0,
+     -10
+    ],
+    "nora": [
+     0,
+     -0.8,
+     0
+    ],
+    "theo": [
+     -4.0,
+     0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w2",
+     "turn": 35
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": "w3",
+     "turn": -35
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "nora",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "look": "shadow_dusk",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "If something knocks on your window after midnight,",
+   "set": "window_room",
+   "place": {
+    "nora": [
+     -3.4,
+     -1.6,
+     -40
+    ],
+    "shade": [
+     1.6,
+     -10.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": 0,
+     "turn": -20
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 4,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w2+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w3+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w4+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "nora",
+      "prop:win"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@plum",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@plum",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt3",
+     "pos": [
+      2.4,
+      -8.1,
+      5.6
+     ]
+    },
+    {
+     "prop": "wall_clock",
+     "name": "clock",
+     "pos": [
+      -4.4,
+      -8.6,
+      6.2
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "glass_knock",
+     "w2",
+     1.3
+    ],
+    [
+     "glass_knock",
+     "w3",
+     1.3
+    ],
+    [
+     "glass_knock",
+     "w4",
+     1.3
+    ],
+    [
+     "dread",
+     "w5",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "never open the curtains.",
+   "set": "window_room",
+   "place": {
+    "nora": [
+     1.5,
+     -4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.raise": 88,
+      "larm.raise": 88
+     },
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w1",
+     "turn": 28
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w2",
+     "turn": -28
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w3",
+     "turn": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w3",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@plum",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@plum",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "cloth",
+     0,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It doesn't matter how desperate the voice outside sounds.",
+   "set": "window_room",
+   "place": {
+    "theo": [
+     1.9,
+     -10.3,
+     0
+    ],
+    "kai": [
+     -3.2,
+     -2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 4,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": "w4",
+     "turn": 14
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": 0,
+     "turn": -20
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head",
+     "face": "terror"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w6+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w8+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:win"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@teal",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@teal",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt3",
+     "pos": [
+      2.4,
+      -8.1,
+      5.6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "glass_knock",
+     "w6",
+     1.0
+    ],
+    [
+     "glass_knock",
+     "w8",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It doesn't matter if it screams your name or begs for help.",
+   "set": "window_room",
+   "place": {
+    "theo": [
+     1.9,
+     -10.3,
+     0
+    ],
+    "kai": [
+     7.6,
+     -3.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 4,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w9",
+     "face": "cry"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": 0,
+     "turn": -26
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w5+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w6+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w7+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "larm.swing": 138,
+      "larm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w9+0.16",
+     "pose": {
+      "larm.swing": 98,
+      "larm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w11",
+     "pose": {
+      "larm.swing": 138,
+      "larm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w11+0.16",
+     "pose": {
+      "larm.swing": 98,
+      "larm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w5"
+    },
+    {
+     "at": "w9",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@teal",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@teal",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt3",
+     "pos": [
+      2.4,
+      -8.1,
+      5.6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "glass_knock",
+     "w5",
+     1.1
+    ],
+    [
+     "glass_knock",
+     "w6",
+     1.1
+    ],
+    [
+     "glass_knock",
+     "w7",
+     1.1
+    ],
+    [
+     "glass_knock",
+     "w9",
+     1.1
+    ],
+    [
+     "glass_knock",
+     "w11",
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Because whatever is standing at your window is not one of us anymore.",
+   "set": "window_room",
+   "place": {
+    "theo": [
+     1.9,
+     -10.3,
+     0
+    ],
+    "sh": [
+     1.9,
+     -10.3,
+     0
+    ],
+    "kai": [
+     7.6,
+     -3.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "blank"
+    },
+    {
+     "who": "theo",
+     "do": "hide",
+     "at": "w8"
+    },
+    {
+     "who": "sh",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "sh",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "sh",
+     "do": "look",
+     "at": "w11",
+     "tilt": 0,
+     "turn": 16
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": 0,
+     "turn": -26
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w12",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w8"
+    },
+    {
+     "at": "w12",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w12+0.1"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@teal",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@teal",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt3",
+     "pos": [
+      2.4,
+      -8.1,
+      5.6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "stinger",
+     "w8",
+     1.1
+    ],
+    [
+     "dread",
+     "w10",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Every house here",
+   "set": "night_street",
+   "place": {
+    "milo": [
+     0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": 0,
+     "turn": -30
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": "w2",
+     "turn": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:row",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "row",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "size": [
+      26,
+      1,
+      14
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_lamp",
+     "name": "street_lamp",
+     "pos": [
+      9.4,
+      -6,
+      0
+     ]
+    },
+    {
+     "prop": "street_lamp",
+     "name": "lamp2",
+     "pos": [
+      -9.4,
+      -6,
+      0
+     ]
+    }
+   ],
+   "look": "shadow_night",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "has thick, heavy curtains on every single window.",
+   "set": "window_room",
+   "place": {
+    "mom": [
+     8.2,
+     -3.6,
+     16
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@plum",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@plum",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "cloth",
+     "w1",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "We pull them shut as soon as",
+   "set": "window_room",
+   "place": {
+    "kai": [
+     1.5,
+     -5.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.raise": 80,
+      "larm.raise": 80
+     },
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 80,
+      "larm.swing": 80,
+      "rarm.twist": 15,
+      "larm.twist": 15
+     },
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@teal",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -3.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3",
+       -3.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3+0.3",
+       -0.55,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "curtain@teal",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       6.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3",
+       6.3,
+       -7.6,
+       0
+      ],
+      [
+       "w3+0.3",
+       3.55,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "cloth",
+     "w3",
+     1.5
+    ],
+    [
+     "whoosh",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "the church bell strikes twelve.",
+   "set": "night_street",
+   "place": {
+    "kai": [
+     30,
+     30,
+     0
+    ]
+   },
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:dial",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "dial",
+     "pos": [
+      0,
+      -40,
+      12
+     ],
+     "size": [
+      17,
+      1,
+      24
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_tower",
+     "name": "church",
+     "pos": [
+      0,
+      -46,
+      0
+     ]
+    },
+    {
+     "prop": "church_bell",
+     "name": "bell",
+     "pos": [
+      0,
+      -44.5,
+      27.6
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -44.5,
+       0,
+       27.6,
+       0
+      ],
+      [
+       0.35,
+       0,
+       -44.5,
+       0,
+       27.6,
+       28
+      ],
+      [
+       0.95,
+       0,
+       -44.5,
+       0,
+       27.6,
+       -28
+      ],
+      [
+       1.55,
+       0,
+       -44.5,
+       0,
+       27.6,
+       28
+      ],
+      [
+       2.15,
+       0,
+       -44.5,
+       0,
+       27.6,
+       -28
+      ],
+      [
+       2.75,
+       0,
+       -44.5,
+       0,
+       27.6,
+       24
+      ]
+     ]
+    }
+   ],
+   "look": "shadow_night",
+   "sfx": [
+    [
+     "church_bell",
+     "w2",
+     1.0
+    ],
+    [
+     "church_bell",
+     "w3+0.5",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My neighbor, Mr. Weber, always thought it was just a bad joke.",
+   "set": "night_street",
+   "place": {
+    "gary": [
+     -2.4,
+     0.6,
+     14
+    ],
+    "remy": [
+     2.6,
+     0.2,
+     -16
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "gary",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2.4,
+      0.6
+     ]
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hips",
+     "face": "joy"
+    },
+    {
+     "who": "gary",
+     "do": "hop",
+     "at": "w11",
+     "face": "joy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w10",
+     "face": "furious"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w11",
+     "pose": "arms_crossed",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "remy",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w10"
+    }
+   ],
+   "look": "shadow_day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He had moved here from the big city only three months before.",
+   "set": "driveway",
+   "place": {
+    "gary": [
+     -1.4,
+     1.4,
+     -8
+    ],
+    "remy": [
+     4.6,
+     -1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "hop",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "gary",
+     "do": "wave",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "wave",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w9",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gary",
+      "prop:moving box 0"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "remy",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "moving_box",
+     "name": "moving box 0",
+     "pos": [
+      -4.4,
+      -0.8,
+      0
+     ],
+     "scale": 1.2,
+     "yaw": 5
+    },
+    {
+     "prop": "moving_box",
+     "name": "moving box 1",
+     "pos": [
+      -4.2,
+      -0.8,
+      2.2
+     ],
+     "scale": 0.9,
+     "yaw": -12
+    },
+    {
+     "prop": "moving_box",
+     "name": "moving box 2",
+     "pos": [
+      -7.0,
+      -0.5,
+      0
+     ],
+     "scale": 1.0,
+     "yaw": 14
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Last winter, just after one o'clock, he heard a quiet scratching at his bedroom window.",
+   "set": "window_room",
+   "place": {
+    "gary": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "sleep"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": 0.03,
+     "face": "sleep"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "gary",
+     "do": "look",
+     "at": "w7",
+     "turn": -14
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    },
+    {
+     "who": "gary",
+     "do": "look",
+     "at": "w14",
+     "turn": -20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": -24,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:alarm clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true,
+     "punch": "w7"
+    },
+    {
+     "at": "w10",
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w14"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "bed_clock@1:02",
+     "name": "alarm clock",
+     "pos": [
+      -1.9,
+      -6.1,
+      0
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "not_shown": {
+    "clock": "the alarm clock shows it"
+   },
+   "sfx": [
+    [
+     "wind",
+     0,
+     0.35
+    ],
+    [
+     "ui_scratch",
+     "w9",
+     0.8
+    ],
+    [
+     "ui_scratch",
+     "w10",
+     1
+    ],
+    [
+     "ui_scratch",
+     "w10+0.3",
+     1
+    ],
+    [
+     "ui_scratch",
+     "w11",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Outside, a snowstorm was raging,",
+   "set": "snow_house",
+   "place": {
+    "lily": [
+     2.6,
+     -2.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "grow",
+     "at": 0,
+     "to": 0.84,
+     "dur": 0.01
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:house",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "house",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      24,
+      1,
+      13
+     ]
+    },
+    {
+     "name": "win",
+     "pos": [
+      2.5,
+      -5.6,
+      1.4
+     ],
+     "size": [
+      8.4,
+      1,
+      8.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      0.44999999999999996,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      4.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "snowfall",
+     "name": "snowfall",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "path": [
+      [
+       0.0,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       2.59,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.6,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       5.1899999999999995,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       5.2,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       7.79,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       7.800000000000001,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       10.39,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "front door",
+     "pos": [
+      -7.85,
+      -6.0,
+      0
+     ],
+     "scale": 1.06
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3,
+      2,
+      6
+     ]
+    }
+   ],
+   "look": "snow_night",
+   "sfx": [
+    [
+     "wind",
+     0,
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "and a little girl was crying in the cold.",
+   "set": "snow_house",
+   "place": {
+    "lily": [
+     2.6,
+     -2.6,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "grow",
+     "at": 0,
+     "to": 0.84,
+     "dur": 0.01
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5",
+     "face": "sob"
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": "w3",
+     "nod": 14
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": "w5",
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      2.5,
+      -5.6,
+      1.4
+     ],
+     "size": [
+      8.4,
+      1,
+      8.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      0.44999999999999996,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      4.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "snowfall",
+     "name": "snowfall",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "path": [
+      [
+       0.0,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       2.59,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.6,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       5.1899999999999995,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       5.2,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       7.79,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       7.800000000000001,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       10.39,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3,
+      2,
+      5
+     ]
+    }
+   ],
+   "look": "snow_night",
+   "sfx": [
+    [
+     "wind",
+     0,
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mr. Weber felt sorry for her,",
+   "set": "window_room",
+   "place": {
+    "gary": [
+     3.2,
+     -4.4,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "gary",
+     "do": "look",
+     "at": 0,
+     "turn": -26
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "wind",
+     0,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "and he moved the curtain just a tiny crack.",
+   "set": "snow_house",
+   "place": {
+    "gary": [
+     2.5,
+     -8.9,
+     0
+    ],
+    "lily": [
+     8.6,
+     -2.4,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "grow",
+     "at": 0,
+     "to": 0.84,
+     "dur": 0.01
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "lily",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w7",
+     "face": "creepy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w7",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      2.5,
+      -5.6,
+      1.4
+     ],
+     "size": [
+      8.4,
+      1,
+      8.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      0.44999999999999996,
+      -7.7,
+      0
+     ],
+     "path": [
+      [
+       0,
+       0.44999999999999996,
+       -7.7,
+       0
+      ],
+      [
+       "w2",
+       0.44999999999999996,
+       -7.7,
+       0
+      ],
+      [
+       "w2+0.6",
+       -0.55,
+       -7.7,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      4.55,
+      -7.7,
+      0
+     ],
+     "path": [
+      [
+       0,
+       4.55,
+       -7.7,
+       0
+      ],
+      [
+       "w2",
+       4.55,
+       -7.7,
+       0
+      ],
+      [
+       "w2+0.6",
+       5.55,
+       -7.7,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "snowfall",
+     "name": "snowfall",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "path": [
+      [
+       0.0,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       2.59,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       2.6,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       5.1899999999999995,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       5.2,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       7.79,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       7.800000000000001,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       10.39,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      4,
+      2,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      2.5,
+      -8.0,
+      8.0
+     ]
+    }
+   ],
+   "look": "snow_night",
+   "sfx": [
+    [
+     "wind",
+     0,
+     0.8
+    ],
+    [
+     "cloth",
+     "w2",
+     1
+    ],
+    [
+     "stinger",
+     "w8",
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next morning, his front door was wide open.",
+   "set": "snow_house",
+   "place": {
+    "remy": [
+     -1.6,
+     1.0,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0,
+     "turn": 10
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:house",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:doorhole",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "frames": [
+    {
+     "name": "house",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      24,
+      1,
+      13
+     ]
+    },
+    {
+     "name": "doorhole",
+     "pos": [
+      -6,
+      -5.6,
+      0
+     ],
+     "size": [
+      6.5,
+      1,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      5.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "front door",
+     "pos": [
+      -7.85,
+      -6.0,
+      0
+     ],
+     "scale": 1.06,
+     "path": [
+      [
+       0,
+       -7.85,
+       -6,
+       78
+      ],
+      [
+       1.2,
+       -7.85,
+       -6,
+       92
+      ],
+      [
+       2.6,
+       -7.85,
+       -6,
+       74
+      ]
+     ]
+    }
+   ],
+   "look": "snow_day",
+   "sfx": [
+    [
+     "creak",
+     0.3,
+     0.9
+    ],
+    [
+     "creak",
+     "w7",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "In the snow outside his window, there were no footprints from a child.",
+   "set": "snow_house",
+   "place": {
+    "remy": [
+     5.6,
+     -1.4,
+     40
+    ],
+    "kai": [
+     -1.6,
+     -1.6,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0,
+     "nod": 22
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": 0,
+     "nod": 22
+    },
+    {
+     "who": "remy",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      2.4,
+      -3
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug",
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:ground",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      2.5,
+      -5.6,
+      1.4
+     ],
+     "size": [
+      8.4,
+      1,
+      8.6
+     ]
+    },
+    {
+     "name": "ground",
+     "pos": [
+      2.4,
+      2.2,
+      -0.8
+     ],
+     "size": [
+      7,
+      1,
+      0.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      5.55,
+      -7.7,
+      0
+     ]
+    }
+   ],
+   "look": "snow_day",
+   "sfx": [
+    [
+     "dread",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mr. Weber was never found, and his house is still empty today.",
+   "set": "snow_house",
+   "place": {
+    "remy": [
+     -7.4,
+     1.6,
+     -16
+    ],
+    "nora": [
+     -11.8,
+     1.4,
+     16
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w3",
+     "turn": 20
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w4",
+     "turn": -20
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w10"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      2.5,
+      -5.6,
+      1.4
+     ],
+     "size": [
+      8.4,
+      1,
+      8.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain@blue",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "curtain@blue",
+     "name": "curtain right",
+     "pos": [
+      5.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "front door",
+     "pos": [
+      -7.85,
+      -6.0,
+      0
+     ],
+     "scale": 1.06
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      1,
+      8,
+      5
+     ]
+    }
+   ],
+   "look": "house_night",
+   "sfx": [
+    [
+     "wind",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ever since that night, I followed the rule no matter what.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     1.5,
+     -4.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.raise": 80,
+      "larm.raise": 80
+     },
+     "keep": true
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 80,
+      "larm.swing": 80,
+      "rarm.twist": 15,
+      "larm.twist": 15
+     },
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w8",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "remy",
+     "do": "nod",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w5"
+    },
+    {
+     "at": "w8",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -3.3,
+       -7.6,
+       0
+      ],
+      [
+       "w5",
+       -3.3,
+       -7.6,
+       0
+      ],
+      [
+       "w5+0.3",
+       -0.55,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       6.3,
+       -7.6,
+       0
+      ],
+      [
+       "w5",
+       6.3,
+       -7.6,
+       0
+      ],
+      [
+       "w5+0.3",
+       3.55,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "cloth",
+     "w5",
+     1.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Every evening, I set an alarm for 11:55 to check every window.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     1.6,
+     -1.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -1.9,
+      -6
+     ]
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w6",
+     "face": "furious"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w9",
+     "turn": -34
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w10",
+     "turn": 30
+    },
+    {
+     "who": "remy",
+     "do": "nod",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:alarm clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6+0.3"
+    },
+    {
+     "at": "w9",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "bed_clock@11:55",
+     "name": "alarm clock",
+     "pos": [
+      -1.9,
+      -6.1,
+      0
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "alarm",
+     "w6+0.3",
+     0.35
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But two weeks ago, I forgot the small window in the bathroom.",
+   "set": "small_bathroom",
+   "place": {
+    "remy": [
+     3.6,
+     -1.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "hold",
+     "at": 0,
+     "item": "toothbrush"
+    },
+    {
+     "who": "remy",
+     "do": "walk",
+     "at": "w5",
+     "to": [
+      11,
+      3.5
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "remy",
+      "prop:bwin"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:bwin",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "bwin",
+     "pos": [
+      0,
+      -6.8,
+      2.7
+     ],
+     "size": [
+      5.2,
+      1,
+      5.4
+     ]
+    },
+    {
+     "name": "bface",
+     "pos": [
+      0,
+      -8.2,
+      2.7
+     ],
+     "size": [
+      3.2,
+      1,
+      3.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "dread",
+     "w7",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Around two in the morning, I woke up because I really needed a drink.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "sleep"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "sleep"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w6",
+     "face": "blank"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w11",
+     "pose": {
+      "rarm.swing": 60
+     },
+     "keep": true
+    },
+    {
+     "who": "remy",
+     "do": "hold",
+     "at": "w10",
+     "item": "mug"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w11",
+     "nod": 14
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w13",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -24,
+     "world_az": true
+    },
+    {
+     "at": "w1",
+     "on": "prop:alarm clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -24,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "bed_clock@2:00",
+     "name": "alarm clock",
+     "pos": [
+      -1.9,
+      -6.1,
+      0
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "not_shown": {
+    "drink": "he looks into his empty mug"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "On my way to the kitchen, I heard a steady knocking from the bathroom.",
+   "set": "mirror_hall",
+   "place": {
+    "remy": [
+     7.5,
+     0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "remy",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "remy",
+     "do": "turn",
+     "at": "w7-0.2",
+     "yaw": 10
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w9",
+     "turn": 36
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 48,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -18,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w10"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      1,
+      5,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "not_shown": {
+    "kitchen": "he is on the way there",
+    "bathroom": "he only hears it"
+   },
+   "sfx": [
+    [
+     "glass_knock",
+     "w9",
+     0.7
+    ],
+    [
+     "glass_knock",
+     "w9+0.45",
+     0.7
+    ],
+    [
+     "glass_knock",
+     "w10",
+     0.7
+    ],
+    [
+     "glass_knock",
+     "w10+0.45",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Three slow knocks against the glass.",
+   "set": "small_bathroom",
+   "place": {
+    "shade": [
+     0.2,
+     -9.7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shade",
+     "do": "grow",
+     "at": 0,
+     "to": 1.25,
+     "dur": 0.01
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.01
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w0",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w0+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w1+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w2+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bwin",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "prop:bface",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "bwin",
+     "pos": [
+      0,
+      -6.8,
+      2.7
+     ],
+     "size": [
+      5.2,
+      1,
+      5.4
+     ]
+    },
+    {
+     "name": "bface",
+     "pos": [
+      0,
+      -8.2,
+      2.7
+     ],
+     "size": [
+      3.2,
+      1,
+      3.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2,
+      3,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "glass_knock",
+     "w0+0.05",
+     1.5
+    ],
+    [
+     "glass_knock",
+     "w1+0.05",
+     1.5
+    ],
+    [
+     "glass_knock",
+     "w2+0.05",
+     1.5
+    ],
+    [
+     "dread",
+     "w3",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I froze in the dark hallway and held my breath.",
+   "set": "mirror_hall",
+   "place": {
+    "remy": [
+     0,
+     0.4,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_face",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      1,
+      5,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "heartbeat",
+     "w1",
+     1
+    ],
+    [
+     "heartbeat",
+     "w7",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I heard my mother's voice, whispering right outside the window.",
+   "set": "small_bathroom",
+   "place": {
+    "mom": [
+     0.2,
+     -9.3,
+     0
+    ],
+    "remy": [
+     -3.4,
+     -0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "grow",
+     "at": 0,
+     "to": 1.15,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 4,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w6",
+     "turn": 12
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0,
+     "turn": -16
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:bwin",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "remy",
+      "prop:bwin"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "bwin",
+     "pos": [
+      0,
+      -6.8,
+      2.7
+     ],
+     "size": [
+      5.2,
+      1,
+      5.4
+     ]
+    },
+    {
+     "name": "bface",
+     "pos": [
+      0,
+      -8.2,
+      2.7
+     ],
+     "size": [
+      3.2,
+      1,
+      3.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt3",
+     "pos": [
+      0.6,
+      -6.7,
+      6.6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "dread",
+     "w4",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Open up. I'm so cold.\"",
+   "set": "small_bathroom",
+   "place": {
+    "mom": [
+     0.2,
+     -9.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "grow",
+     "at": 0,
+     "to": 1.15,
+     "dur": 0.01
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 4,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "creepy"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w3",
+     "turn": -10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bwin",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "prop:bface",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "bwin",
+     "pos": [
+      0,
+      -6.8,
+      2.7
+     ],
+     "size": [
+      5.2,
+      1,
+      5.4
+     ]
+    },
+    {
+     "name": "bface",
+     "pos": [
+      0,
+      -8.2,
+      2.7
+     ],
+     "size": [
+      3.2,
+      1,
+      3.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt3",
+     "pos": [
+      0.6,
+      -6.7,
+      6.6
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "stinger",
+     "w3",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My mother lives three hundred kilometers away.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0.4,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -14,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "prop:road sign",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "road_sign@MY_TOWN|300_KM",
+     "name": "road sign",
+     "pos": [
+      5.4,
+      -1.6,
+      0
+     ]
+    }
+   ],
+   "look": "day",
+   "sfx": [
+    [
+     "bird",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran back to my bedroom, locked the door,",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     8.8,
+     -4.2,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "remy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3.2,
+      0.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "remy",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -30
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w6+0.2"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      8.15,
+      -8.75,
+      0
+     ],
+     "scale": 1.06,
+     "path": [
+      [
+       0,
+       8.15,
+       -8.75,
+       85
+      ],
+      [
+       "w6",
+       8.15,
+       -8.75,
+       80
+      ],
+      [
+       "w6+0.2",
+       8.15,
+       -8.75,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt4",
+     "pos": [
+      8,
+      -3,
+      5
+     ]
+    }
+   ],
+   "look": "horror_door",
+   "sfx": [
+    [
+     "door_close",
+     "w6+0.2",
+     1.2
+    ],
+    [
+     "metal",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "and hid under my blanket.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -8.6,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "lie",
+     "at": 0,
+     "x": -8.6,
+     "y": -2.4,
+     "z": 2.0,
+     "yaw": 0,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.02,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:bedbox",
+      "prop:blanket"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    },
+    {
+     "name": "bedbox",
+     "pos": [
+      -8.6,
+      -3.6,
+      1.6
+     ],
+     "size": [
+      6.4,
+      1,
+      2.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt4",
+     "pos": [
+      -6,
+      -2,
+      7
+     ]
+    },
+    {
+     "prop": "blanket_on",
+     "name": "blanket",
+     "pos": [
+      -8.6,
+      -0.9,
+      2.65
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "cloth",
+     0.1,
+     1.3
+    ],
+    [
+     "heartbeat",
+     "w4",
+     1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The knocking went on",
+   "set": "small_bathroom",
+   "place": {
+    "shade": [
+     0.2,
+     -9.7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shade",
+     "do": "grow",
+     "at": 0,
+     "to": 1.25,
+     "dur": 0.01
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 4,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w0",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w0+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w1+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w2+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 138,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.09
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w3+0.16",
+     "pose": {
+      "rarm.swing": 98,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "dur": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bwin",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "bwin",
+     "pos": [
+      0,
+      -6.8,
+      2.7
+     ],
+     "size": [
+      5.2,
+      1,
+      5.4
+     ]
+    },
+    {
+     "name": "bface",
+     "pos": [
+      0,
+      -8.2,
+      2.7
+     ],
+     "size": [
+      3.2,
+      1,
+      3.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      2,
+      3,
+      5
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "glass_knock",
+     "w0",
+     1.1
+    ],
+    [
+     "glass_knock",
+     "w1",
+     1.1
+    ],
+    [
+     "glass_knock",
+     "w2",
+     1.1
+    ],
+    [
+     "glass_knock",
+     "w3",
+     1.1
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "until the first rays of sun came through the cracks.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w2",
+     "turn": -14
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w9",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    },
+    {
+     "at": "w6",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.8500000000000001,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.8499999999999996,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "sunbeam",
+     "name": "sunbeam",
+     "pos": [
+      1.5,
+      -7.9,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "room_storm",
+   "sfx": [
+    [
+     "bird",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I thought I had made it, and that I was finally safe.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     1.5,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "hop",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -3.3,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      6.3,
+      -7.6,
+      0
+     ]
+    }
+   ],
+   "look": "room",
+   "sfx": [
+    [
+     "bird",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But tonight, a noise woke me up again.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "sleep"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "sleep"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w6",
+     "turn": -14
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -24,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true,
+     "kick": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "bed_clock@3:00",
+     "name": "alarm clock",
+     "pos": [
+      -1.9,
+      -6.1,
+      0
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "glass_knock",
+     "w3",
+     0.9
+    ],
+    [
+     "glass_knock",
+     "w3+0.3",
+     0.9
+    ],
+    [
+     "dread",
+     0,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "This time, the knocking didn't come from outside the window.",
+   "set": "snow_house",
+   "place": {
+    "remy": [
+     40,
+     40,
+     0
+    ]
+   },
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:house",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:house",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:win",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "house",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "size": [
+      23,
+      1,
+      13
+     ]
+    },
+    {
+     "name": "win",
+     "pos": [
+      2.5,
+      -5.6,
+      1.4
+     ],
+     "size": [
+      8.4,
+      1,
+      8.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      0.44999999999999996,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      4.55,
+      -7.7,
+      0
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "front door",
+     "pos": [
+      -7.85,
+      -6.0,
+      0
+     ],
+     "scale": 1.06
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3,
+      3,
+      6
+     ]
+    }
+   ],
+   "look": "house_night",
+   "sfx": [
+    [
+     "glass_knock",
+     "w3",
+     0.6
+    ],
+    [
+     "glass_knock",
+     "w3+0.35",
+     0.6
+    ],
+    [
+     "glass_knock",
+     "w4",
+     0.6
+    ],
+    [
+     "wind",
+     0,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It came from inside.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blink"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "blink"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -8
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 22,
+      "larm.twist": 22
+     },
+     "keep": true,
+     "dur": 0.15
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true,
+     "kick": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "bed_clock@3:00",
+     "name": "alarm clock",
+     "pos": [
+      -1.9,
+      -6.1,
+      0
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "stinger",
+     "w3",
+     1.2
+    ],
+    [
+     "glass_knock",
+     0.05,
+     1.2
+    ],
+    [
+     "glass_knock",
+     0.4,
+     1.2
+    ],
+    [
+     "glass_knock",
+     0.75,
+     1.2
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Slowly, I opened my eyes and stared at the closed curtain right in front of my bed.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "blink"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "blink"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -8
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w6",
+     "turn": -14
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w11",
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w16",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "xclose",
+     "height": "chest",
+     "az": -30,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -24,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w11"
+    },
+    {
+     "at": "w13",
+     "on": "prop:winbed",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Behind the heavy fabric, I could see the outline of a tall figure.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -14
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w11",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w8"
+    },
+    {
+     "at": "w11",
+     "on": "prop:winbed",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "curtain_shade",
+     "name": "figure",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w7"
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "cloth",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It slowly raised its hand and knocked three times, softly, on the inside of the glass.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -14
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 22,
+      "larm.twist": 22
+     },
+     "keep": true,
+     "dur": 0.15
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w12",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w9",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "curtain_shade",
+     "name": "figure",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "hide": "w2"
+    },
+    {
+     "prop": "curtain_shade@up",
+     "name": "figure up",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w2",
+     "hide": "w6"
+    },
+    {
+     "prop": "curtain_shade@knock",
+     "name": "f1",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w6",
+     "hide": "w6+0.2"
+    },
+    {
+     "prop": "curtain_shade@up",
+     "name": "f2",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w6+0.2",
+     "hide": "w7"
+    },
+    {
+     "prop": "curtain_shade@knock",
+     "name": "f3",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w7",
+     "hide": "w7+0.2"
+    },
+    {
+     "prop": "curtain_shade@up",
+     "name": "f4",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w7+0.2",
+     "hide": "w8"
+    },
+    {
+     "prop": "curtain_shade@knock",
+     "name": "f5",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w8",
+     "hide": "w8+0.2"
+    },
+    {
+     "prop": "curtain_shade@up",
+     "name": "f6",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ],
+     "show": "w8+0.2"
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "cloth",
+     "w2",
+     0.6
+    ],
+    [
+     "glass_knock",
+     "w6",
+     1.2
+    ],
+    [
+     "glass_knock",
+     "w7",
+     1.2
+    ],
+    [
+     "glass_knock",
+     "w8",
+     1.2
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I wanted to scream, but not a single sound came out of my throat.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -4
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 70,
+      "rarm.twist": 22,
+      "larm.twist": 22
+     },
+     "keep": true,
+     "dur": 0.15
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w10",
+     "turn": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -24,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true,
+     "kick": "w3"
+    },
+    {
+     "at": "w8",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -24,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "curtain_shade@up",
+     "name": "figure",
+     "pos": [
+      1.5,
+      -7.12,
+      0.3
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then a long, pale hand reached for the curtain.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ],
+    "shade": [
+     1.5,
+     -8.75,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "scream"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "scream"
+    },
+    {
+     "who": "shade",
+     "do": "grow",
+     "at": 0,
+     "to": 1.35,
+     "dur": 0.01
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "prop:handbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    },
+    {
+     "name": "handbox",
+     "pos": [
+      1.5,
+      -7.3,
+      3.2
+     ],
+     "size": [
+      4.6,
+      1,
+      4.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      3.55,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       3.55,
+       -7.6,
+       0
+      ],
+      [
+       "w2",
+       3.55,
+       -7.6,
+       0
+      ],
+      [
+       "w2+0.5",
+       4.1,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt4",
+     "pos": [
+      2.5,
+      -3,
+      6
+     ]
+    },
+    {
+     "prop": "pale_hand",
+     "name": "hand",
+     "pos": [
+      1.5,
+      -7.7,
+      4.7
+     ],
+     "path": [
+      [
+       0,
+       2.7,
+       -8.55,
+       0,
+       4.7
+      ],
+      [
+       "w2",
+       2.7,
+       -8.55,
+       0,
+       4.7
+      ],
+      [
+       "w3+0.35",
+       1.85,
+       -7.6499999999999995,
+       0,
+       4.7
+      ],
+      [
+       "w5",
+       1.8,
+       -7.55,
+       0,
+       4.7
+      ],
+      [
+       "w5+0.3",
+       1.5,
+       -7.55,
+       0,
+       4.7
+      ]
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "cloth",
+     "w2",
+     0.9
+    ],
+    [
+     "ui_scratch",
+     "w5",
+     0.7
+    ],
+    [
+     "cloth",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I realized that this time, I'm not the one who opens it.",
+   "set": "window_room",
+   "place": {
+    "remy": [
+     -5.9,
+     -3,
+     -60
+    ],
+    "shade": [
+     1.5,
+     -8.75,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "seated": true,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0.03,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -14
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    },
+    {
+     "who": "shade",
+     "do": "grow",
+     "at": 0,
+     "to": 1.35,
+     "dur": 0.01
+    },
+    {
+     "who": "shade",
+     "do": "pose",
+     "at": "w11",
+     "pose": {
+      "rarm.raise": 62,
+      "larm.raise": 62
+     },
+     "keep": true,
+     "dur": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -28,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w4",
+     "on": "prop:handbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:curtains",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w11"
+    },
+    {
+     "at": "w12+0.35",
+     "on": "prop:eyes",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w12+0.5"
+    }
+   ],
+   "frames": [
+    {
+     "name": "win",
+     "pos": [
+      1.5,
+      -8.8,
+      2.0
+     ],
+     "size": [
+      7.0,
+      1,
+      6.8
+     ]
+    },
+    {
+     "name": "curtains",
+     "pos": [
+      1.5,
+      -7.3,
+      0.6
+     ],
+     "size": [
+      8.6,
+      1,
+      8.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      1.5,
+      -9.6,
+      2.7
+     ],
+     "size": [
+      3.4,
+      1,
+      3.4
+     ]
+    },
+    {
+     "name": "winbed",
+     "pos": [
+      -2.4,
+      -4.5,
+      0
+     ],
+     "size": [
+      14.5,
+      1,
+      8.5
+     ]
+    },
+    {
+     "name": "handbox",
+     "pos": [
+      1.5,
+      -7.3,
+      3.2
+     ],
+     "size": [
+      4.6,
+      1,
+      4.6
+     ]
+    },
+    {
+     "name": "eyes",
+     "pos": [
+      1.5,
+      -8.3,
+      4.9
+     ],
+     "size": [
+      3.4,
+      1,
+      3.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "curtain",
+     "name": "curtain left",
+     "pos": [
+      -0.55,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -0.55,
+       -7.6,
+       0
+      ],
+      [
+       "w7",
+       -0.55,
+       -7.6,
+       0
+      ],
+      [
+       "w7+0.9",
+       -1.4500000000000002,
+       -7.6,
+       0
+      ],
+      [
+       "w11",
+       -1.4500000000000002,
+       -7.6,
+       0
+      ],
+      [
+       "w11+0.35",
+       -3.3,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "curtain",
+     "name": "curtain right",
+     "pos": [
+      4.1,
+      -7.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       4.1,
+       -7.6,
+       0
+      ],
+      [
+       "w7",
+       4.1,
+       -7.6,
+       0
+      ],
+      [
+       "w7+0.9",
+       4.55,
+       -7.6,
+       0
+      ],
+      [
+       "w11",
+       4.55,
+       -7.6,
+       0
+      ],
+      [
+       "w11+0.35",
+       6.3,
+       -7.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt",
+     "pos": [
+      3.5,
+      3.5,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt2",
+     "pos": [
+      -4.5,
+      2.2,
+      5.0
+     ]
+    },
+    {
+     "prop": "cold_light",
+     "name": "lt4",
+     "pos": [
+      2.5,
+      -3,
+      6
+     ]
+    },
+    {
+     "prop": "pale_hand",
+     "name": "hand",
+     "pos": [
+      1.5,
+      -7.6,
+      4.7
+     ],
+     "path": [
+      [
+       0,
+       1.5,
+       -7.55,
+       0,
+       4.7
+      ],
+      [
+       "w7",
+       1.5,
+       -7.55,
+       0,
+       4.7
+      ],
+      [
+       "w7+0.9",
+       0.6,
+       -7.55,
+       0,
+       4.7
+      ],
+      [
+       "w11",
+       0.6,
+       -7.55,
+       0,
+       4.7
+      ],
+      [
+       "w11+0.35",
+       -1.25,
+       -7.55,
+       0,
+       4.7
+      ]
+     ]
+    }
+   ],
+   "look": "horror_room",
+   "sfx": [
+    [
+     "cloth",
+     "w7",
+     1
+    ],
+    [
+     "cloth",
+     "w11",
+     1.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

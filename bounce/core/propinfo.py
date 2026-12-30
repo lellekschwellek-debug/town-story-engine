@@ -85,6 +85,18 @@ PROPS = _Props({
     "lead_shoes":   dict(size=(3.0, 1.9, 1.2)),
     "power_off":    dict(size=(0.1, 0.1, 0.1), fx=True),              # night_street: all windows go dark at "show"
     # the counter kit
+    # curtain kit ("Never OPEN the Curtains")
+    "curtain":      dict(size=(4.1, 0.5, 9.2), fx=True),
+    "curtain_shade": dict(size=(4.0, 0.1, 8.4), fx=True),
+    "pale_hand":    dict(size=(2.4, 1.0, 1.8), fx=True),
+    "snowfall":     dict(size=(0.1, 0.1, 0.1), fx=True),
+    "moving_box":   dict(size=(2.3, 2.0, 1.9)),
+    "blanket_on":   dict(size=(5.5, 6.6, 1.3), fx=True),
+    "sunbeam":      dict(size=(0.9, 0.1, 8.0), fx=True),
+    "bed_clock":    dict(size=(2.4, 1.8, 3.8)),
+    "road_sign":    dict(size=(7.0, 0.6, 9.5)),
+    "church_tower": dict(size=(11.0, 11.0, 36.0), fx=True),
+    "church_bell":  dict(size=(4.8, 4.8, 4.4), fx=True),
     # mirror kit ("Never BLINK First")
     "mirror_big":   dict(size=(7.1, 0.6, 8.8), fx=True),
     "mirror_covered": dict(size=(7.5, 1.1, 8.6)),
@@ -164,6 +176,7 @@ SEATS = {
     "park": {"bench%d" % (i + 1): (x, -4.6, 0.0, 1.45) for i, x in enumerate((-22.0, -6.0, 10.0, 34.0))},
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
+    "window_room": {"bed": (-5.9, -3.0, -60.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66

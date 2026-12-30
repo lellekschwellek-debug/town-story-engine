@@ -205,7 +205,10 @@
     "set:maze_deadend",
     "set:maze_exit",
     "prop:door_leaf",
-    "set:grandma_room"
+    "set:grandma_room",
+    "set:window_room",
+    "set:snow_house",
+    "set:mirror_hall"
    ]
   },
   {
@@ -267,7 +270,8 @@
     "bed"
    ],
    "need": [
-    "set:bedroom"
+    "set:bedroom",
+    "set:window_room"
    ]
   },
   {
@@ -335,7 +339,8 @@
     "toilet"
    ],
    "need": [
-    "set:bathroom"
+    "set:bathroom",
+    "set:small_bathroom"
    ]
   },
   {
@@ -386,7 +391,8 @@
     "set:school_hall",
     "set:school_hall_night",
     "set:maze_hall",
-    "set:maze_deadend"
+    "set:maze_deadend",
+    "set:mirror_hall"
    ]
   },
   {
@@ -398,7 +404,8 @@
     "set:bedroom",
     "set:dining_room",
     "set:grandma_room",
-    "set:family_table"
+    "set:family_table",
+    "set:window_room"
    ]
   },
   {
@@ -437,7 +444,9 @@
     "set:grandma_room",
     "set:family_table",
     "set:night_street",
-    "set:night_kitchen"
+    "set:night_kitchen",
+    "set:window_room",
+    "set:snow_house"
    ]
   },
   {
@@ -1292,6 +1301,63 @@
    ],
    "need": [
     "set:school_hall"
+   ]
+  },
+  {
+   "words": [
+    "window",
+    "windows"
+   ],
+   "need": [
+    "set:window_room",
+    "set:small_bathroom",
+    "set:snow_house",
+    "set:bedroom",
+    "set:night_street"
+   ]
+  },
+  {
+   "words": [
+    "curtain",
+    "curtains"
+   ],
+   "need": [
+    "prop:curtain left"
+   ]
+  },
+  {
+   "words": [
+    "bell"
+   ],
+   "need": [
+    "prop:bell"
+   ]
+  },
+  {
+   "words": [
+    "alarm"
+   ],
+   "need": [
+    "prop:alarm clock"
+   ]
+  },
+  {
+   "words": [
+    "snow",
+    "snowstorm"
+   ],
+   "need": [
+    "set:snow_house",
+    "set:north_pole"
+   ]
+  },
+  {
+   "words": [
+    "kilometers",
+    "miles"
+   ],
+   "need": [
+    "prop:road sign"
    ]
   }
  ]

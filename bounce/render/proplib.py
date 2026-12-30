@@ -1139,6 +1139,133 @@ def pencil(k):
     k.cyl(0.095, 0.16, (0, 0, 1.45), "#f28b9b", sides=8, bevel=0)
 
 
+# ---- the curtain kit ("Never OPEN the Curtains", 2026-12-30)
+def curtain(k, arg=""):
+    """One heavy curtain panel, 4.1 wide and 9 high, centred (slide it with a path). "curtain@plum", default red."""
+    a, b = {"plum": ("#4b2a5e", "#5c3672"), "teal": ("#1c6670", "#237c86"), "blue": ("#2b3f78", "#35509a")}.get(arg, ("#7d1f2d", "#96293a"))
+    for i in range(9):
+        k.box((0.5, 0.26 + 0.14 * (i % 2), 9.0), (-1.84 + 0.46 * i, 0, 4.7), (a, b)[i % 2], rough=0.95, bevel=0.1)
+    k.box((4.1, 0.46, 0.35), (0, 0, 0.42), a, rough=0.95, bevel=0.06)
+
+
+def _shade_part(k, size, loc, rot=0):
+    _dark(k.box(size, loc, "#000000", rot=(0, rot, 0), bevel=0), "#05070f")
+
+
+def curtain_shade(k, arg=""):
+    """The outline of a tall thin figure on a closed curtain (upright, faces +y, 8 high). "@up": one hand raised, "@knock"."""
+    for i, (size, loc, rot) in enumerate((((0.72, 0.03, 3.6), (-0.45, 0, 1.8), 0), ((0.72, 0.03, 3.6), (0.45, 0, 1.8), 0),
+                                          ((1.75, 0.03, 2.9), (0, 0, 4.9), 0), ((2.3, 0.03, 0.5), (0, 0, 6.2), 0), ((0.5, 0.03, 0.5), (0, 0, 6.6), 0),
+                                          ((1.25, 0.03, 1.45), (0, 0, 7.4), 0), ((0.5, 0.03, 3.9), (-1.35, 0, 4.4), 6))):
+        _shade_part(k, size, (loc[0], i * 0.003, loc[2]), rot)
+    if arg:
+        up = 1.0 if arg == "up" else 0.55
+        _shade_part(k, (0.5, 0.03, 2.1), (1.55, 0.024, 5.6), 24)
+        _shade_part(k, (0.46, 0.03, 2.2), (1.95 - 0.15 * (1 - up), 0.027, 7.1 - 0.35 * (1 - up)), -4 if arg == "up" else -26)
+        x, z = (1.9, 8.25) if arg == "up" else (1.45, 7.8)
+        for j in range(4):
+            _shade_part(k, (0.13, 0.03, 0.85), (x - 0.27 + 0.18 * j, 0.03 + j * 0.002, z + 0.2), -12 + 8 * j)
+    else:
+        _shade_part(k, (0.5, 0.03, 3.9), (1.35, 0.024, 4.4), -6)
+
+
+def pale_hand(k):
+    """Long pale fingers curling around a curtain's edge from behind: the edge is x 0, the fingers lie over -x (front +y)."""
+    skin, joint, nail = "#d5dde0", "#b9c4c9", "#4a4f5c"
+    for i, (z, L) in enumerate(((0.0, 1.5), (0.42, 1.85), (0.84, 1.75), (1.26, 1.35))):
+        k.box((L * 0.55, 0.26, 0.3), (0.12 - L * 0.27, 0.42, z), skin, rough=0.7, bevel=0.1)
+        k.sphere(0.19, (0.12 - L * 0.55, 0.44, z), joint, rough=0.7)
+        k.box((L * 0.5, 0.22, 0.25), (0.12 - L * 0.78, 0.4, z - 0.06), skin, rot=(0, -9, 0), rough=0.7, bevel=0.09)
+        k.box((0.2, 0.06, 0.16), (0.12 - L * 1.02, 0.52, z - 0.1), nail, rot=(0, -9, 0), rough=0.4, bevel=0.02)
+    k.box((0.5, 0.7, 1.7), (0.3, 0.1, 0.62), skin, rough=0.7, bevel=0.14)
+    k.box((0.6, 2.6, 0.75), (0.42, -1.4, 0.5), skin, rough=0.7, bevel=0.16)
+
+
+def snowfall(k):
+    """Snowflakes, 30 x 20 studs, repeating every 12 studs: move z from 12 to 0 in a loop (front of the house: y -4..16)."""
+    r = random.Random(9)
+    bm = bmesh.new()
+    for _ in range(210):
+        x, y, z, s = r.uniform(-15, 15), r.uniform(-4, 9), r.uniform(0, 12), r.uniform(0.09, 0.2)
+        for j in range(-1, 3):
+            m = bmesh.ops.create_cube(bm, size=1.0)["verts"]
+            bmesh.ops.scale(bm, vec=(s, s, s), verts=m)
+            bmesh.ops.translate(bm, vec=(x, y, z + 12 * j), verts=m)
+    k._ob(bm, "#f4f8ff", (0, 0, 0), (0, 0, 0), 0.6, 0.5, 0.0, False).visible_shadow = False
+
+
+def moving_box(k):
+    """A closed cardboard box with tape."""
+    k.box((2.2, 1.9, 1.8), (0, 0, 0.9), "#c08c50", rough=0.9, bevel=0.05)
+    k.box((2.24, 0.4, 1.84), (0, 0, 0.92), "#e2c48c", rough=0.6, bevel=0.0)
+    k.box((0.9, 0.04, 0.5), (0.35, 0.96, 0.6), "#f4efe2", rough=0.8, bevel=0)
+
+
+def blanket_on(k):
+    """A thick blanket over somebody lying in the window_room bed (put it at [-8.6, -0.9, 2.65])."""
+    k.box((5.4, 6.6, 1.3), (0, 0, 0.65), "#3f6fc0", rough=0.95, bevel=0.35)
+    k.box((2.7, 6.2, 0.8), (0, -0.1, 1.15), "#4a7bd0", rough=0.95, bevel=0.32)
+    k.box((5.5, 0.8, 1.45), (0, -3.0, 0.75), "#dfe8fa", rough=0.95, bevel=0.3)
+
+
+def sunbeam(k):
+    """Morning sun through a crack between curtains (back wall): a bright strip in the gap and one along the floor."""
+    k.box((0.7, 0.05, 6.2), (0, 0, 5.4), "#fff3c4", emit=1.3, bevel=0)
+    ob = k.box((0.9, 9.0, 0.03), (0, 5.2, 0.12), "#ffe08a", emit=0.7, bevel=0)
+    ob.visible_shadow = False
+    _light(k, (0, 3.0, 5.0), "#ffd98a", 170.0, 0.6)
+
+
+def bed_clock(k, arg=""):
+    """A nightstand with a red digital alarm clock: "bed_clock@11:55"."""
+    k.box((2.4, 1.8, 2.6), (0, 0, 1.3), "#7a4a2a", rough=0.6)
+    k.box((2.0, 0.1, 0.9), (0, 0.92, 1.8), "#8c5733", rough=0.6)
+    k.sphere(0.13, (0, 1.0, 1.8), "#e0b04a", rough=0.3)
+    k.box((2.1, 0.9, 1.15), (0, 0.1, 3.2), "#1b2030", rough=0.4, bevel=0.12)
+    k.box((1.85, 0.05, 0.85), (0, 0.56, 3.2), "#090b12", rough=0.4, bevel=0)
+    _kit_text(k, arg or "2:00", (0, 0.6, 3.2), 0.78, "#ff3b30", emit=3.0)
+
+
+def road_sign(k, arg=""):
+    """A green road sign on two posts: "road_sign@MOM|300_KM"."""
+    for x in (-2.4, 2.4):
+        k.cyl(0.16, 9.0, (x, -0.2, 4.5), "#9aa3ad", sides=10, bevel=0)
+    k.box((7.0, 0.2, 3.8), (0, 0, 7.6), "#f4f7f2", rough=0.5)
+    k.box((6.7, 0.1, 3.5), (0, 0.1, 7.6), "#17714a", rough=0.5, bevel=0)
+    lines = [s for s in arg.split("|") if s]
+    for i, s in enumerate(lines):
+        _kit_text(k, s.replace("_", " "), (0, 0.18, 7.6 + 1.5 * ((len(lines) - 1) / 2 - i)), 1.35, "#ffffff", emit=0.5)
+
+
+def church_tower(k):
+    """A stone church tower, 34 high, with a clock at midnight and an open belfry (hang "church_bell" at z 23)."""
+    st, dk = "#8d93a6", "#6a7084"
+    k.box((10, 10, 21), (0, 0, 10.5), st, rough=0.9, bevel=0.1)
+    k.box((11, 11, 0.8), (0, 0, 21.2), dk, rough=0.9)
+    for x in (-4.2, 4.2):
+        for y in (-4.2, 4.2):
+            k.box((1.6, 1.6, 7), (x, y, 25), st, rough=0.9)
+    k.box((11, 11, 0.8), (0, 0, 28.7), dk, rough=0.9)
+    k.cyl(7.6, 7.5, (0, 0, 32.8), "#39415c", r2=0.0, sides=4, rot=(0, 0, 45), bevel=0)
+    k.box((3.2, 0.3, 6), (0, 5.0, 3), "#4a2c17", rough=0.7)
+    k.cyl(3.2, 0.4, (0, 5.1, 16), "#39415c", rot=(90, 0, 0), sides=32)
+    k.cyl(2.8, 0.2, (0, 5.3, 16), "#ffeec2", rot=(90, 0, 0), sides=32, emit=1.1)
+    for i in range(12):
+        a = math.radians(i * 30)
+        k.box((0.22, 0.1, 0.55), (math.sin(a) * 2.35, 5.45, 16 + math.cos(a) * 2.35), "#1f2937", rot=(0, i * 30, 0), bevel=0.0)
+    k.box((0.34, 0.1, 1.5), (0.06, 5.5, 16.7), "#111111", bevel=0.0)
+    k.box((0.2, 0.1, 2.2), (-0.04, 5.56, 17.0), "#111111", bevel=0.0)
+    _light(k, (0, 3.4, 27.0), "#ffd28a", 2600.0, 1.0)
+
+
+def church_bell(k):
+    """The bell: hangs down from its origin (swing it with the pitch of a path)."""
+    k.cyl(0.25, 1.0, (0, 0, -0.4), "#6b452b", sides=10)
+    k.cyl(2.1, 2.6, (0, 0, -2.2), "#d9a43a", r2=1.1, sides=24, rough=0.3)
+    k.cyl(2.4, 0.4, (0, 0, -3.6), "#c08a28", sides=24, rough=0.3)
+    k.sphere(0.45, (0, 0, -4.0), "#5a4320")
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -1148,13 +1275,14 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "bush firewood tent rain egg egg_cracked egg_shells potato rock pancakes pet_fence show_stage lightning flash family_photo family_photo_extra wall_clock cold_light "
     "ground_shadow ground_shadow_leo wall_shadow wall_shadow_eyes flashlight flashlight_off backpack_light backpack_light_off backpack lead_shoe lead_shoes "
     "street_lamp street_lamp_off doorway counter sleeve_glow milk_glass veggies siren_pole siren_pole_on "
-    "mirror_big mirror_covered blanket_floor board paper pencil").split()}
+    "mirror_big mirror_covered blanket_floor board paper pencil "
+    "curtain curtain_shade pale_hand snowfall moving_box blanket_on sunbeam bed_clock road_sign church_tower church_bell").split()}
 
 
 def build(name, parent=None):
     name, _, arg = name.partition("@")
     k = Kit("prop_" + name)
-    BUILDERS[name](k, arg) if arg and name in ("counter", "board", "paper", "mirror_big") else BUILDERS[name](k)
+    BUILDERS[name](k, arg) if arg and name in ("counter", "board", "paper", "mirror_big", "curtain", "curtain_shade", "bed_clock", "road_sign") else BUILDERS[name](k)
     if parent is not None:
         k.root.parent = parent
     return k.root

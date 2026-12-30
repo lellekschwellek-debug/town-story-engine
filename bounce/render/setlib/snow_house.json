@@ -1,0 +1,15 @@
+{
+ "use": "front of a house in the snow, window and front door, snowstorm, winter morning",
+ "look": "snow_night",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -14,
+  -4,
+  14,
+  9
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}

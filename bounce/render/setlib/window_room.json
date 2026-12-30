@@ -1,0 +1,15 @@
+{
+ "use": "bedroom with a big window and curtains, knocking at the window at night, alone in bed",
+ "look": "horror_room",
+ "surface": "wood",
+ "ambience": null,
+ "stage": [
+  -11,
+  -6,
+  11,
+  8
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}
