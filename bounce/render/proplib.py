@@ -1266,6 +1266,226 @@ def church_bell(k):
     k.sphere(0.45, (0, 0, -4.0), "#5a4320")
 
 
+# ---- the level kit ("The Secret LEVEL", 2026-12-30): level tags, status windows, magic, guild gear, the portal
+_GLOW = {"blue": ("#5cc8ff", "#0c2a4a", "#d8f2ff"), "gold": ("#ffc93c", "#17120a", "#ffe9a8"), "red": ("#ff4438", "#2a0808", "#ffd6d0")}
+
+
+def _fit(ob, w, h):
+    """Shrink a text object until it fits w x h."""
+    bpy.context.view_layer.update()
+    d = ob.dimensions
+    f = min(1.0, w / max(d.x, 1e-3), h / max(d.y, 1e-3))
+    ob.scale = (ob.scale[0] * f, ob.scale[1] * f, 1)
+
+
+def level_tag(k, arg=""):
+    """Worn: the floating level sign above a head, always turned to the camera: "level_tag@Lv.1", "level_tag@Lv.25|gold"."""
+    txt, _, col = (arg or "Lv.1").partition("|")
+    glow, dark, light = _GLOW[col or "blue"]
+    cam = bpy.context.scene.camera
+    piv = bpy.data.objects.new("level_tag_face", None)
+    bpy.context.scene.collection.objects.link(piv)
+    piv.parent = k.root
+    piv.location = (0, 0, 6.95)
+    if cam:
+        c = piv.constraints.new("COPY_ROTATION")
+        c.target = cam
+    parts = [k.box((2.7, 1.12, 0.05), (0, 0, 0), glow, emit=1.6, bevel=0), k.box((2.5, 0.92, 0.05), (0, 0, 0.03), dark, emit=0.25, bevel=0)]
+    t = _kit_text(k, txt.replace("_", " "), (0, 0, 0.08), 0.95, light, rot=(0, 0, 0), emit=2.2)
+    _fit(t, 2.2, 0.62)
+    for o in parts + [t]:
+        o.parent = piv
+        o.visible_shadow = False
+
+
+def sys_window(k, arg=""):
+    """A floating status window (front +y, 6.4 x 4.2): "sys_window@gold|TITLE|LINE|LINE" (blue = everyone, gold = the secret system, red)."""
+    col, *lines = (arg or "blue|STATUS").split("|")
+    glow, dark, light = _GLOW[col]
+    obs = [k.box((6.4, 0.06, 4.2), (0, 0, 2.1), glow, emit=1.5, bevel=0), k.box((6.16, 0.06, 3.96), (0, 0.03, 2.1), dark, emit=0.35, bevel=0)]
+    for sx in (-1, 1):                                                                 # corner brackets
+        for z in (0.05, 4.15):
+            obs.append(k.box((1.1, 0.1, 0.16), (sx * 2.75, 0.05, z), light, emit=2.0, bevel=0))
+            obs.append(k.box((0.16, 0.1, 0.9), (sx * 3.2, 0.05, z + (0.37 if z < 2 else -0.37)), light, emit=2.0, bevel=0))
+    head = lines[0] if lines else ""
+    body = lines[1:]
+    if body:
+        obs.append(k.box((5.7, 0.05, 0.05), (0, 0.08, 3.08), glow, emit=2.0, bevel=0))
+    t = _kit_text(k, head.replace("_", " "), (0, 0.1, 3.55 if body else 2.1), 0.8 if body else 1.2 if len(head) > 2 else 3.4, glow, emit=2.4)
+    _fit(t, 5.6, 0.62 if body else 1.3 if len(head) > 2 else 2.8)
+    obs.append(t)
+    n = len(body)
+    for i, s in enumerate(body):
+        step = min(1.0, 2.7 / n)
+        t = _kit_text(k, s.replace("_", " "), (0, 0.1, 1.58 + step * ((n - 1) / 2 - i)), 1.0 if n > 1 else 2.6, light, emit=2.0)
+        _fit(t, 5.3, 0.62 * step + 0.06 if n > 1 else 1.7)
+        obs.append(t)
+    for o in obs:
+        o.visible_shadow = False
+    _light(k, (0, 1.6, 2.0), glow, 60.0 if col != "gold" else 130.0, 0.8)
+
+
+def fireball(k):
+    """A burning ball of fire magic (hand or thrown)."""
+    for (r, c, e) in ((0.62, "#ff7a1a", 3.0), (0.4, "#ffe27a", 6.0)):
+        k.sphere(r, (0, 0, 0.6), c, emit=e).visible_shadow = False
+    for i in range(7):
+        a = i * 0.9
+        k.cyl(0.24, 0.8, (0.42 * math.cos(a), 0.42 * math.sin(a), 0.95), "#ff5a14", rot=(12 * math.sin(a), 12 * math.cos(a), 0), r2=0.0, sides=6, emit=3.0, bevel=0).visible_shadow = False
+    _light(k, (0, 0, 0.8), "#ff8a3a", 120.0, 0.5)
+
+
+def armor(k, arg=""):
+    """Worn on the torso: a shining breastplate with gold trim, shoulder plates and a cape. "armor@#7a1fa2" = cape colour."""
+    st, gd = "#c9d3df", "#f2c14e"
+    k.box((2.14, 1.16, 1.75), (0, 0, 0.14), st, rough=0.16, bevel=0.1)
+    k.box((2.2, 1.22, 0.24), (0, 0, -0.8), gd, rough=0.25, bevel=0.05)
+    k.box((0.2, 1.24, 1.5), (0, 0.0, 0.2), gd, rough=0.25, bevel=0.03)
+    k.box((1.5, 0.1, 0.2), (0, 0.6, 0.62), gd, rough=0.25, bevel=0.03)
+    k.sphere(0.24, (0, 0.62, 0.2), "#4cc9ff", emit=1.5)
+    for sx in (-1, 1):
+        k.box((1.0, 1.35, 0.4), (sx * 1.42, 0, 1.08), st, rot=(0, sx * 10, 0), rough=0.16, bevel=0.1)
+        k.box((1.04, 1.4, 0.14), (sx * 1.45, 0, 0.92), gd, rot=(0, sx * 10, 0), rough=0.25, bevel=0.04)
+    k.box((2.1, 0.12, 3.6), (0, -0.72, -0.8), arg or "#c0392b", rot=(-5, 0, 0), rough=0.9, bevel=0.03)
+
+
+def sword(k, arg=""):
+    """A knight's sword (hand); "sword@gold" glows (secret weapon)."""
+    gold = arg == "gold"
+    k.box((0.2, 0.75, 0.2), (0, -0.4, 0.1), "#5b3a1e", bevel=0.05)
+    k.box((1.1, 0.2, 0.26), (0, 0.02, 0.1), "#f2c14e", rough=0.3, bevel=0.05)
+    k.box((0.36, 2.9, 0.1), (0, 1.55, 0.1), "#ffd75a" if gold else "#dfe7ef", rough=0.15, emit=2.4 if gold else 0.0, bevel=0.03)
+    k.box((0.25, 0.4, 0.09), (0, 3.05, 0.1), "#ffd75a" if gold else "#dfe7ef", rot=(0, 0, 45), rough=0.15, emit=2.4 if gold else 0.0, bevel=0.02)
+    if gold:
+        _light(k, (0, 1.5, 0.3), "#ffcf5a", 60.0, 0.4)
+
+
+def broom(k):
+    k.cyl(0.09, 4.4, (0, 0, 2.9), "#a8743f", sides=8, bevel=0)
+    k.box((1.2, 0.5, 0.3), (0, 0, 0.85), "#8a5a34", bevel=0.05)
+    for i in range(6):
+        k.box((0.17, 0.4, 0.8), (-0.5 + 0.2 * i, 0, 0.4), "#e0b85a", rot=(0, (i - 2.5) * 4, 0), rough=0.95, bevel=0.02)
+
+
+def trash_bag(k):
+    k.sphere(1.0, (0, 0, 0.8), "#23262f", scale=(1.1, 1.0, 0.85), rough=0.35)
+    k.cyl(0.3, 0.45, (0, 0, 1.75), "#23262f", r2=0.42, sides=9, rough=0.35)
+
+
+def core_broken(k):
+    """A magic core, cracked in two and gone dark (floats)."""
+    for sx in (-1, 1):
+        k.cyl(1.1, 1.5, (sx * 0.42, 0, 2.6), "#3d6f94", rot=(0, sx * 9, 0), r2=0.0, sides=6, rough=0.2, emit=0.12, bevel=0)
+        k.cyl(1.1, 1.5, (sx * 0.42, 0, 1.1), "#325c7c", rot=(180, -sx * 9, 0), r2=0.0, sides=6, rough=0.2, emit=0.12, bevel=0)
+    for (x, z, r, L) in ((0.0, 2.9, 14, 0.9), (0.08, 2.2, -22, 0.8), (-0.06, 1.5, 18, 0.9), (0.05, 0.9, -14, 0.7)):
+        k.box((0.12, 2.0, L), (x, 0.0, z), "#0b0d14", rot=(0, r, 0), bevel=0)
+        k.box((0.06, 2.1, L), (x, 0.02, z), "#ff5a48", rot=(0, r, 0), emit=2.4, bevel=0)
+    for (x, z, a) in ((-1.7, 1.0, 20), (1.75, 1.4, 50), (1.5, 3.2, 10), (-1.5, 3.0, 70)):
+        k.box((0.3, 0.3, 0.4), (x, 0.1, z), "#3d6f94", rot=(a, a, 0), rough=0.2, emit=0.15)
+
+
+def tv_big(k, arg=""):
+    """A big flat TV on a low board; the screen is a hole (x -3.6..3.6, z 1.3..6.7): real characters stand 1.6 studs behind it."""
+    for x in (-3.85, 3.85):
+        k.box((0.5, 0.5, 6.0), (x, 0, 4.0), "#14161d", rough=0.3, bevel=0.06)
+    for z in (1.15, 6.85):
+        k.box((8.2, 0.5, 0.5), (0, 0, z), "#14161d", rough=0.3, bevel=0.06)
+    k.box((9.4, 2.0, 0.9), (0, 0.1, 0.45), "#7a4a2a", rough=0.6)
+    k.box((10.6, 0.1, 9.0), (0, -4.2, 4.5), "#2f6fd6", emit=0.55, bevel=0)
+    for x in (-5.0, 5.0):
+        k.box((0.1, 4.2, 9.0), (x, -2.1, 4.5), "#1d3f88", emit=0.3, bevel=0)
+    for i in range(9):
+        k.box((0.35, 0.05, 11), (0, -4.1 + i * 0.004, 3.6), "#5f9cf5", rot=(0, i * 20, 0), emit=0.7, bevel=0)
+    k.box((7.2, 0.08, 1.0), (0, 0.05, 1.95), "#c81e2b", emit=0.7, bevel=0)
+    t = _kit_text(k, (arg or "HEROES LIVE").replace("_", " "), (0, 0.12, 1.95), 0.8, "#ffffff", emit=1.4)
+    _fit(t, 6.4, 0.6)
+    _light(k, (0, -0.9, 6.2), "#dbe8ff", 160.0, 0.8)
+
+
+def guild_gate(k, arg=""):
+    """A guild's gate across a street: two stone pillars, banners and a golden sign ("guild_gate@DRAGON_GUILD")."""
+    for sx in (-1, 1):
+        k.box((2.0, 2.0, 11), (sx * 8.4, 0, 5.5), "#8d93a6", rough=0.9, bevel=0.12)
+        k.box((2.6, 2.6, 0.8), (sx * 8.4, 0, 11.2), "#6a7084", rough=0.9, bevel=0.1)
+        k.box((1.7, 0.12, 5.4), (sx * 8.4, 1.1, 7.2), "#7a1fa2", rough=0.9, bevel=0)
+        k.box((0.9, 0.14, 0.9), (sx * 8.4, 1.14, 8.2), "#f2c14e", rot=(0, 45, 0), rough=0.4, bevel=0)
+    k.box((14.8, 1.0, 2.6), (0, 0, 11.4), "#4a2c17", rough=0.7, bevel=0.1)
+    k.box((14.0, 0.1, 2.0), (0, 0.52, 11.4), "#2a1a10", rough=0.8, bevel=0)
+    t = _kit_text(k, (arg or "HERO GUILD").replace("_", " "), (0, 0.62, 11.4), 1.6, "#ffcf4a", emit=0.9)
+    _fit(t, 13.0, 1.35)
+
+
+def skyline(k, arg=""):
+    """Skyscrapers in the distance, 150 wide and up to 62 high, windows lit ("skyline@red" for the red sky)."""
+    r = random.Random(4)
+    body = ("#3a1620", "#4a1c28", "#331019") if arg == "red" else ("#5f7ba6", "#7189b3", "#506a96")
+    lit = "#ff9a6a" if arg == "red" else "#cfe6ff"
+    bm = bmesh.new()
+    for i in range(17):
+        x, y, w, h = -76 + i * 9.5 + r.uniform(-1.5, 1.5), r.uniform(-9, 6), r.uniform(7, 10), r.uniform(26, 60)
+        k.box((w, w, h), (x, y, h / 2), body[i % 3], rough=0.6, bevel=0)
+        if i % 3 == 0:
+            k.cyl(0.25, 9, (x, y, h + 4), body[2], sides=6, bevel=0)
+        for z in range(6, int(h) - 2, 4):
+            for j in range(3):
+                if r.random() < 0.75:
+                    m = bmesh.ops.create_cube(bm, size=1.0)["verts"]
+                    bmesh.ops.scale(bm, vec=(w * 0.2, 0.1, 1.9), verts=m)
+                    bmesh.ops.translate(bm, vec=(x + (j - 1) * w * 0.3, y + w / 2 + 0.06, z), verts=m)
+    k._ob(bm, lit, (0, 0, 0), (0, 0, 0), 0.4, 0.8, 0.0, False)
+
+
+def level_steps(k):
+    """Four winner steps, each labelled with a level: people stand on top at z 1, 2.6, 4.2, 5.8 (x 5.4, 1.8, -1.8, -5.4; low = left)."""
+    for i, (nm, c) in enumerate((("Lv.1", "#6b7280"), ("Lv.10", "#3b82c4"), ("Lv.50", "#7a4fd0"), ("Lv.100", "#f2b632"))):
+        h, x = 1.0 + 1.6 * i, 5.4 - 3.6 * i
+        k.box((3.55, 3.4, h), (x, 0, h / 2), c, rough=0.5, bevel=0.08)
+        t = _kit_text(k, nm, (x, 1.74, h - 0.5), 0.8, "#ffffff", emit=0.8)
+        _fit(t, 2.9, 0.55)
+
+
+def aura(k):
+    """Worn on the root: golden power rising around somebody (rings, sparks, light)."""
+    for (z, R) in ((0.12, 2.1), (1.7, 1.95), (3.4, 1.75)):
+        k.torus(R, 0.05, (0, 0, z), "#ffcf4a", emit=4.0).visible_shadow = False
+    r = random.Random(2)
+    for i in range(22):
+        a, R = r.uniform(0, 6.28), r.uniform(1.6, 2.5)
+        k.box((0.1, 0.1, r.uniform(0.4, 1.3)), (R * math.cos(a), R * math.sin(a), r.uniform(0.3, 6.0)), "#ffe08a", emit=5.0, bevel=0).visible_shadow = False
+    _light(k, (0, 1.9, 3.0), "#ffc24a", 190.0, 0.8)
+
+
+def bruise(k):
+    """Worn on an arm: two purple bruises and a plaster (front and outside)."""
+    for (x, y, z, r) in ((0.1, 0.52, 0.1, 0.24), (-0.2, 0.52, -0.55, 0.17)):
+        k.sphere(r, (x, y, z), "#7a4a9a", scale=(1.25, 0.12, 1), rough=0.8)
+        k.sphere(r * 0.55, (x, y + 0.02, z), "#4f2d6e", scale=(1.25, 0.12, 1), rough=0.8)
+    k.box((0.62, 0.04, 0.2), (0.05, 0.53, 0.5), "#f0d0a4", rot=(0, 28, 0), bevel=0.02)
+
+
+def shockwave(k):
+    """A ring of pressed air (faces +y, radius 1): grow it with the scale value of a path."""
+    for (R, r, c, e) in ((1.0, 0.045, "#ffffff", 4.0), (0.84, 0.025, "#ffe08a", 3.0), (0.68, 0.014, "#ffffff", 2.0)):
+        k.torus(R, r, (0, 0, 0), c, rot=(90, 0, 0), seg=48, ring=6, emit=e).visible_shadow = False
+
+
+def portal(k):
+    """The S-rank portal in the sky (faces +y, radius 10): black heart, red spiral arms, a burning rim. Grow it with a path scale."""
+    k.cyl(9.6, 0.2, (0, -0.4, 0), "#14020a", rot=(90, 0, 0), sides=48, emit=0.2, bevel=0)
+    k.torus(10.0, 0.75, (0, 0, 0), "#ff2a1e", rot=(90, 0, 0), seg=56, emit=4.0)
+    k.torus(10.9, 0.25, (0, 0.1, 0), "#ff9a3c", rot=(90, 0, 0), seg=56, emit=4.0)
+    for j in range(5):
+        for i in range(13):
+            a, R = j * 1.2566 + i * 0.24, 9.2 - i * 0.68
+            c = ("#ff3a2a", "#c2123a", "#7a0f5a")[min(2, i // 5)]
+            k.sphere(0.95 - i * 0.05, (R * math.cos(a), -0.15 + i * 0.01, R * math.sin(a)), c, scale=(1.35, 0.16, 1.0), emit=2.6)
+    r = random.Random(5)
+    for i in range(16):
+        a, R = i * 0.3927, r.uniform(12.0, 15.5)
+        k.box((0.3, 0.1, r.uniform(2, 5)), (R * math.cos(a), 0, R * math.sin(a)), "#ff6a4a", rot=(0, 90 - math.degrees(a) + r.uniform(-25, 25), 0), emit=4.0, bevel=0)
+    _light(k, (0, 7, 0), "#ff3a2a", 9000.0, 4.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -1276,13 +1496,15 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "ground_shadow ground_shadow_leo wall_shadow wall_shadow_eyes flashlight flashlight_off backpack_light backpack_light_off backpack lead_shoe lead_shoes "
     "street_lamp street_lamp_off doorway counter sleeve_glow milk_glass veggies siren_pole siren_pole_on "
     "mirror_big mirror_covered blanket_floor board paper pencil "
-    "curtain curtain_shade pale_hand snowfall moving_box blanket_on sunbeam bed_clock road_sign church_tower church_bell").split()}
+    "curtain curtain_shade pale_hand snowfall moving_box blanket_on sunbeam bed_clock road_sign church_tower church_bell "
+    "level_tag sys_window fireball armor sword broom trash_bag core_broken tv_big guild_gate skyline level_steps aura bruise shockwave portal").split()}
 
 
 def build(name, parent=None):
     name, _, arg = name.partition("@")
     k = Kit("prop_" + name)
-    BUILDERS[name](k, arg) if arg and name in ("counter", "board", "paper", "mirror_big", "curtain", "curtain_shade", "bed_clock", "road_sign") else BUILDERS[name](k)
+    BUILDERS[name](k, arg) if arg and name in ("counter", "board", "paper", "mirror_big", "curtain", "curtain_shade", "bed_clock", "road_sign",
+                                                    "level_tag", "sys_window", "armor", "sword", "tv_big", "guild_gate", "skyline") else BUILDERS[name](k)
     if parent is not None:
         k.root.parent = parent
     return k.root

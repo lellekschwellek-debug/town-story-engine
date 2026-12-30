@@ -137,6 +137,12 @@ LOOKS["storm"] = dict(LOOKS["day"], exposure=0.1, sat=1.0,                # a th
     ambient=dict(color="#7f8fc0", strength=0.62),
     sky=[(0.0, "#6c7a96"), (0.2, "#4d5a78"), (0.6, "#333e5a"), (1.0, "#20283e")],
     clouds=[(0.4, "#5a6785"), (0.75, "#8a96b2")])
+LOOKS["blood_sky"] = dict(LOOKS["shadow_dusk"], exposure=0.25, sat=1.15,                 # the sky over the town turns blood red
+    haze=dict(color="#8a1420", start=45.0, scale=130.0, max=0.75),
+    sun=dict(energy=2.4, elev=38.0, az=35.0, color="#ff8f78", angle=6.0, shadow=False),
+    ambient=dict(color="#d0606a", strength=0.6),
+    sky=[(0.0, "#ff5a3a"), (0.12, "#e0202a"), (0.4, "#a00c1e"), (1.0, "#4a0412")],
+    clouds=[(0.45, "#6a0a18"), (0.75, "#ff5a48")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

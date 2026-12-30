@@ -441,6 +441,19 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **A whole mirrored world:** flip the raw frames left-right before the captions are drawn.
 - **Example:** `scripts/blink_first.plan.json`.
 
+### Level kit (game levels, status windows, portals; from "The Secret LEVEL")
+- `level_tag@Lv.1[|gold|red]`: worn on the body (`wear`), floats above the head and always faces the camera. Everyone
+  wears blue; gold is only for the hero's secret system.
+- `sys_window@gold|TITLE|LINE|LINE` (or `blue`, `red`; `_` = space): 6.4 x 4.2, front +y. One short line is drawn big.
+  A shot on one box is framed by its HEIGHT only: for a window use a `frames` box about 6.4 tall (11.4 for window + person).
+- `aura`, `bruise`, `armor[@#cape]` (worn), `sword[@gold]`, `fireball`, `broom` (held), `trash_bag`, `core_broken`,
+  `guild_gate@TEXT`, `level_steps`, `skyline[@red]` (skyscrapers behind the houses, y about -128).
+- `tv_big@TEXT`: a hollow TV; put real characters 1.6 studs behind it.
+- `shockwave` and `portal`: let them grow with the 7th `path` value (scale).
+- Creatures `slime[:#color]` and `demon[:reach]` (8 studs tall at scale 1; 3.2-3.6 for a town-sized boss).
+- Look `blood_sky`, set `back_alley`, face `power` (golden eyes), verb `pushups`.
+- Shot option `"shake": ["w4", 9.0, 0.03]`: the ground shakes. Sounds `rumble`, `air_raid`, and `ding` for each window.
+
 ## 4. Render
 
 ```

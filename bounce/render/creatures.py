@@ -20,7 +20,7 @@ import math
 import pets
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "deer", "eyes") + pets.STYLES
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "deer", "eyes", "slime", "demon") + pets.STYLES
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -265,6 +265,61 @@ def eyes(k):
         k.sphere(0.25, (sx * 0.38, 0, 0.3), "#fff3b0", scale=(1, 0.5, 1), emit=8.0)
 
 
+def slime(k, col="#58d06a"):
+    """A small jelly monster with an angry face (2 studs)."""
+    k.sphere(1.15, (0, 0, 0.85), col, scale=(1.15, 1.05, 0.82), rough=0.12, emit=0.12)
+    k.cyl(1.5, 0.3, (0, 0, 0.15), col, r2=1.2, rough=0.12, emit=0.12, bevel=0.05)
+    k.sphere(0.25, (-0.5, 0.75, 1.35), "#ffffff", rough=0.1, emit=0.5)
+    for sx in (-1, 1):
+        k.sphere(0.2, (sx * 0.42, 1.05, 0.95), "#101418", scale=(1, 0.5, 1.3), rough=0.3)
+        k.box((0.55, 0.14, 0.13), (sx * 0.42, 1.1, 1.3), "#101418", rot=(0, -sx * 24, 0), bevel=0.03)
+    k.box((0.7, 0.12, 0.2), (0, 1.2, 0.5), "#101418", bevel=0.04)
+
+
+def demon(k, pose="down"):
+    """The S-rank boss: black armour plates with lava cracks, huge horns, bat wings, claws. 8 tall at scale 1. "demon:reach"."""
+    import bpy
+    blk, dk, lava, bone = "#1f1a26", "#35293c", "#ff4a1a", "#e8dcc0"
+    for sx in (-1, 1):
+        k.box((1.2, 1.3, 2.5), (sx * 0.85, -0.1, 1.3), blk, rough=0.6, bevel=0.12)
+        k.box((1.5, 2.0, 0.6), (sx * 0.85, 0.2, 0.3), dk, rough=0.6, bevel=0.12)
+        k.box((0.1, 0.12, 1.4), (sx * 0.85, 0.56, 1.4), lava, rot=(0, sx * 14, 0), emit=5.0, bevel=0)
+        for j in (-0.45, 0, 0.45):
+            k.cyl(0.18, 0.7, (sx * 0.85 + j, 1.4, 0.25), bone, rot=(-90, 0, 0), r2=0.0, sides=6, bevel=0)
+    k.box((2.6, 1.5, 0.9), (0, -0.1, 2.9), dk, rough=0.6, bevel=0.15)
+    k.box((3.9, 2.0, 2.8), (0, 0.1, 4.7), blk, rot=(6, 0, 0), rough=0.6, bevel=0.2)
+    k.box((1.5, 0.3, 1.2), (0, 1.1, 5.0), dk, rot=(6, 45, 0), rough=0.6, bevel=0.1)
+    k.sphere(0.5, (0, 1.32, 5.0), lava, scale=(1, 0.5, 1), emit=7.0)
+    for (x, z, r) in ((-1.2, 5.3, 35), (1.2, 5.3, -35), (-1.0, 4.2, -30), (1.0, 4.2, 30), (0, 3.8, 0)):
+        k.box((0.12, 0.14, 1.0), (x, 1.12, z), lava, rot=(6, r, 0), emit=5.0, bevel=0)
+    k.box((1.9, 1.8, 1.7), (0, 0.6, 7.0), dk, rough=0.6, bevel=0.18)
+    k.box((1.5, 0.5, 0.75), (0, 1.45, 6.4), blk, rough=0.6, bevel=0.08)
+    for i in range(5):
+        k.cyl(0.13, 0.42, (-0.5 + 0.25 * i, 1.72, 6.62), bone, rot=(180, 0, 0), r2=0.0, sides=6, bevel=0)
+    for sx in (-1, 1):
+        k.box((0.62, 0.14, 0.24), (sx * 0.48, 1.52, 7.15), "#ff2a1a", rot=(0, sx * 18, 0), emit=10.0, bevel=0.02)
+        k.box((0.9, 0.3, 0.25), (sx * 0.5, 1.5, 7.45), blk, rot=(0, sx * 18, 0), rough=0.6, bevel=0.05)
+        for (x, z, L, r, a) in ((1.25, 7.9, 1.3, 0.36, 50), (1.85, 8.8, 1.4, 0.27, 12), (1.8, 9.8, 1.2, 0.17, -20)):          # horns
+            k.cyl(r, L, (sx * x, 0.4, z), bone, rot=(0, sx * a, 0), r2=r * 0.6, sides=8, rough=0.7, bevel=0)
+        k.cyl(0.6, 1.5, (sx * 2.0, 0, 6.6), bone, rot=(0, sx * 35, 0), r2=0.0, sides=6, bevel=0)                             # shoulder spike
+        for (L, a, z) in ((5.6, 38, 7.4), (5.0, 66, 6.2), (4.0, 96, 5.0)):                                                     # wings
+            r = math.radians(a)
+            k.box((0.26, 0.26, L), (sx * (1.2 + math.sin(r) * L / 2), -1.3, z - 1.2 + math.cos(r) * L / 2), blk, rot=(0, sx * a, 0), rough=0.6, bevel=0.05)
+            k.box((1.9, 0.08, L * 0.86), (sx * (1.5 + math.sin(r) * L / 2), -1.36, z - 2.0 + math.cos(r) * L / 2), "#7a1626", rot=(0, sx * a, 0), rough=0.8, emit=0.25, bevel=0)
+        piv = bpy.data.objects.new("demon_arm", None)
+        bpy.context.scene.collection.objects.link(piv)
+        piv.parent = k.root
+        piv.location = (sx * 2.4, 0.2, 5.8)
+        parts = [k.box((1.1, 1.1, 2.4), (0, 0, -1.1), blk, rough=0.6, bevel=0.12), k.box((1.25, 1.25, 2.3), (0, 0.05, -3.2), dk, rough=0.6, bevel=0.12),
+                 k.box((1.5, 1.3, 1.0), (0, 0.1, -4.7), blk, rough=0.6, bevel=0.12), k.box((0.12, 0.12, 1.5), (0.1, 0.68, -3.2), lava, rot=(0, 16, 0), emit=5.0, bevel=0)]
+        parts += [k.cyl(0.2, 1.1, (j, 0.3, -5.6), bone, rot=(180, 0, 0), r2=0.0, sides=6, bevel=0) for j in (-0.5, 0, 0.5)]
+        for o in parts:
+            loc = o.location.copy()
+            o.parent = piv
+            o.location = loc
+        piv.rotation_euler = (math.radians(80 if pose == "reach" else 8), math.radians(sx * (24 if pose == "reach" else 14)), 0)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -291,6 +346,10 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
              mood=next((o for o in opts if o in ("soft", "asleep")), "hunt"), light="light" in opts)
     elif style == "eyes":
         eyes(k)
+    elif style == "slime":                           # "slime", "slime:#8b5cf6"
+        slime(k, arg or "#58d06a")
+    elif style == "demon":                           # "demon", "demon:reach"
+        demon(k, arg or "down")
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

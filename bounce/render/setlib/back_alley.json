@@ -1,0 +1,15 @@
+{
+ "use": "a narrow dark back alley between brick houses with bins and dirt; beaten up, hiding, secret meetings",
+ "look": "shadow_dusk",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -7,
+  -9,
+  7,
+  8
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}

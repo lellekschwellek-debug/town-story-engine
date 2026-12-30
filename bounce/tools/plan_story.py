@@ -30,7 +30,7 @@ Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
-lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
+lie, sleep (on: bed), pushups (n, until), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
 """
@@ -648,6 +648,10 @@ def build_beat(plan, i):
             done = U.lie(a, t, lx, ly, lz, lyaw, face="sleep" if verb == "sleep" else d.get("face"))
             if verb == "sleep":
                 U.sleep_layer(a, done, dur)
+        elif verb == "pushups":                     # {"n": 3, "until"}: face down on straight arms, down and up n times
+            t1_ = at(d["until"]) if "until" in d else dur
+            U.pushups(a, t, t1_, d.get("n", 3))
+            reactions.append((t, a))
         elif verb == "eat":                          # pair with "hold" of a cookie / pizza_slice
             if d.get("item"):
                 hold_item(a, d["item"], t, at(d["until"]) if "until" in d else dur)
@@ -783,7 +787,7 @@ def build_beat(plan, i):
         else:
             U.alive_layer(a, 0.0, dur)               # busy characters never freeze between actions
     # held reaction poses relax back to rest after ~1.6 s unless something else moves the arms first
-    UPPER = ("pose", "point", "wave", "shock", "selfie", "photo", "hold", "eat", "give", "sit", "lie", "sleep",
+    UPPER = ("pose", "point", "wave", "shock", "selfie", "photo", "hold", "eat", "give", "sit", "lie", "sleep", "pushups",
              "ride", "loop", "fall", "drop", "fall_back")
     evs = [(at(d.get("at", 0.0)), d) for d in b.get("do", []) if d.get("do") in UPPER and "who" in d]
     for t_, d in evs:
@@ -902,6 +906,8 @@ def build_beat(plan, i):
                            follow=sh.get("follow", False), world_az=sh.get("world_az", False))
             if "kick" in sh:
                 C.kick(c, at(sh["kick"]))
+            if "shake" in sh:                        # "shake": ["w4", "w9"(, strength)]: the ground trembles
+                C.shake(c, at(sh["shake"][0]), at(sh["shake"][1]), *(sh["shake"][2:3]))
             if "punch" in sh:
                 C.punch(c, at(sh["punch"]), sh.get("punch_amount", 0.13))
     else:
