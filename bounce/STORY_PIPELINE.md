@@ -537,3 +537,17 @@ lands in its beat. Spanish runs ~15 % longer than English: expect the 1.25x spee
 - **Sounds:** `glass_knock`, `church_bell`, `clock_tick`, `wind`, `alarm`.
 - **Traps:** never end a set's name in `_night` (it is read as a look). Named hand poses stand a sitting person up: use a joint pose instead.
 - **Example:** `scripts/never_open.plan.json`.
+
+## Town, boss and vault kit (textured houses, better effects)
+
+- **Sets:** `town_street` (brick/siding/plaster houses with shingle roofs, shops, trees, lamps; same layout as
+  `night_street`) with looks `town_day`, `town_red`, `town_night`; `core_vault` (look `vault`): walls of glowing cores
+  and stairs at the back (x 11 -> 1, y -10.3: start with a 4th `place` value of -8 and `sink` to 0).
+- **Props:** `portal`, `giant_claw`, `boss_tail`, `fire_wall`, `dust_cloud`, `dark_smoke`, `embers`, `fireflies`,
+  `spark_burst`, `shockwave`, `tower_block` / `tower_broken`, `rubble`, `car`, `gold_arrow`, `town_hall`,
+  `secret_stairs`, `core_glow@colour`, `core_jar@NAME|LINE|colour`, `sys_window` (hologram). Worn: `aura`, `soot`.
+  Held: `core_drink`. All of them move with `path` = `[t, x, y, yaw, z, pitch, scale]`.
+- **Giant creatures:** `turkeys` entries take `path` = `[t, x, y, z, yaw, pitch, scale]`; styles `demon:reach`, `demon:tail`.
+- **Screen effects** (drawn after the render, so they cost nothing to change): `"fx"` in a beat, see
+  `bounce/tools/screen_fx.py` (flash, speed lines, frozen time, glitch, heat, sword slash, blink, confetti).
+- The textures come from `bounce/tools/make_textures.py` (made by code, own work).

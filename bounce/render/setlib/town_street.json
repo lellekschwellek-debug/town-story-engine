@@ -1,0 +1,10 @@
+{
+  "use": "the good-looking textured town street (brick, wood and plaster houses, shops, trees, lamps); day, night or red sky",
+  "look": "town_day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-10, -40, 10, 8],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

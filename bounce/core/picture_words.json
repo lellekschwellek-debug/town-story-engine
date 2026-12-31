@@ -318,7 +318,8 @@
     "staircase"
    ],
    "need": [
-    "prop:stairs"
+    "prop:stairs",
+    "prop:staircase"
    ]
   },
   {
@@ -392,7 +393,8 @@
     "set:school_hall_night",
     "set:maze_hall",
     "set:maze_deadend",
-    "set:mirror_hall"
+    "set:mirror_hall",
+    "prop:town hall"
    ]
   },
   {
@@ -428,7 +430,8 @@
    "need": [
     "set:school_front",
     "set:driveway",
-    "set:night_street"
+    "set:night_street",
+    "set:town_street"
    ]
   },
   {
@@ -446,7 +449,8 @@
     "set:night_street",
     "set:night_kitchen",
     "set:window_room",
-    "set:snow_house"
+    "set:snow_house",
+    "set:town_street"
    ]
   },
   {
@@ -962,7 +966,8 @@
     "set:maze_exit",
     "set:maze_aerial",
     "prop:maze_slab",
-    "prop:wall_shadow"
+    "prop:wall_shadow",
+    "prop:fire_wall"
    ]
   },
   {
@@ -1041,7 +1046,9 @@
    ],
    "need": [
     "prop:campfire",
-    "prop:fire"
+    "prop:fire",
+    "prop:fire_wall",
+    "prop:fire2"
    ]
   },
   {
@@ -1239,7 +1246,8 @@
    ],
    "need": [
     "set:driveway",
-    "set:night_street"
+    "set:night_street",
+    "set:town_street"
    ]
   },
   {
@@ -1313,7 +1321,8 @@
     "set:small_bathroom",
     "set:snow_house",
     "set:bedroom",
-    "set:night_street"
+    "set:night_street",
+    "prop:window"
    ]
   },
   {

@@ -279,6 +279,10 @@ def add_turkeys(S, b, at, actors):
             keys = [(t, x_, y_, yw, (_lerp(zk, t, z) if zk else z) + hov * math.sin(t * 2 * math.pi * 1.4), pt,
                      base * _lerp(sk, t, 1.0))
                     for (t, x_, y_, yw, z, pt) in keys]
+        if tk.get("path"):          # free flight: [["w3", x, y, z, yaw(, pitch, scale)], ...] straight lines between keys
+            fp = [[at(q[0])] + [float(v) for v in q[1:]] + [0.0, 1.0][len(q) - 5:] for q in tk["path"]]
+            keys = [(q[0], q[1], q[2], q[4], q[3], q[5], tk.get("scale", 1.0) * q[6]) for q in fp]
+            x, y, yaw = fp[0][1], fp[0][2], fp[0][4]
         S.props.append(dict(kind="turkey", pos=(x, y, 0.0), yaw=yaw, scale=tk.get("scale", 1.0), path=keys,
                             vis=vis, style=tk.get("style", "turkey")))
         out[tk["id"]] = (x, y)

@@ -276,10 +276,15 @@ def slime(k, col="#58d06a"):
     k.box((0.7, 0.12, 0.2), (0, 1.2, 0.5), "#101418", bevel=0.04)
 
 
-def demon(k, pose="down"):
+def demon(k, pose="down", tail=False):
     """The S-rank boss: black armour plates with lava cracks, huge horns, bat wings, claws. 8 tall at scale 1. "demon:reach"."""
     import bpy
     blk, dk, lava, bone = "#1f1a26", "#35293c", "#ff4a1a", "#e8dcc0"
+    if tail:                                         # a long armoured tail curling out to one side
+        for i in range(9):
+            a, s_ = i / 8.0, 1.25 - i * 0.1
+            k.box((s_ * 1.25, s_, s_), (0.6 + i * 0.95, -1.4 - 1.2 * math.sin(a * 3.0), 2.0 - 1.4 * a + 2.6 * a ** 3), blk if i % 2 else dk, rot=(0, 20 - 50 * a, 25 - 50 * a), rough=0.6, bevel=0.12)
+            k.cyl(0.2, 0.7, (0.6 + i * 0.95, -1.4 - 1.2 * math.sin(a * 3.0), 2.6 - 1.4 * a + 2.6 * a ** 3), bone, r2=0.0, sides=6, bevel=0)
     for sx in (-1, 1):
         k.box((1.2, 1.3, 2.5), (sx * 0.85, -0.1, 1.3), blk, rough=0.6, bevel=0.12)
         k.box((1.5, 2.0, 0.6), (sx * 0.85, 0.2, 0.3), dk, rough=0.6, bevel=0.12)
@@ -349,7 +354,7 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "slime":                           # "slime", "slime:#8b5cf6"
         slime(k, arg or "#58d06a")
     elif style == "demon":                           # "demon", "demon:reach"
-        demon(k, arg or "down")
+        demon(k, "reach" if "reach" in arg else "down", tail="tail" in arg)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

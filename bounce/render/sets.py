@@ -143,6 +143,24 @@ LOOKS["blood_sky"] = dict(LOOKS["shadow_dusk"], exposure=0.25, sat=1.15,        
     ambient=dict(color="#d0606a", strength=0.6),
     sky=[(0.0, "#ff5a3a"), (0.12, "#e0202a"), (0.4, "#a00c1e"), (1.0, "#4a0412")],
     clouds=[(0.45, "#6a0a18"), (0.75, "#ff5a48")])
+LOOKS["town_day"] = dict(LOOKS["day"], exposure=0.06, sat=1.08, contrast=0.09, bloom=0.55, bloom_threshold=0.82, bloom_size=0.65,      # warm afternoon, long soft shadows
+    haze=dict(color="#ffe2bd", start=38.0, scale=120.0, max=0.62),
+    sun=dict(energy=3.7, elev=50.0, az=-14.0, color="#ffe0b0", angle=1.6),
+    ambient=dict(color="#a9b6f2", strength=0.66),
+    sky=[(0.0, "#ffe9c4"), (0.10, "#ffd3a0"), (0.28, "#a9d4f5"), (0.6, "#5aa6ee"), (1.0, "#2a6fd0")],
+    clouds=[(0.5, "#ffd9b8"), (0.75, "#ffffff")])
+LOOKS["town_night"] = dict(LOOKS["shadow_night"], exposure=0.5, sat=1.12, contrast=0.12, bloom=0.9, bloom_threshold=0.8, bloom_size=0.7,   # moon, lit windows, lamps
+    haze=dict(color="#22345f", start=24.0, scale=62.0, max=0.82),
+    sun=dict(energy=1.5, elev=42.0, az=40.0, color="#9dbbff", angle=2.0),
+    ambient=dict(color="#6f84d8", strength=0.62))
+LOOKS["town_red"] = dict(LOOKS["blood_sky"], exposure=0.2, sat=1.0, contrast=0.14, bloom=0.9, bloom_threshold=0.8, bloom_size=0.7,       # the sky burns: hard red rim light, violet shadows
+    haze=dict(color="#7a1a2c", start=26.0, scale=95.0, max=0.82),
+    sun=dict(energy=2.9, elev=46.0, az=22.0, color="#ffb48a", angle=2.0),
+    ambient=dict(color="#7a70d0", strength=0.62),
+    sky=[(0.0, "#ff7a3a"), (0.10, "#d92a2a"), (0.32, "#7a1030"), (0.7, "#33081f"), (1.0, "#16030f")],
+    clouds=[(0.42, "#3a0a1c"), (0.72, "#ff6a48")])
+LOOKS["vault"] = dict(LOOKS["room_storm"], exposure=0.75, contrast=0.14, bloom=1.0, bloom_threshold=0.75, bloom_size=0.7,                  # dark hall lit by glowing cores
+    haze=dict(color="#0d2a4a", start=14.0, scale=46.0, max=0.6), ambient=dict(color="#4a78d8", strength=0.42))
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

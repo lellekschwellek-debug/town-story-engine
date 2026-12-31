@@ -1,0 +1,15 @@
+{
+ "use": "a secret underground vault full of glowing cores in glass, stairs down; hidden dungeon, stolen things",
+ "look": "vault",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -7,
+  -9,
+  7,
+  8
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}
