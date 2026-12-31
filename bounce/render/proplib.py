@@ -1736,9 +1736,30 @@ def spark_burst(k):
 
 
 def soot(k):
-    """Worn on torso, arms and legs: burnt patches and torn holes (ruined clothes)."""
-    for (x, z, w, h, r, c) in ((0.12, 0.45, 0.42, 0.5, 20, "#17130f"), (-0.22, -0.35, 0.46, 0.34, -25, "#2b211a"), (0.2, -0.7, 0.3, 0.4, 40, "#17130f"), (-0.24, 0.1, 0.24, 0.3, 45, "#e9b48c")):
-        k.box((w, 1.05, h), (x, 0, z), c, rot=(0, r, 0), rough=1.0, bevel=0)
+    """Worn on torso, arms and legs: black soot smears (ruined clothes)."""
+    m = bpy.data.materials.get("soot_mat")
+    if not m:
+        m = bpy.data.materials.new("soot_mat")
+        m.use_nodes = True
+        nt = m.node_tree
+        N, L = nt.nodes.new, nt.links.new
+        b = nt.nodes["Principled BSDF"]
+        b.inputs["Base Color"].default_value = (0.012, 0.009, 0.007, 1)
+        b.inputs["Roughness"].default_value = 1.0
+        tc, n, r = N("ShaderNodeTexCoord"), N("ShaderNodeTexNoise"), N("ShaderNodeMapRange")
+        n.inputs["Scale"].default_value, n.inputs["Detail"].default_value, n.inputs["Roughness"].default_value = 1.7, 6.0, 0.68
+        r.inputs["From Min"].default_value, r.inputs["From Max"].default_value, r.inputs["To Max"].default_value = 0.47, 0.60, 0.92
+        L(tc.outputs["Object"], n.inputs["Vector"])
+        L(n.outputs["Fac"], r.inputs["Value"])
+        L(r.outputs["Result"], b.inputs["Alpha"])
+        try:
+            m.surface_render_method = "BLENDED"
+        except Exception:
+            m.blend_method = "BLEND"
+    o = k.box((1.05, 1.07, 1.96), (0, 0, 0), "#17130f", rough=1.0, bevel=0)
+    o.data.materials.clear()
+    o.data.materials.append(m)
+    o.visible_shadow = False
 
 
 def gold_arrow(k):

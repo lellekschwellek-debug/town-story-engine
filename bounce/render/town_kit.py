@@ -377,7 +377,7 @@ def aura_mat(name="fx_aura", c0="#ff8a00", c1="#ffd870", strength=2.0):
         fade = mth("MULTIPLY", mth("SUBTRACT", 1.0, y), mth("MULTIPLY", y, 9.0, True))
         a = mth("MULTIPLY", mth("SUBTRACT", mth("ADD", n, mth("MULTIPLY", fade, 0.38)), 0.60), 3.0, True)
         a = mth("MULTIPLY", a, fade)
-        return ramp(a, ((0.0, c0), (0.75, c1))), mth("MULTIPLY", a, 0.36), strength
+        return ramp(a, ((0.0, c0), (0.75, c1))), mth("MULTIPLY", a, 0.27), strength
     return _fx(name, f)
 
 

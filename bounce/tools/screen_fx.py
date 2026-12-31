@@ -65,7 +65,7 @@ class FX:
         for _ in range(int(46 * s) + 8):
             a = rng.uniform(0, 2 * np.pi)
             r0, wd = rng.uniform(0.66, 1.0), rng.uniform(0.008, 0.03)
-            p = [(cx + np.cos(q) * R * self.w * 0.42, cy + np.sin(q) * R * self.h * 0.36) for q, R in ((a, r0), (a - wd, 2.6), (a + wd, 2.6))]
+            p = [(cx + np.cos(q) * R * self.w * 0.27, cy + np.sin(q) * R * self.h * 0.25) for q, R in ((a, r0), (a - wd, 2.6), (a + wd, 2.6))]
             cv2.fillPoly(im, [np.array(p, np.int32)], int(rng.uniform(110, 230)), cv2.LINE_AA)
         return cv2.resize(im, (self.w, self.h)).astype(np.float32)[..., None] / 255 * min(1, 0.35 + 0.5 * s)
 
