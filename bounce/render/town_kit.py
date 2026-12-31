@@ -422,8 +422,8 @@ def holo_mat(name, color, alpha=0.8, strength=1.0):
         n = N("ShaderNodeMix")
         n.data_type = "RGBA"
         L(k, n.inputs[0])
-        n.inputs[6].default_value, n.inputs[7].default_value = dark, tuple(v * 0.32 for v in hexcol(color)[:3]) + (1,)
-        return n.outputs[2], mth("ADD", alpha, mth("MULTIPLY", sweep, 0.1)), strength
+        n.inputs[6].default_value, n.inputs[7].default_value = dark, tuple(v * 0.24 for v in hexcol(color)[:3]) + (1,)
+        return n.outputs[2], mth("ADD", max(alpha, 0.97), mth("MULTIPLY", sweep, 0.1)), strength
     return _fx(name, f)
 
 
