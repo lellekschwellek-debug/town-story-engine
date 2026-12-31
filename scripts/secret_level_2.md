@@ -3,7 +3,7 @@ length: 165 s | words: 440
 rule: your level decides what your life is worth, and a level one can't even hurt a slime
 twist: the weak people's cores were stolen by the mayor, who has a golden system too
 cast: Leo = dad (bacon hair, grey sweatshirt), bully = jax, heroes = dex and zoe, mayor = mayor
-voice: kokoro am_puck, speed 1.0, 0.48 s pause after each sentence
+voice: kokoro am_puck, speed 1.0, 0.48 s pause after each sentence; second version with feelings per sentence: audio_tools/emotion_voice.py + secret_level_2.feelings.txt
 look: textured town (town_street), red boss sky, golden windows, cellar of cores (core_vault), screen effects ("fx")
 
 ## Script
